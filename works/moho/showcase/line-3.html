@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>對話式 AI 商務｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/line-2.html" data-next="../showcase/line-4.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Conversational &amp; Voice AI</p>
+  <h1><span class="tp-icon">💬</span><span>對話式 AI 商務</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide   ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>03</b>解法二｜AI 營運系統</p>
+    <h2 style="--k:1">經營者用說的查數字</h2>
+    <ul><li style="--k:2">即時掌握營運狀況，開口就能查業績、庫存、叫貨建議等 <span class="tp-tip" tabindex="0">10 類問題
+        <span class="tp-tipbox" role="tooltip"><b>開口就能問</b><span><em>業績與商品</em>「上個月什麼賣最好？」</span><span><em>客人</em>「哪個客人買最多？」</span><span><em>來客</em>「星期幾最忙？」</span><span><em>庫存與即期</em>「素貢丸還有多少？」</span><span><em>叫貨建議</em>「今天要叫什麼貨？」</span><span><em>缺貨風險</em>「這週會缺什麼？」</span><span><em>冷凍庫</em>「這週冷凍庫放得下嗎？」</span><span><em>訂單與出貨</em>「明天要送幾張單？」</span><span><em>供應商</em>「哪家供應商常晚到？」</span><span><em>規則說明</em>「最晚下單日怎麼算？」</span></span></span></li><li style="--k:3">防止 AI 幻覺，數字由系統計算，AI 只負責理解語意</li><li style="--k:4">控制風險，只能查詢、不能修改</li></ul>
+    
+    
+    
+    
+    <p class="tp-case" style="--k:7"><b>應用情境</b>經營者在 LINE 說「這個月生意怎麼樣？」，回覆的營收與儀表板一致。</p>
+    
+    
+    
+  </div>
+  
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/line-2.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/line-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/line-2.html" class="" title="解法一｜AI 營運系統"><i></i><span>解法一｜AI 營運系統</span></a><a href="../showcase/line-3.html" class="on" title="解法二｜AI 營運系統"><i></i><span>解法二｜AI 營運系統</span></a><a href="../showcase/line-4.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/line-4.html"><span class="tp-long">看技術原理</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

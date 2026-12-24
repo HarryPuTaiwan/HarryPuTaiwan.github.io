@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 輔助流程自動化與案件追蹤｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/trust-2.html" data-next="../showcase/trust-4.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>AI-Assisted Workflow Automation &amp; Case Tracking</p>
+  <h1><span class="tp-icon">🤝</span><span><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide tp-illustrated tp-intake  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>03</b>解法二｜客服後送系統</p>
+    <h2 style="--k:1">從通話內容到案件建立</h2>
+    
+    <div class="tp-sections" style="--k:2"><section><h3>AI 抽取與人工核對</h3><ul><li>從逐字稿抽取關鍵欄位與客訴摘要</li><li>提供來源原句及規則比對</li><li>保留人工修正與確認機制</li></ul></section><section><h3>自動建單與通報</h3><ul><li>依業務規則建立案件及判定通報對象</li><li>以系統通知為主、Email 寄信為輔</li><li>自動啟動案件期限追蹤</li></ul></section></div>
+    
+    
+    
+    
+    
+    
+    
+  </div>
+  <figure class="tp-illustration">
+
+<div class="trust-screen">
+  <div class="trust-screen-top"><b>客服後送系統</b><span>收件建單</span></div>
+  <div class="trust-app">
+    <aside><ul><li>案件看板</li><li class="on">收件建單</li><li>通知與待辦</li><li>報表與對帳</li></ul></aside>
+    <div class="trust-app-main">
+      <header>逐字稿核對<span class="trust-chip">門市：中和店</span><span class="trust-chip">問題類別：外送問題</span></header>
+      <div class="trust-intake">
+        <div>
+          <h4>通話逐字稿</h4>
+          <p>客服：您好，請問有什麼可以協助您？</p>
+          <p>顧客：我今天下午兩點在 A 外送平台訂了中和店的餐點，<mark>結果外送員跑錯地址，等了快一個小時才收到，東西都冷了。</mark></p>
+          <p>客服：請問您的聯絡資訊及訂單編號？</p>
+          <p>顧客：唐小姐，電話 0900-000-000，訂單是 A-8840312。</p>
+          <p>客服：請問您希望如何處理？</p>
+          <p>顧客：不用再送一份了，直接把錢退給我就好。</p>
+          <p>客服：了解，我會轉知門市及外送窗口。</p>
+        </div>
+        <div>
+          <h4>AI 抽取結果</h4>
+          
+          <label>顧客姓名</label><div class="trust-field">唐小姐</div>
+          
+          <label>顧客電話</label><div class="trust-field">0900-000-000</div>
+          
+          <label>客訴情境</label><div class="trust-field trust-selected">外送送錯地址，延遲約一小時，餐點冷卻。<svg class="trust-cursor" viewBox="0 0 16 22" aria-hidden="true"><path d="M1 1v17l4.5-4 3 6.5 2.6-1.2-3-6.3H15z" fill="#1f2a28" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></div>
+          
+          <label>顧客訴求</label><div class="trust-field">退費，不需補送。</div>
+          
+          <label>外送平台</label><div class="trust-field">A 外送平台</div>
+          
+          <label>訂單編號</label><div class="trust-field">A-8840312</div>
+          
+          <span class="trust-button">人工確認並建單</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<figcaption>系統介面示意｜合成案例</figcaption>
+</figure>
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/trust-2.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/trust-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/trust-2.html" class="" title="解法一｜客服後送系統"><i></i><span>解法一｜客服後送系統</span></a><a href="../showcase/trust-3.html" class="on" title="解法二｜客服後送系統"><i></i><span>解法二｜客服後送系統</span></a><a href="../showcase/trust-4.html" class="" title="解法三｜客服後送系統"><i></i><span>解法三｜客服後送系統</span></a><a href="../showcase/trust-5.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/trust-4.html"><span class="tp-long">看解法三：客服後送系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

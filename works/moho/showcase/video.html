@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宣傳短片｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit vd-page" data-idle="180" data-attract="12" data-home="../showcase/index.html"
+  data-prev="" data-next="../showcase/cases.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="on">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero">
+  <p class="tm-eyebrow"><span></span>Promo Video</p>
+  <h1>宣傳短片</h1>
+</section>
+<div class="vd-frame">
+  <iframe src="../assets/promo.html" title="第五組宣傳短片" allow="autoplay; fullscreen" allowfullscreen></iframe>
+</div>
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

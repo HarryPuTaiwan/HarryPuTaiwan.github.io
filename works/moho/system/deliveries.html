@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>送貨 9/15（二）</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="on">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead noprint"><h1>送貨 9/15（二）</h1>
+  <div class="row">
+    <div class="tabs"><a data-static="">← 前一天</a><a data-static="">今天</a><a data-static="">後一天 →</a></div>
+    <form method="get" action="/deliveries" class="row"><input type="date" name="day" value="2026-09-15" onchange="staticNotice()"></form>
+    <button class="btn primary small" onclick="window.print()">列印</button>
+    
+  </div></div>
+<div class="weekpick noprint"><a data-static="" class=" none">
+  <small>9/13（日）</small><b>0 張</b></a><a data-static="" class=" none">
+  <small>9/14（一）・今天</small><b>0 張</b></a><a data-static="" class="on ">
+  <small>9/15（二）</small><b>1 張</b></a><a data-static="" class=" none">
+  <small>9/16（三）</small><b>0 張</b></a><a data-static="" class=" none">
+  <small>9/17（四）</small><b>0 張</b></a><a data-static="" class=" none">
+  <small>9/18（五）</small><b>0 張</b></a><a data-static="" class=" none">
+  <small>9/19（六）</small><b>0 張</b></a></div>
+
+<p class="hint noprint">出車時按一次「出車」，客人的進度條就走到「送貨中」。「已送達」可以不按，打烊時沒標例外的都算送達並扣庫存。
+  只有例外要標：客人不在、部分退回。按錯了用「復原」。送貨順序、地址在<a data-static="">客人與 LINE 好友</a>設定。</p>
+
+
+<div class="card row fl-bar noprint">
+  <div><b>1 家</b>
+    還沒出車 1・
+    送貨中 0・
+    已送達 0・
+    例外 0
+    </div>
+  <div class="row">
+    <form method="post" action="/deliveries/dispatch" data-confirm="1 張送貨單變成「送貨中」，客人在 LINE 的進度條會同步。確定出車？">
+      <input type="hidden" name="day" value="2026-09-15"><button class="btn primary">🚚 出車（1 張）</button></form>
+    
+  </div></div>
+
+
+<h2 class="printonly">送貨單　9/15（二）　<small>1 家</small></h2>
+
+<div class="card dsheet fl-confirmed" id="o-W202609-012">
+  <div class="dhead"><b>1. 善緣關懷協會</b>
+    <span>新北市○○區○○路 128 號</span><span class="muted">聯絡人 周幹事</span>
+    <span class="right"><a data-static=""><b>W202609-012</b></a>　
+<span class="status s-待確認">還沒出車</span>
+</span></div>
+  <table class="tbl small"><tr><th>品項</th><th>保存</th><th class="n">數量</th><th class="n"></th><th class="printonly" style="width:12%">點收</th></tr>
+  <tr><td>素貢丸 <small class="muted">（太平洋）</small></td><td>冷凍</td>
+    <td class="n"><b>10</b> 包</td>
+    <td class="n"></td><td class="printonly">□</td></tr></table>
+  
+  <p class="small sign printonly">收貨人簽名：＿＿＿＿＿＿＿＿　時間：＿＿＿＿</p>
+  
+
+
+
+<div class="row noprint fl-acts">
+
+  <form method="post" action="/fulfil/W202609-012"><input type="hidden" name="day" value="2026-09-15"><input type="hidden" name="back_to" value="/deliveries"><button class="btn small" name="do" value="middle">出發</button></form>
+  <form method="post" action="/fulfil/W202609-012"><input type="hidden" name="day" value="2026-09-15"><input type="hidden" name="back_to" value="/deliveries"><button class="btn small primary" name="do" value="done">已送達</button></form>
+
+
+  <details class="fl-exc"><summary class="btn small ghost">例外…</summary>
+    <div class="fl-excbox">
+      <form method="post" action="/pickups/W202609-012/mark" data-confirm="客人不在：打烊時這張不扣庫存，貨轉成寄放。確定？"><input type="hidden" name="day" value="2026-09-15"><input type="hidden" name="back_to" value="/deliveries">
+        <button class="btn small" name="status" value="未取">客人不在（未取）</button></form>
+      <form method="post" action="/pickups/W202609-012/mark"><input type="hidden" name="day" value="2026-09-15"><input type="hidden" name="back_to" value="/deliveries">
+        <table class="tbl small"><tr><th>品項</th><th class="n">應送</th><th class="n">實際收下</th></tr>
+        <tr><td>素貢丸</td><td class="n">10 包</td>
+          <td class="n"><input name="q_408" class="num" type="number" step="1" min="0" max="10" placeholder="全部"></td></tr></table>
+        <button class="btn small" name="status" value="部分取貨">存成部分退回</button>
+        <span class="muted small">剩下的打烊時轉寄放</span></form>
+    </div></details>
+
+</div>
+
+</div>
+
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

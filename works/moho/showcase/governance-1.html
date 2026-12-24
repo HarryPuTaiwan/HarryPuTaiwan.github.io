@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數位治理與資訊安全｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/index.html" data-next="../showcase/governance-2.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Digital Governance &amp; Security</p>
+  <h1><span class="tp-icon">🛡️</span><span>數位治理與資訊安全</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<link rel="stylesheet" href="../assets/governance.css">
+<article class="tp-slide gov">
+  <div>
+    <p class="tp-kicker"><b>01</b>商業問題</p>
+    
+    <h2>一份餐點漏送，<br><span>誰接手了客訴？</span></h2>
+    <div class="intro">顧客來電說少了一份餐點。客服通知信義店後，顧客再次來電，想知道處理進度。</div>
+    
+    <div class="takeaway"><strong>3<small>個問題</small></strong><span>誰接手、誰能看、有沒有漏單？</span></div>
+  </div>
+  <section class="visual">
+    <header><small>信義店　/　#0248</small><small>情境示例</small>
+      <strong>跨部門交接的三個問題</strong>
+    </header>
+    
+      
+      <div class="question">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2 M3 12a9 9 0 1 0 3-6.7L3 8 M3 3v5h5"/></svg>
+        <div><strong>誰接手？</strong><br>從時間軸確認門市何時回報。</div>
+      </div>
+      
+      <div class="question">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/></svg>
+        <div><strong>誰能看？</strong><br>比較店員與區經理的查閱權限。</div>
+      </div>
+      
+      <div class="question">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5Z M8 8h8 M8 12h4 M9 16l2 2 5-5"/></svg>
+        <div><strong>有漏單嗎？</strong><br>比對來電與建單紀錄，找出待查項目。</div>
+      </div>
+      
+    
+  </section>
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/index.html">← 所有主題</a>
+  <span class="tp-dots"><a href="../showcase/governance-1.html" class="on" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/governance-2.html" class="" title="操作稽核"><i></i><span>操作稽核</span></a><a href="../showcase/governance-3.html" class="" title="存取控管"><i></i><span>存取控管</span></a><a href="../showcase/governance-4.html" class="" title="案件對帳"><i></i><span>案件對帳</span></a></span>
+  <a class="tp-btn pri" href="../showcase/governance-2.html"><span class="tp-long">下一頁</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

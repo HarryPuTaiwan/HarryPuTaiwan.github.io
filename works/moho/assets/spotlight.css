@@ -1,0 +1,13 @@
+/* 成發聚光燈（spotlight.js）：外圍用超大陰影變暗，只留要講的區塊 */
+.spot-hole { position:fixed; z-index:9000; border-radius:12px; pointer-events:none;
+  box-shadow:0 0 0 9999px rgba(20,30,28,.62); outline:3px solid #f2c14e; transition:all .35s ease; }
+.spot-card { position:fixed; z-index:9001; width:min(420px, calc(100vw - 32px)); padding:20px 22px 16px; border-radius:16px;
+  background:#fff; color:#1f2a28; box-shadow:0 16px 40px rgba(0,0,0,.25); font-size:16px; line-height:1.6; transition:top .35s, left .35s; }
+.spot-card h3 { margin:2px 0 6px; font-size:20px; color:#2c4742; }
+.spot-card .spot-n { margin:0; font-size:13px; color:#6b7774; font-weight:700; letter-spacing:.06em; }
+.spot-card .spot-t { margin:0; }
+.spot-nav { display:flex; justify-content:space-between; align-items:center; margin-top:14px; }
+.spot-nav button, .spot-nav a { font:inherit; font-weight:700; padding:8px 16px; border-radius:999px; border:1px solid #e3e0d8;
+  background:#fff; color:#2c4742; cursor:pointer; text-decoration:none; }
+.spot-nav .pri { background:#3c5d57; color:#fff; border-color:#3c5d57; }
+.spot-x { position:absolute; top:14px; right:16px; font-size:13px; color:#6b7774; text-decoration:none; }

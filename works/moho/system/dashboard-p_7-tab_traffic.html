@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_7-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_7-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_7-tab_products.html" class="">商品</a><a href="../system/dashboard-p_7-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_7-tab_traffic.html" class="on">來客</a><a href="../system/dashboard-p_7-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_traffic.html" class="on">近 7 天</a><a href="../system/dashboard-p_28-tab_traffic.html" class="">近 28 天</a><a href="../system/dashboard-p_month-tab_traffic.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_traffic.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_traffic.html" class="">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 9/7（一）～9/13（日）（7 天）；比較的是前一段 8/31（一）～9/6（日）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 農曆七月（9/7（一）～9/10（四），4 天）；
+  前期包含 農曆七月（8/31（一）～9/6（日），7 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+
+<p class="hint">7 個營業日。一張收據算一位客人（退貨的收據不算）。</p>
+<div class="kpis">
+  <div class="kpi"><small>收據（來客）</small><b>400</b> <small>張・每天平均 57</small></div>
+  <div class="kpi"><small>平均客單價</small><b>391</b> <small>元</small></div>
+  
+  <div class="kpi"><small>最忙的時段</small><b>9 點</b> <small>每天平均 9.9 位</small></div>
+</div>
+
+<h2>每個時段的來客數與客單價 <small class="muted">每天平均</small></h2>
+<table class="tbl small hourbars"><tr><th>時段</th><th style="width:50%">來客數（每天平均）</th><th class="n">客單價</th><th class="n">營業額（每天平均）</th></tr>
+<tr><td>6:00～7:00</td>
+  <td><div class="hbar"><i style="width:49.3%"></i><span>4.9 位</span></div></td>
+  <td class="n">376</td><td class="n">1,829</td></tr><tr><td>7:00～8:00</td>
+  <td><div class="hbar"><i style="width:73.9%"></i><span>7.3 位</span></div></td>
+  <td class="n">400</td><td class="n">2,917</td></tr><tr><td>8:00～9:00</td>
+  <td><div class="hbar"><i style="width:85.5%"></i><span>8.4 位</span></div></td>
+  <td class="n">390</td><td class="n">3,287</td></tr><tr><td>9:00～10:00</td>
+  <td><div class="hbar"><i style="width:100.0%"></i><span>9.9 位</span></div></td>
+  <td class="n">408</td><td class="n">4,019</td></tr><tr><td>10:00～11:00</td>
+  <td><div class="hbar"><i style="width:91.3%"></i><span>9.0 位</span></div></td>
+  <td class="n">351</td><td class="n">3,162</td></tr><tr><td>11:00～12:00</td>
+  <td><div class="hbar"><i style="width:63.8%"></i><span>6.3 位</span></div></td>
+  <td class="n">428</td><td class="n">2,691</td></tr><tr><td>12:00～13:00</td>
+  <td><div class="hbar"><i style="width:81.2%"></i><span>8.0 位</span></div></td>
+  <td class="n">405</td><td class="n">3,243</td></tr><tr><td>13:00～14:00</td>
+  <td><div class="hbar"><i style="width:34.8%"></i><span>3.4 位</span></div></td>
+  <td class="n">354</td><td class="n">1,213</td></tr></table>
+
+<h2>星期 × 時段 <small class="muted">格子裡是那個時段每天平均幾位客人；顏色越深越忙</small></h2>
+<div class="heatwrap"><table class="heat">
+  <tr><th></th><th>6 點</th><th>7 點</th><th>8 點</th><th>9 點</th><th>10 點</th><th>11 點</th><th>12 點</th><th>13 點</th><th class="n">一天</th><th class="n">客單價</th></tr>
+  <tr><th>週一</th>
+    <td style="--lv:0.62" class="dark" title="週一 6 點：每天平均 10.0 位，客單價 322 元">10.0</td><td style="--lv:0.50" class="" title="週一 7 點：每天平均 8.0 位，客單價 363 元">8.0</td><td style="--lv:0.56" class="dark" title="週一 8 點：每天平均 9.0 位，客單價 250 元">9.0</td><td style="--lv:0.69" class="dark" title="週一 9 點：每天平均 11.0 位，客單價 340 元">11.0</td><td style="--lv:0.44" class="" title="週一 10 點：每天平均 7.0 位，客單價 399 元">7.0</td><td style="--lv:0.31" class="" title="週一 11 點：每天平均 5.0 位，客單價 464 元">5.0</td><td style="--lv:0.69" class="dark" title="週一 12 點：每天平均 11.0 位，客單價 371 元">11.0</td><td style="--lv:0.19" class="" title="週一 13 點：每天平均 3.0 位，客單價 224 元">3.0</td>
+    <td class="n"><b>64</b></td><td class="n">344</td></tr><tr><th>週二</th>
+    <td style="--lv:0.31" class="" title="週二 6 點：每天平均 5.0 位，客單價 560 元">5.0</td><td style="--lv:0.56" class="dark" title="週二 7 點：每天平均 9.0 位，客單價 384 元">9.0</td><td style="--lv:0.56" class="dark" title="週二 8 點：每天平均 9.0 位，客單價 513 元">9.0</td><td style="--lv:0.88" class="dark" title="週二 9 點：每天平均 14.0 位，客單價 391 元">14.0</td><td style="--lv:0.44" class="" title="週二 10 點：每天平均 7.0 位，客單價 242 元">7.0</td><td style="--lv:0.38" class="" title="週二 11 點：每天平均 6.0 位，客單價 477 元">6.0</td><td style="--lv:0.44" class="" title="週二 12 點：每天平均 7.0 位，客單價 367 元">7.0</td><td style="--lv:0.19" class="" title="週二 13 點：每天平均 3.0 位，客單價 385 元">3.0</td>
+    <td class="n"><b>60</b></td><td class="n">411</td></tr><tr><th>週三</th>
+    <td style="--lv:0.38" class="" title="週三 6 點：每天平均 6.0 位，客單價 262 元">6.0</td><td style="--lv:0.50" class="" title="週三 7 點：每天平均 8.0 位，客單價 481 元">8.0</td><td style="--lv:0.75" class="dark" title="週三 8 點：每天平均 12.0 位，客單價 436 元">12.0</td><td style="--lv:0.44" class="" title="週三 9 點：每天平均 7.0 位，客單價 212 元">7.0</td><td style="--lv:0.62" class="dark" title="週三 10 點：每天平均 10.0 位，客單價 500 元">10.0</td><td style="--lv:0.69" class="dark" title="週三 11 點：每天平均 11.0 位，客單價 420 元">11.0</td><td style="--lv:0.56" class="dark" title="週三 12 點：每天平均 9.0 位，客單價 306 元">9.0</td><td style="--lv:0.44" class="" title="週三 13 點：每天平均 7.0 位，客單價 301 元">7.0</td>
+    <td class="n"><b>70</b></td><td class="n">380</td></tr><tr><th>週四</th>
+    <td style="--lv:0.19" class="" title="週四 6 點：每天平均 3.0 位，客單價 560 元">3.0</td><td style="--lv:0.44" class="" title="週四 7 點：每天平均 7.0 位，客單價 346 元">7.0</td><td style="--lv:0.50" class="" title="週四 8 點：每天平均 8.0 位，客單價 389 元">8.0</td><td style="--lv:0.88" class="dark" title="週四 9 點：每天平均 14.0 位，客單價 431 元">14.0</td><td style="--lv:1.00" class="dark" title="週四 10 點：每天平均 16.0 位，客單價 312 元">16.0</td><td style="--lv:0.38" class="" title="週四 11 點：每天平均 6.0 位，客單價 602 元">6.0</td><td style="--lv:0.50" class="" title="週四 12 點：每天平均 8.0 位，客單價 696 元">8.0</td><td style="--lv:0.06" class="" title="週四 13 點：每天平均 1.0 位，客單價 410 元">1.0</td>
+    <td class="n"><b>63</b></td><td class="n">442</td></tr><tr><th>週五</th>
+    <td style="--lv:0.12" class="" title="週五 6 點：每天平均 2.0 位，客單價 462 元">2.0</td><td style="--lv:0.31" class="" title="週五 7 點：每天平均 5.0 位，客單價 231 元">5.0</td><td style="--lv:0.38" class="" title="週五 8 點：每天平均 6.0 位，客單價 250 元">6.0</td><td style="--lv:0.56" class="dark" title="週五 9 點：每天平均 9.0 位，客單價 462 元">9.0</td><td style="--lv:0.44" class="" title="週五 10 點：每天平均 7.0 位，客單價 235 元">7.0</td><td style="--lv:0.38" class="" title="週五 11 點：每天平均 6.0 位，客單價 312 元">6.0</td><td style="--lv:0.25" class="" title="週五 12 點：每天平均 4.0 位，客單價 320 元">4.0</td><td style="--lv:0.25" class="" title="週五 13 點：每天平均 4.0 位，客單價 201 元">4.0</td>
+    <td class="n"><b>43</b></td><td class="n">310</td></tr><tr><th>週六</th>
+    <td style="--lv:0.38" class="" title="週六 6 點：每天平均 6.0 位，客單價 302 元">6.0</td><td style="--lv:0.38" class="" title="週六 7 點：每天平均 6.0 位，客單價 435 元">6.0</td><td style="--lv:0.44" class="" title="週六 8 點：每天平均 7.0 位，客單價 399 元">7.0</td><td style="--lv:0.50" class="" title="週六 9 點：每天平均 8.0 位，客單價 517 元">8.0</td><td style="--lv:0.62" class="dark" title="週六 10 點：每天平均 10.0 位，客單價 314 元">10.0</td><td style="--lv:0.31" class="" title="週六 11 點：每天平均 5.0 位，客單價 359 元">5.0</td><td style="--lv:0.75" class="dark" title="週六 12 點：每天平均 12.0 位，客單價 352 元">12.0</td><td style="--lv:0.19" class="" title="週六 13 點：每天平均 3.0 位，客單價 437 元">3.0</td>
+    <td class="n"><b>57</b></td><td class="n">383</td></tr><tr><th>週日</th>
+    <td style="--lv:0.12" class="" title="週日 6 點：每天平均 2.0 位，客單價 392 元">2.0</td><td style="--lv:0.50" class="" title="週日 7 點：每天平均 8.0 位，客單價 503 元">8.0</td><td style="--lv:0.50" class="" title="週日 8 點：每天平均 8.0 位，客單價 438 元">8.0</td><td style="--lv:0.38" class="" title="週日 9 點：每天平均 6.0 位，客單價 518 元">6.0</td><td style="--lv:0.38" class="" title="週日 10 點：每天平均 6.0 位，客單價 478 元">6.0</td><td style="--lv:0.31" class="" title="週日 11 點：每天平均 5.0 位，客單價 351 元">5.0</td><td style="--lv:0.31" class="" title="週日 12 點：每天平均 5.0 位，客單價 443 元">5.0</td><td style="--lv:0.19" class="" title="週日 13 點：每天平均 3.0 位，客單價 677 元">3.0</td>
+    <td class="n"><b>43</b></td><td class="n">472</td></tr>
+</table></div>
+<p class="small muted">可以用來排人力（最忙的時段多一個人）和備貨（忙之前補好架上）。滑鼠移到格子上看客單價。</p>
+
+
+
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>對話式 AI 商務｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/line-1.html" data-next="../showcase/line-3.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Conversational &amp; Voice AI</p>
+  <h1><span class="tp-icon">💬</span><span>對話式 AI 商務</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide  has-big ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>02</b>解法一｜AI 營運系統</p>
+    <h2 style="--k:1">客人用說的下單</h2>
+    <ul><li style="--k:2">語音、文字都能下單，不需學習新系統</li><li style="--k:3">AI 協助確認品名、商品廠牌與取貨日期；有疑問再向客人確認</li><li style="--k:4">修改取貨日期、追加商品、取消訂單等操作，AI 搭配系統追蹤變更，簡化人工確認</li></ul>
+    
+    
+    
+    
+    <p class="tp-case" style="--k:7"><b>應用情境</b>客人傳語音「明天下午拿香菇丸三包」，經營者核准後，客人在 LINE 收到確認。</p>
+    
+    
+    
+  </div>
+  
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/line-1.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/line-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/line-2.html" class="on" title="解法一｜AI 營運系統"><i></i><span>解法一｜AI 營運系統</span></a><a href="../showcase/line-3.html" class="" title="解法二｜AI 營運系統"><i></i><span>解法二｜AI 營運系統</span></a><a href="../showcase/line-4.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/line-3.html"><span class="tp-long">看解法二：AI 營運系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

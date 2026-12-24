@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採購單</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="on">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>採購單</h1>
+  <span class="muted">叫貨建議 → 採購單（草稿 → 核准 → 寄出、在途）→ 貨到了去 <a href="../system/receiving.html">到貨盤點</a> → 自動產生 <a href="../system/arrivals.html">到貨單</a></span></div>
+<div class="tabs ntabs"><a data-static="" class="on">進行中 <b>9</b></a><a data-static="" class="">草稿 <b>3</b></a><a data-static="" class="">已核准 <b>1</b></a><a data-static="" class="">在途 <b>5</b></a><a data-static="" class="">已結案 <b>0</b></a><a data-static="" class="">全部 <b>9</b></a></div>
+
+
+<div class="flash err">在途逾期 3 張、共 19 箱：過了到貨日還沒登記，下表標「逾期」。貨到了去 <a href="../system/receiving.html">到貨盤點</a>；供應商說會晚就按「改到貨日」。</div>
+
+<table class="tbl small">
+  <tr><th>單號</th><th>供應商</th><th>下單日</th><th>原定到貨</th><th>目前到貨日</th><th class="n">箱數</th><th class="n">金額</th><th>狀態</th><th>下一步</th></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0907A'">
+    <td><a data-static=""><b>PO0907A</b></a></td><td>楓雅食品</td><td>9/7（一）</td>
+    <td class="nowrap">9/11（五）</td>
+    <td class="nowrap">9/11（五） <span class="tag red">逾期</span>
+      </td>
+    <td class="n">16 箱</td><td class="n">19,800</td>
+    <td><span class="status ">在途</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" href="../system/receiving.html#po-PO0907A" onclick="event.stopPropagation()">到貨盤點 →</a>
+        <a class="btn small" data-static="" onclick="event.stopPropagation()">改到貨日 →</a></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0907F'">
+    <td><a data-static=""><b>PO0907F</b></a></td><td>愛祥貿易</td><td>9/7（一）</td>
+    <td class="nowrap">9/13（日）</td>
+    <td class="nowrap">9/13（日） <span class="tag red">逾期</span>
+      </td>
+    <td class="n">8 箱</td><td class="n">14,160</td>
+    <td><span class="status ">部分到貨</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" href="../system/receiving.html#po-PO0907F" onclick="event.stopPropagation()">到貨盤點 →</a>
+        <a class="btn small" data-static="" onclick="event.stopPropagation()">改到貨日 →</a></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0908B'">
+    <td><a data-static=""><b>PO0908B</b></a></td><td>太平洋食品</td><td>9/8（二）</td>
+    <td class="nowrap">9/13（日）</td>
+    <td class="nowrap">9/13（日） <span class="tag red">逾期</span>
+      <br><small class="muted">素貢丸 改到 12/14（一）（先送 4 包）・供應商</small></td>
+    <td class="n">4 箱</td><td class="n">4,860</td>
+    <td><span class="status ">在途</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" href="../system/receiving.html#po-PO0908B" onclick="event.stopPropagation()">到貨盤點 →</a>
+        <a class="btn small" data-static="" onclick="event.stopPropagation()">改到貨日 →</a></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0911B'">
+    <td><a data-static=""><b>PO0911B</b></a></td><td>太平洋食品</td><td>9/11（五）</td>
+    <td class="nowrap">9/15（二）</td>
+    <td class="nowrap">9/15（二）
+      <br><small class="muted">素米血 改到 9/23（三）・供應商</small></td>
+    <td class="n">10 箱</td><td class="n">11,340</td>
+    <td><span class="status ">在途</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" href="../system/receiving.html#po-PO0911B" onclick="event.stopPropagation()">到貨盤點 →</a>
+        <a class="btn small" data-static="" onclick="event.stopPropagation()">改到貨日 →</a></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0912A'">
+    <td><a data-static=""><b>PO0912A</b></a></td><td>楓雅食品</td><td>9/12（六）</td>
+    <td class="nowrap">9/15（二）</td>
+    <td class="nowrap">9/15（二）
+      </td>
+    <td class="n">41 箱</td><td class="n">47,780</td>
+    <td><span class="status ">在途</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" href="../system/receiving.html#po-PO0912A" onclick="event.stopPropagation()">到貨盤點 →</a>
+        <a class="btn small" data-static="" onclick="event.stopPropagation()">改到貨日 →</a></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0914A'">
+    <td><a data-static=""><b>PO0914A</b></a></td><td>楓雅食品</td><td>9/14（一）</td>
+    <td class="nowrap">9/17（四）</td>
+    <td class="nowrap">9/17（四）
+      </td>
+    <td class="n">13 箱</td><td class="n">17,220</td>
+    <td><span class="status s-待確認">草稿</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" data-static="">核准 →</a>
+      </td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0914B'">
+    <td><a data-static=""><b>PO0914B</b></a></td><td>太平洋食品</td><td>9/14（一）</td>
+    <td class="nowrap">9/18（五）</td>
+    <td class="nowrap">9/18（五）
+      </td>
+    <td class="n">3 箱</td><td class="n">3,240</td>
+    <td><span class="status s-已送確認">已核准</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" data-static="">寄出 →</a>
+      </td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0914C'">
+    <td><a data-static=""><b>PO0914C</b></a></td><td>長綺素食</td><td>9/14（一）</td>
+    <td class="nowrap">9/16（三）</td>
+    <td class="nowrap">9/16（三）
+      </td>
+    <td class="n">2 箱</td><td class="n">1,650</td>
+    <td><span class="status s-待確認">草稿</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" data-static="">核准 →</a>
+      </td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/po/PO0914D'">
+    <td><a data-static=""><b>PO0914D</b></a></td><td>若葉實業</td><td>9/14（一）</td>
+    <td class="nowrap">9/19（六）</td>
+    <td class="nowrap">9/19（六）
+      </td>
+    <td class="n">1 箱</td><td class="n">580</td>
+    <td><span class="status s-待確認">草稿</span>
+      </td>
+    <td class="nowrap"><a class="btn small primary" data-static="">核准 →</a>
+      </td></tr>
+  
+</table>
+<details class="why"><summary>改過到貨日怎麼算遲到</summary><p>原因選「我方」的（我們自己要求延後或分批）不算供應商遲到。</p></details>
+
+<p class="small muted">供應商延誤統計與前置天數在 <a href="../system/suppliers.html#lead">供應商管理</a>。</p>
+
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

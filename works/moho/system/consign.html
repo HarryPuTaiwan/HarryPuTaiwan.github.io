@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>寄售</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="on">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>寄售 <small class="muted">供應商放在店裡賣、賣多少算多少，不是店家買斷的貨</small></h1></div>
+<p class="hint">目前寄售的供應商：<b>巧洋烘焙坊</b>（素壽桃、發糕、紅龜粿）。要新增寄售品，到 <a data-static="">新增商品</a> 勾「寄售」。</p><details class="why"><summary>和自己的貨有什麼不同</summary><p>不算安全量、不提醒即期、不佔冷凍庫。目前只對數量，抽成和貨款另外跟供應商談。</p></details>
+
+
+<div class="card">
+  <h3>下一個拜拜日：中秋 9/25（五）</h3>
+  <div class="flash info">沒有上一次「中秋」的門市銷售紀錄，請您自己決定要進多少。</div>
+  <table class="tbl small"><tr><th>供應商</th><th>品項</th><th class="n">已確認批發</th><th class="n">上次同節門市銷量</th><th class="n">建議進貨</th></tr>
+  <tr><td>巧洋烘焙坊</td><td>素壽桃</td><td class="n">0</td><td class="n">無紀錄</td>
+    <td class="n">請自行決定</td></tr><tr><td></td><td>發糕</td><td class="n">0</td><td class="n">無紀錄</td>
+    <td class="n">請自行決定</td></tr><tr><td></td><td>紅龜粿</td><td class="n">0</td><td class="n">無紀錄</td>
+    <td class="n">請自行決定</td></tr></table>
+</div>
+
+<h2>台帳 <small class="muted">單批期末＝實收－批發交付－零售售出－退回±有依據的調整</small></h2>
+<table class="tbl small"><tr><th>供應商</th><th>日期</th><th>拜拜日</th><th>品項</th><th class="n">實收</th><th class="n">批發</th><th class="n">零售</th><th class="n">退回</th><th class="n">調整</th><th class="n">期末</th><th></th></tr>
+<tr><td>巧洋烘焙坊</td><td>6/19（五）</td><td>端午</td><td>素壽桃</td><td class="n">160</td><td class="n">100</td>
+  <td class="n">55</td><td class="n">5</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr><tr><td></td><td>6/19（五）</td><td>端午</td><td>發糕</td><td class="n">80</td><td class="n">50</td>
+  <td class="n">30</td><td class="n">0</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr><tr><td></td><td>6/19（五）</td><td>端午</td><td>紅龜粿</td><td class="n">20</td><td class="n">0</td>
+  <td class="n">20</td><td class="n">0</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr><tr><td></td><td>8/27（四）</td><td>中元</td><td>素壽桃</td><td class="n">355</td><td class="n">300</td>
+  <td class="n">55</td><td class="n">0</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr><tr><td></td><td>8/27（四）</td><td>中元</td><td>發糕</td><td class="n">180</td><td class="n">150</td>
+  <td class="n">30</td><td class="n">0</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr><tr><td></td><td>8/27（四）</td><td>中元</td><td>紅龜粿</td><td class="n">120</td><td class="n">100</td>
+  <td class="n">14</td><td class="n">6</td><td class="n">0</td><td class="n"><b>0</b></td>
+  <td><span class="tag green">對得上</span></td></tr></table>
+<h3>登錄一筆</h3>
+<form method="post" action="/consign" class="row card">
+  <input type="date" name="day" required><input name="festival" placeholder="拜拜日（例：中秋）" required>
+  <select name="pid"><option value="E01">巧洋烘焙坊・素壽桃</option><option value="E02">巧洋烘焙坊・發糕</option><option value="E03">巧洋烘焙坊・紅龜粿</option></select>
+  實收<input name="received" type="number" class="num"> 批發<input name="wholesale" type="number" class="num"> 零售<input name="retail" type="number" class="num">
+  退回<input name="returned" type="number" class="num"> 調整<input name="adjust" type="number" class="num" value="0"><input name="note" placeholder="調整依據">
+  <button class="btn small">記錄</button></form>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

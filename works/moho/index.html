@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 營運系統｜蒲冠吉 Guan-Ji Pu</title>
+<meta name="description" content="食品批發商行的 AI 營運系統：LINE 語音接單、叫貨建議、冷凍庫預警與營運儀表板。">
+<meta property="og:title" content="AI 營運系統｜蒲冠吉 Guan-Ji Pu">
+<meta property="og:url" content="https://harryputaiwan.github.io/works/moho/">
+<meta property="og:image" content="https://harryputaiwan.github.io/works/img/moho.jpg">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-inner">
+  <a href="../../" class="brand">蒲冠吉 <span>Guan-Ji Pu</span></a>
+  <nav class="nav" aria-label="Page"><a href="../">全部作品</a><a href="../../">看履歷</a></nav>
+</div></header>
+<main class="wrap project">
+  <p class="eyebrow">課程專題 · 2026</p>
+  <h1>用 LINE 語音接單，自動算好該叫多少貨</h1>
+  <p class="lead">食品批發商行的 AI 營運系統</p>
+  <a class="btn primary" href="showcase/index.html">看 Showcase</a>
+  <a class="shot" href="showcase/index.html" aria-label="看 Showcase"><img src="../img/moho.jpg" alt="Showcase 首頁：六個商業主題" width="1280" height="800"></a>
+
+  <dl class="facts">
+    <div><dt>我的角色</dt><dd>系統開發（課程小組專題，幾乎所有開發由我完成）</dd></div>
+    <div><dt>技術</dt><dd>Python、FastAPI、SQLite、LINE、Claude、Breeze ASR 語音辨識</dd></div>
+    <div><dt>狀態</dt><dd>展示版，尚未正式上線；店名與資料為教學示範</dd></div>
+  </dl>
+
+  <h2>問題</h2>
+  <ul>
+    <li>訂單混在 LINE 文字和語音裡，靠人工抄寫、確認。</li>
+    <li>叫貨量憑經驗估，缺貨與積壓並存。</li>
+    <li>營收、毛利散在單據裡，難以即時掌握。</li>
+  </ul>
+  <h2>做法</h2>
+  <ul>
+    <li><strong>AI 理解，程式把關</strong>：AI 只能從商品主檔挑品項，程式再逐項查證，最後由經營者核准。</li>
+    <li><strong>叫貨說得出理由</strong>：用銷售、在途、節日與冷凍庫容量計算，每一項都列出原因。</li>
+    <li><strong>主動提醒</strong>：每天早上整理缺貨、即期、延誤與冷凍庫超量，附建議處理。</li>
+  </ul>
+  <h2>結果</h2>
+  <ul>
+    <li>示範資料中，建議供應商晚送 5 批，冷凍庫尖峰從 91 箱降到 77 箱。</li>
+    <li>16 組功能驗收全部通過（2026/12/7）。</li>
+  </ul>
+
+  <h2>系統畫面</h2>
+  <div class="cards works">
+    <a class="card work" href="system/drafts-show_line.html"><img src="../img/moho-drafts.jpg" alt="" width="1280" height="800" loading="lazy"><h3>待確認訂單</h3></a>
+    <a class="card work" href="system/freezer-show_freezer.html"><img src="../img/moho-freezer.jpg" alt="" width="1280" height="800" loading="lazy"><h3>冷凍庫預警</h3></a>
+    <a class="card work" href="system/dashboard-show_dashboard.html"><img src="../img/moho-dashboard.jpg" alt="" width="1280" height="800" loading="lazy"><h3>營運儀表板</h3></a>
+    <a class="card work" href="system/replenish-show_replenish.html"><img src="../img/moho-replenish.jpg" alt="" width="1280" height="800" loading="lazy"><h3>叫貨建議</h3></a>
+  </div>
+  <p class="hint">Showcase 主題 04–06 的案例「客服後送系統」由另一組開發。</p>
+  <p class="next"><a class="btn" href="../steward/">下一個作品：Steward AI →</a></p>
+</main>
+<footer class="wrap footer"><span>© 2026 Guan-Ji Pu</span></footer>
+<script src="../../data.js"></script>
+<script src="../works.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 輔助流程自動化與案件追蹤｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/index.html" data-next="../showcase/trust-2.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>AI-Assisted Workflow Automation &amp; Case Tracking</p>
+  <h1><span class="tp-icon">🤝</span><span><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide tp-illustrated tp-problem  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>01</b>商業問題</p>
+    <h2 style="--k:1">案件轉交後，如何確保處理完成？</h2>
+    <ul><li style="--k:2">大量重複性行政作業</li><li style="--k:3">回信格式不一、跨角色資訊分散</li><li style="--k:4">案件進度與期限依賴人工追蹤</li></ul>
+    
+    
+    
+    
+    
+    
+    
+    
+  </div>
+  <figure class="tp-illustration">
+
+<div class="trust-diagram">
+<svg class="trust-svg trust-wide" viewBox="0 0 700 340" role="img" aria-label="原始人工處理流程：顧客來電、整理資料、寄信通報、門市處理；門市以郵件回報，再人工判讀回信與登記、彙整日報；逾期未收到回報時人工催辦。">
+  <defs>
+    <marker id="tp-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f6b68"/></marker>
+    <marker id="tp-ar-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker>
+  </defs>
+  <text class="s-title" x="350" y="26" text-anchor="middle">原始人工處理流程</text>
+  
+  <rect class="s-node" x="10" y="55" width="100" height="62" rx="5"/><text class="s-lbl" x="60" y="92" text-anchor="middle">顧客來電</text>
+  <rect class="s-dash" x="146" y="42" width="254" height="88" rx="7"/>
+  <rect class="s-node" x="160" y="55" width="106" height="62" rx="5"/><text class="s-lbl" x="213" y="92" text-anchor="middle">整理資料</text>
+  <rect class="s-node" x="280" y="55" width="106" height="62" rx="5"/><text class="s-lbl" x="333" y="92" text-anchor="middle">寄信通報</text>
+  <rect class="s-node" x="456" y="55" width="108" height="62" rx="5"/><text class="s-lbl" x="510" y="92" text-anchor="middle">門市處理</text>
+  <path class="s-arrow" d="M110 86H144" marker-end="url(#tp-ar)"/>
+  <path class="s-arrow" d="M266 86H278" marker-end="url(#tp-ar)"/>
+  <path class="s-arrow" d="M400 86H454" marker-end="url(#tp-ar)"/>
+  
+  <path class="s-arrow" d="M510 117V214" marker-end="url(#tp-ar)"/>
+  
+  <g aria-label="人工催辦／逾期未收到回報時">
+    <rect class="s-dash s-dash-o" x="556" y="144" width="140" height="48" rx="5"/>
+    <text class="s-lbl s-o" x="626" y="164" text-anchor="middle">人工催辦</text>
+    <text class="s-sub s-o" x="626" y="182" text-anchor="middle">逾期未收到回報時</text>
+    <path class="s-arrow s-arrow-o" d="M556 168H516" marker-end="url(#tp-ar-o)"/>
+  </g>
+  
+  <rect class="s-node" x="456" y="218" width="108" height="62" rx="5"/><text class="s-lbl" x="510" y="255" text-anchor="middle">郵件回報</text>
+  <path class="s-arrow" d="M456 249H400" marker-end="url(#tp-ar)"/>
+  <rect class="s-dash" x="10" y="205" width="390" height="88" rx="7"/>
+  <rect class="s-node" x="24" y="218" width="172" height="62" rx="5"/><text class="s-lbl" x="110" y="255" text-anchor="middle">判讀回信與登記</text>
+  <rect class="s-node" x="212" y="218" width="172" height="62" rx="5"/><text class="s-lbl" x="298" y="255" text-anchor="middle">彙整日報</text>
+  <rect class="s-dash" x="10" y="313" width="26" height="14" rx="3"/><text class="s-sub" x="46" y="325">虛線框：重複性人工行政作業</text>
+</svg>
+<svg class="trust-svg trust-narrow" viewBox="0 0 360 590" role="img" aria-label="原始人工處理流程（直式）：顧客來電、整理資料、寄信通報、門市處理、郵件回報、判讀回信與登記、彙整日報；逾期未收到回報時人工催辦。">
+  <defs>
+    <marker id="tpn-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f6b68"/></marker>
+    <marker id="tpn-ar-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker>
+  </defs>
+  <text class="s-title" x="180" y="24" text-anchor="middle">原始人工處理流程</text>
+  <rect class="s-node" x="20" y="44" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="70" text-anchor="middle">顧客來電</text>
+  <path class="s-arrow" d="M115 84V116" marker-end="url(#tpn-ar)"/>
+  <rect class="s-dash" x="10" y="118" width="210" height="128" rx="7"/>
+  <rect class="s-node" x="20" y="130" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="156" text-anchor="middle">整理資料</text>
+  <path class="s-arrow" d="M115 170V196" marker-end="url(#tpn-ar)"/>
+  <rect class="s-node" x="20" y="198" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="224" text-anchor="middle">寄信通報</text>
+  <path class="s-arrow" d="M115 246V280" marker-end="url(#tpn-ar)"/>
+  <rect class="s-node" x="20" y="282" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="308" text-anchor="middle">門市處理</text>
+  <path class="s-arrow" d="M115 322V374" marker-end="url(#tpn-ar)"/>
+  <g aria-label="人工催辦／逾期未收到回報時">
+    <rect class="s-dash s-dash-o" x="232" y="328" width="122" height="44" rx="5"/>
+    <text class="s-lbl s-o" x="293" y="346" text-anchor="middle">人工催辦</text>
+    <text class="s-sub s-o" x="293" y="363" text-anchor="middle">逾期未收到回報時</text>
+    <path class="s-arrow s-arrow-o" d="M232 350H120" marker-end="url(#tpn-ar-o)"/>
+  </g>
+  <rect class="s-node" x="20" y="376" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="402" text-anchor="middle">郵件回報</text>
+  <path class="s-arrow" d="M115 416V454" marker-end="url(#tpn-ar)"/>
+  <rect class="s-dash" x="10" y="456" width="210" height="104" rx="7"/>
+  <rect class="s-node" x="20" y="466" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="492" text-anchor="middle">判讀回信與登記</text>
+  <rect class="s-node" x="20" y="512" width="190" height="40" rx="5"/><text class="s-lbl" x="115" y="538" text-anchor="middle">彙整日報</text>
+  <rect class="s-dash" x="10" y="570" width="26" height="14" rx="3"/><text class="s-sub" x="46" y="581">虛線框：重複性人工行政作業</text>
+</svg>
+</div>
+</figure>
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/index.html">← 所有主題</a>
+  <span class="tp-dots"><a href="../showcase/trust-1.html" class="on" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/trust-2.html" class="" title="解法一｜客服後送系統"><i></i><span>解法一｜客服後送系統</span></a><a href="../showcase/trust-3.html" class="" title="解法二｜客服後送系統"><i></i><span>解法二｜客服後送系統</span></a><a href="../showcase/trust-4.html" class="" title="解法三｜客服後送系統"><i></i><span>解法三｜客服後送系統</span></a><a href="../showcase/trust-5.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/trust-2.html"><span class="tp-long">看解法一：客服後送系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>規則說明</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" open><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="on">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>規則說明</h1><span class="muted">系統怎麼算的：每條都有白話說明、公式和店裡的實際例子</span></div>
+
+<div class="rulecard"><h3>一天賣多少（零售日均）</h3>
+  <p>看最近 28 個「正常的」營業日的零售，剔除五大節、拜拜日、農曆七月和七月結束後 14 天；不夠就往前補。只算零售，批發另外加。</p>
+  <div class="formula">日均 ＝ 28 個合格日的淨零售量 ÷ 28</div>
+  <p class="small">例：素烤肉串 A10 7/16（四）～8/12（三） 共賣 60 包 → 60 ÷ 28 ＝ <b>2.14</b> 包／天。出處 [05:06–05:36]</p></div>
+<div class="rulecard"><h3>節日係數</h3>
+  <p>旺季要多備貨。同一天碰到兩個以上的係數，取大的，不要乘在一起。</p>
+  <div class="formula">當天零售 ＝ 日均 × 節日係數（取最大值）</div>
+  <p class="small">例：A10 是中秋烤肉料，9/18（五）～9/25（五） ×3.5 → 2.14 × 3.5 ＝ 7.50 包。目前設定 9 條。出處 [08:13–09:33]</p></div>
+<div class="rulecard"><h3>安全量</h3>
+  <p>要留幾天份不賣光：冷凍、常溫 3 天，冷藏 2 天（留太多會壞）。節日時先乘係數再乘天數。</p>
+  <div class="formula">安全量 ＝ 當天預估零售 × 安全天數</div>
+  <p class="small">例：A10 在 9/18（五）＝ 2.14 × 3.5 × 3 ＝ 22.50 包。出處 [05:53]</p></div>
+<div class="rulecard"><h3>要不要叫</h3>
+  <p>今天叫的貨，要過前置天數才到。看「到貨那天打烊」會剩多少，低於安全量今天就要叫。旺季的貨要在旺季第一天的前一天收好。</p>
+  <div class="formula">到貨日 D ＝ 今天 ＋ 前置天數；D 打烊結存 ＜ D 安全量 → 叫</div>
+  <p class="small">例：A10 9/18（五）旺季首日估剩 17.93，低於安全量 22.50 → 9/17（四）要收好，楓雅前置 3 天 → 今天 9/14（一）要叫。出處 [06:10]、[09:42]</p></div>
+<div class="rulecard"><h3>叫多少</h3>
+  <p>叫到可以撐一個禮拜，再加第 8 天的安全量，扣掉到貨前一晚還剩的；整箱叫、補到最低訂購量。</p>
+  <div class="formula">應補量 ＝ D 起 7 天需求 ＋ 第 8 天安全量 － D 前一晚結存；箱數 ＝ 無條件進位(應補量 ÷ 箱入數)，至少最低訂購量</div>
+  <p class="small">例：A10 ＝ 47.14 ＋ 22.50 － 27.57 ＝ <b>42.07</b> 包 → 2 箱 × 24 ＝ 48 包，NT$3,360。出處 [06:45–07:22]</p></div>
+<div class="rulecard"><h3>冷藏上限</h3>
+  <p>冷藏的不能叫一個禮拜，會放到快壞。叫的量不能超過「到貨那天到轉成即期前一天」賣得掉的量；超過就砍、往下取整箱；連最低訂購量都不夠就先不叫，請您判斷。</p>
+  <div class="formula">上限 ＝ D 到轉即期前一天的需求 － D 前一晚結存（最低 0）</div>
+  <p class="small">例：鮮豆皮 C06：日均 9.46包（28 日）。9/16（三）到貨日估剩 9.61，低於安全量 18.93。七天需求 66.25，加安全量 18.93，扣前晚 19.07，差 66.11包；冷藏上限只剩 0.00，不夠最低訂購量 1 箱，先填 0 箱，請您判斷。 出處 [07:24–07:59]</p></div>
+<div class="rulecard"><h3>前置天數修正與旺季加一天</h3>
+  <p>看那家最近 3 批「真的是他的問題」的貨平均晚幾天，準時算 0；平均晚 3 天以上就加上去（四捨五入）。店家自己要求延後或分批的不算。下單那天已經在旺季裡，再加 1 天。</p>
+  <p class="small">例：楓雅最近 3 批 <a data-static="">RV0119</a> 晚 0 天、<a data-static="">RV0123</a> 晚 3 天、<a data-static="">RV0130</a> 晚 4 天，平均 2.33 天，未達 3 天 → 維持 3 天。出處 [11:58]、[10:01]</p></div>
+<div class="rulecard"><h3>冷凍庫箱數</h3>
+  <p>每個冷凍品項的包數除以一箱幾包，不滿一箱算一箱，全部加起來。還沒送出的批發單、在路上的貨（到了那天）也要算。</p>
+  <div class="formula">占用 ＝ Σ 無條件進位(包數 ÷ 箱入數)；收貨尖峰＝先收貨、後出貨</div>
+  <p class="small">例：9/15（二） 收貨尖峰 91 箱、打烊 83 箱（容量 90，81 預警）。出處 [04:13]、[04:33]</p></div>
+<div class="rulecard"><h3>先到期先出與即期</h3>
+  <p>出貨先拿最早到期的那批；同一天到期的，先出比較早到的（設計）。距到期日不超過即期門檻就算即期，每天早上提醒。</p>
+  <p class="small">目前門檻：冷凍火鍋料 30 天、冷凍素肉 30 天、冷凍水餃 30 天、中秋烤肉料 30 天、冷凍調理包 30 天、冷藏豆製品 3 天、素三牲 30 天、常溫調理包 30 天、常溫乾貨醬料 30 天、堅果 30 天、常溫雜貨 30 天、泡芙 30 天。出處 [10:38–10:41]</p></div>
+
+<h2>名詞小幫手</h2>
+<table class="tbl small">
+
+<tr><td><b>在途</b></td><td>已經向供應商下單、還沒送到的貨。例：楓雅 9/12（六）的單，預計 9/15（二）到。</td></tr>
+<tr><td><b>即期</b></td><td>快到期了，距到期日不超過門檻天數。例：豆製品剩 3 天就算即期。</td></tr>
+<tr><td><b>安全量</b></td><td>留著不要賣光的量，避免突然多賣或晚到時斷貨。例：冷凍品留 3 天份。</td></tr>
+<tr><td><b>前置天數</b></td><td>從下單到貨送到要幾天。例：楓雅 3 天、太平洋 4 天。</td></tr>
+<tr><td><b>箱入數</b></td><td>一箱有幾包。叫貨要整箱叫。例：素烤肉串一箱 24 包。</td></tr>
+<tr><td><b>最低訂購量</b></td><td>供應商規定一次至少要叫幾箱。</td></tr>
+<tr><td><b>寄放</b></td><td>客人已經買下但還沒拿走、由門市代為保管的貨；不能賣給別人。</td></tr>
+<tr><td><b>寄售</b></td><td>供應商放在店裡賣、賣多少算多少的貨（例如巧洋的糕粿）；不是店家買斷的。在商品主檔勾「寄售」，哪一家都可以。</td></tr>
+<tr><td><b>收貨尖峰</b></td><td>一天裡冷凍庫最滿的時候：假設先收貨、後出貨。</td></tr>
+<tr><td><b>最晚可下單日</b></td><td>再晚就來不及在到貨日前補到安全量的那一天。</td></tr></table>
+<p class="hint">要用示範資料走一遍主流程，可以進入 <a data-static="">示範模式</a>（不寫入正式資料）。</p>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

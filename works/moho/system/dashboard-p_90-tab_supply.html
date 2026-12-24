@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_90-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_90-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_90-tab_products.html" class="">商品</a><a href="../system/dashboard-p_90-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_90-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_90-tab_supply.html" class="on">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_supply.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_supply.html" class="">近 28 天</a><a href="../system/dashboard-p_month-tab_supply.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_supply.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_supply.html" class="on">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 6/16（二）～9/13（日）（90 天）；比較的是前一段 3/18（三）～6/15（一）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 端午前 3 天到當天（6/16（二）～6/19（五），4 天）、農曆七月（8/13（四）～9/10（四），29 天）；
+  前期包含 清明前 3 天到當天（4/2（四）～4/5（日），4 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+<h2>供應商 <small class="muted">期間內到貨的；我們自己要求延後、分批的不算</small></h2>
+<table class="tbl small"><tr><th>供應商</th><th class="n">到貨次數</th><th class="n">準時率</th><th class="n" title="只算有晚到的那幾次；準時的不算進來">晚到時平均晚</th><th class="n">到貨完整率</th><th class="n">叫貨前置</th></tr>
+<tr><td>楓雅食品</td><td class="n">25</td>
+  <td class="n"><b class="tp-warn">79%</b></td>
+  <td class="n">3.0 天</td>
+  <td class="n"><a data-static="" class="">100%</a></td>
+  <td class="n">3 天</td></tr>
+<tr><td>太平洋食品</td><td class="n">25</td>
+  <td class="n"><b class="tp-warn">83%</b></td>
+  <td class="n">2.0 天</td>
+  <td class="n"><a data-static="" class="">100%</a></td>
+  <td class="n">4 天</td></tr>
+<tr><td>愛祥貿易</td><td class="n">12</td>
+  <td class="n"><b class="tp-warn">83%</b></td>
+  <td class="n">2.5 天</td>
+  <td class="n"><a data-static="" class="">100%</a></td>
+  <td class="n">5 天</td></tr>
+<tr><td>若葉實業</td><td class="n">14</td>
+  <td class="n"><b class="">92%</b></td>
+  <td class="n">2.0 天</td>
+  <td class="n"><a data-static="" class="">100%</a></td>
+  <td class="n">3 天</td></tr>
+<tr><td>長綺素食</td><td class="n">40</td>
+  <td class="n"><b class="">92%</b></td>
+  <td class="n">2.7 天</td>
+  <td class="n"><a data-static="" class="">100%</a></td>
+  <td class="n">2 天</td></tr>
+</table>
+<p class="small muted">完整率＝實到箱數 ÷ 訂購箱數。點完整率看那家的<a href="../system/arrivals.html">到貨單</a>；前置天數在<a href="../system/suppliers.html#lead">供應商管理</a>。<br>「晚到時平均晚」只算這段期間<b>有晚到</b>的那幾次，看他晚起來會晚多久；供應商管理的「最近 3 批平均晚」是最近 3 批一起平均、準時算 0，用來決定要不要加前置天數，所以兩個數字不一樣。</p>
+
+<h2>損耗 <small class="muted">報廢、送善緣，用進價算成本</small></h2>
+
+<p class="muted small">這段期間沒有報廢或送善緣。</p>
+
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

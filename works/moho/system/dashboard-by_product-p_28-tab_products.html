@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_28-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_28-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_28-tab_products.html" class="on">商品</a><a href="../system/dashboard-p_28-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_28-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_28-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_products.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_products.html" class="on">近 28 天</a><a href="../system/dashboard-p_month-tab_products.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_products.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_products.html" class="">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 8/17（一）～9/13（日）（28 天）；比較的是前一段 7/20（一）～8/16（日）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 農曆七月（8/17（一）～9/10（四），25 天）；
+  前期包含 農曆七月（8/13（四）～8/16（日），4 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+
+<div class="grid2">
+  <div class="card"><h3>成長最多 <small class="muted">營業額比前期增加最多的 5 項</small></h3><table class="tbl small"><tr><td>豆包雞（長綺）</td>
+  <td class="n muted">9,825 → 31,150</td>
+  <td class="n"><b class="tp-ok">+21,325</b> 元</td></tr>
+  <tr><td>豆包魚（長綺）</td>
+  <td class="n muted">10,870 → 31,150</td>
+  <td class="n"><b class="tp-ok">+20,280</b> 元</td></tr>
+  <tr><td>豆包肉（長綺）</td>
+  <td class="n muted">11,155 → 30,770</td>
+  <td class="n"><b class="tp-ok">+19,615</b> 元</td></tr>
+  <tr><td>高麗菜素水餃（楓雅）</td>
+  <td class="n muted">24,000 → 33,450</td>
+  <td class="n"><b class="tp-ok">+9,450</b> 元</td></tr>
+  <tr><td>豆包魚（若葉）</td>
+  <td class="n muted">3,990 → 12,920</td>
+  <td class="n"><b class="tp-ok">+8,930</b> 元</td></tr>
+  </table></div>
+  <div class="card"><h3>衰退最多 <small class="muted">營業額比前期減少最多的 5 項</small></h3><table class="tbl small"><tr><td>麻油猴頭菇</td>
+  <td class="n muted">16,020 → 11,520</td>
+  <td class="n"><b class="tp-bad">-4,500</b> 元</td></tr>
+  <tr><td>素貢丸（楓雅）</td>
+  <td class="n muted">54,700 → 52,710</td>
+  <td class="n"><b class="tp-bad">-1,990</b> 元</td></tr>
+  <tr><td>夏威夷豆</td>
+  <td class="n muted">15,620 → 14,300</td>
+  <td class="n"><b class="tp-bad">-1,320</b> 元</td></tr>
+  <tr><td>素麻婆豆腐</td>
+  <td class="n muted">9,090 → 7,975</td>
+  <td class="n"><b class="tp-bad">-1,115</b> 元</td></tr>
+  <tr><td>芋頭丸（太平洋）</td>
+  <td class="n muted">13,200 → 12,800</td>
+  <td class="n"><b class="tp-bad">-400</b> 元</td></tr>
+  </table>
+    
+    <p class="small muted">還沒有銷售紀錄（新品或封測商品，不算賣不動）：草莓鮮奶泡芙、鮮果布蕾泡芙、覆盆子鮮奶泡芙、蘭姆葡萄泡芙、藍莓優格泡芙、香橙優格泡芙、卡布奇諾泡芙、抹茶鮮奶泡芙、紅豆鮮奶泡芙、香芋布蕾泡芙、花生布蕾泡芙、芝麻布蕾泡芙、瑞士巧克力泡芙、酥皮特濃鮮奶泡芙、微笑小泡芙綜合口味6入、微笑小泡芙綜合口味12入</p></div>
+</div>
+<h2>銷售排行 <small class="muted">零售＋批發；照營業額排</small>
+  <span class="seg small"><a href="../system/dashboard-by_product-p_28-tab_products.html" class="on">依品項</a><a href="../system/dashboard-by_category-p_28-tab_products.html" class="">依品類</a></span></h2>
+<table class="tbl small">
+  <tr><th class="n">#</th><th>商品</th><th class="n">數量</th><th class="n">數量比前期</th><th style="width:22%">營業額</th><th class="n">批發占比</th><th class="n">毛利</th><th class="n">毛利率</th></tr>
+  <tr><td class="n">1</td>
+    <td><a data-static="">素貢丸（楓雅）</a></td>
+    <td class="n">666 包</td>
+    <td class="n"><span class="tp-bad">-5%</span></td>
+    <td><div class="hbar"><i style="width:100.0%"></i><span>52,710</span></div></td>
+    <td class="n">35%</td>
+    <td class="n">16,080</td><td class="n">30.5%</td></tr>
+  <tr><td class="n">2</td>
+    <td><a data-static="">香菇丸（楓雅）</a></td>
+    <td class="n">433 包</td>
+    <td class="n"><span class="tp-bad">-1%</span></td>
+    <td><div class="hbar"><i style="width:67.3%"></i><span>35,455</span></div></td>
+    <td class="n">18%</td>
+    <td class="n">11,640</td><td class="n">32.8%</td></tr>
+  <tr><td class="n">3</td>
+    <td><a data-static="">高麗菜素水餃（楓雅）</a></td>
+    <td class="n">231 包</td>
+    <td class="n"><span class="tp-ok">+44%</span></td>
+    <td><div class="hbar"><i style="width:63.5%"></i><span>33,450</span></div></td>
+    <td class="n">18%</td>
+    <td class="n">11,505</td><td class="n">34.4%</td></tr>
+  <tr><td class="n">4</td>
+    <td><a data-static="">豆包雞（長綺）</a></td>
+    <td class="n">344 個</td>
+    <td class="n"><span class="tp-ok">+221%</span></td>
+    <td><div class="hbar"><i style="width:59.1%"></i><span>31,150</span></div></td>
+    <td class="n">23%</td>
+    <td class="n">10,510</td><td class="n">33.7%</td></tr>
+  <tr><td class="n">5</td>
+    <td><a data-static="">豆包魚（長綺）</a></td>
+    <td class="n">344 個</td>
+    <td class="n"><span class="tp-ok">+192%</span></td>
+    <td><div class="hbar"><i style="width:59.1%"></i><span>31,150</span></div></td>
+    <td class="n">23%</td>
+    <td class="n">10,510</td><td class="n">33.7%</td></tr>
+  <tr><td class="n">6</td>
+    <td><a data-static="">豆包肉（長綺）</a></td>
+    <td class="n">340 個</td>
+    <td class="n"><span class="tp-ok">+181%</span></td>
+    <td><div class="hbar"><i style="width:58.4%"></i><span>30,770</span></div></td>
+    <td class="n">23%</td>
+    <td class="n">10,370</td><td class="n">33.7%</td></tr>
+  <tr><td class="n">7</td>
+    <td><a data-static="">素貢丸（太平洋）</a></td>
+    <td class="n">376 包</td>
+    <td class="n"><span class="tp-ok">+29%</span></td>
+    <td><div class="hbar"><i style="width:55.2%"></i><span>29,100</span></div></td>
+    <td class="n">16%</td>
+    <td class="n">10,300</td><td class="n">35.4%</td></tr>
+  <tr><td class="n">8</td>
+    <td><a data-static="">豆包（長綺）</a></td>
+    <td class="n">744 包</td>
+    <td class="n"><span class="tp-ok">+24%</span></td>
+    <td><div class="hbar"><i style="width:53.6%"></i><span>28,240</span></div></td>
+    <td class="n">22%</td>
+    <td class="n">9,640</td><td class="n">34.1%</td></tr>
+  <tr><td class="n">9</td>
+    <td><a data-static="">芋頭丸（楓雅）</a></td>
+    <td class="n">306 包</td>
+    <td class="n"><span class="tp-ok">+24%</span></td>
+    <td><div class="hbar"><i style="width:48.7%"></i><span>25,680</span></div></td>
+    <td class="n">6%</td>
+    <td class="n">8,850</td><td class="n">34.5%</td></tr>
+  <tr><td class="n">10</td>
+    <td><a data-static="">素雞塊</a></td>
+    <td class="n">257 包</td>
+    <td class="n"><span class="tp-ok">+32%</span></td>
+    <td><div class="hbar"><i style="width:47.9%"></i><span>25,250</span></div></td>
+    <td class="n">8%</td>
+    <td class="n">8,545</td><td class="n">33.8%</td></tr>
+  <tr><td class="n">11</td>
+    <td><a data-static="">高麗菜素水餃（太平洋）</a></td>
+    <td class="n">168 包</td>
+    <td class="n"><span class="tp-ok">+27%</span></td>
+    <td><div class="hbar"><i style="width:44.0%"></i><span>23,190</span></div></td>
+    <td class="n">8%</td>
+    <td class="n">8,070</td><td class="n">34.8%</td></tr>
+  <tr><td class="n">12</td>
+    <td><a data-static="">素甜不辣</a></td>
+    <td class="n">339 包</td>
+    <td class="n"><span class="tp-ok">+7%</span></td>
+    <td><div class="hbar"><i style="width:43.7%"></i><span>23,010</span></div></td>
+    <td class="n">15%</td>
+    <td class="n">7,755</td><td class="n">33.7%</td></tr>
+  <tr><td class="n">13</td>
+    <td><a data-static="">素肉片</a></td>
+    <td class="n">208 包</td>
+    <td class="n"><span class="tp-ok">+9%</span></td>
+    <td><div class="hbar"><i style="width:43.4%"></i><span>22,880</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">8,320</td><td class="n">36.4%</td></tr>
+  <tr><td class="n">14</td>
+    <td><a data-static="">腰果</a></td>
+    <td class="n">118 包</td>
+    <td class="n"><span class="tp-ok">+22%</span></td>
+    <td><div class="hbar"><i style="width:40.3%"></i><span>21,240</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">7,080</td><td class="n">33.3%</td></tr>
+  <tr><td class="n">15</td>
+    <td><a data-static="">素雞</a></td>
+    <td class="n">536 包</td>
+    <td class="n"><span class="tp-ok">+33%</span></td>
+    <td><div class="hbar"><i style="width:39.2%"></i><span>20,640</span></div></td>
+    <td class="n">16%</td>
+    <td class="n">7,240</td><td class="n">35.1%</td></tr>
+  <tr><td class="n">16</td>
+    <td><a data-static="">素魚餃</a></td>
+    <td class="n">252 包</td>
+    <td class="n"><span class="tp-bad">-4%</span></td>
+    <td><div class="hbar"><i style="width:38.2%"></i><span>20,160</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">7,560</td><td class="n">37.5%</td></tr>
+  <tr><td class="n">17</td>
+    <td><a data-static="">起司丸</a></td>
+    <td class="n">188 包</td>
+    <td class="n"><span class="tp-ok">+9%</span></td>
+    <td><div class="hbar"><i style="width:33.9%"></i><span>17,860</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">6,580</td><td class="n">36.8%</td></tr>
+  <tr><td class="n">18</td>
+    <td><a data-static="">香菇丸（太平洋）</a></td>
+    <td class="n">230 包</td>
+    <td class="n"><span class="tp-ok">+14%</span></td>
+    <td><div class="hbar"><i style="width:33.8%"></i><span>17,840</span></div></td>
+    <td class="n">15%</td>
+    <td class="n">6,340</td><td class="n">35.5%</td></tr>
+  <tr><td class="n">19</td>
+    <td><a data-static="">豆干</a></td>
+    <td class="n">521 包</td>
+    <td class="n"><span class="tp-ok">+6%</span></td>
+    <td><div class="hbar"><i style="width:33.0%"></i><span>17,395</span></div></td>
+    <td class="n">19%</td>
+    <td class="n">6,975</td><td class="n">40.1%</td></tr>
+  <tr><td class="n">20</td>
+    <td><a data-static="">核桃</a></td>
+    <td class="n">77 包</td>
+    <td class="n"><span class="tp-ok">+33%</span></td>
+    <td><div class="hbar"><i style="width:28.5%"></i><span>15,015</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">5,005</td><td class="n">33.3%</td></tr>
+  <tr class="more" style="display:none"><td class="n">21</td>
+    <td><a data-static="">夏威夷豆</a></td>
+    <td class="n">65 包</td>
+    <td class="n"><span class="tp-bad">-8%</span></td>
+    <td><div class="hbar"><i style="width:27.1%"></i><span>14,300</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">4,550</td><td class="n">31.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">22</td>
+    <td><a data-static="">鮮豆皮</a></td>
+    <td class="n">263 包</td>
+    <td class="n"><span class="tp-bad">-1%</span></td>
+    <td><div class="hbar"><i style="width:24.9%"></i><span>13,150</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">5,260</td><td class="n">40.0%</td></tr>
+  <tr class="more" style="display:none"><td class="n">23</td>
+    <td><a data-static="">豆包魚（若葉）</a></td>
+    <td class="n">136 個</td>
+    <td class="n"><span class="tp-ok">+224%</span></td>
+    <td><div class="hbar"><i style="width:24.5%"></i><span>12,920</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">5,032</td><td class="n">38.9%</td></tr>
+  <tr class="more" style="display:none"><td class="n">24</td>
+    <td><a data-static="">芋頭丸（太平洋）</a></td>
+    <td class="n">160 包</td>
+    <td class="n"><span class="tp-bad">-3%</span></td>
+    <td><div class="hbar"><i style="width:24.3%"></i><span>12,800</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">4,800</td><td class="n">37.5%</td></tr>
+  <tr class="more" style="display:none"><td class="n">25</td>
+    <td><a data-static="">豆包雞（若葉）</a></td>
+    <td class="n">131 個</td>
+    <td class="n"><span class="tp-ok">+147%</span></td>
+    <td><div class="hbar"><i style="width:23.6%"></i><span>12,445</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">4,847</td><td class="n">38.9%</td></tr>
+  <tr class="more" style="display:none"><td class="n">26</td>
+    <td><a data-static="">烤麩</a></td>
+    <td class="n">253 包</td>
+    <td class="n"><span class="tp-ok">+25%</span></td>
+    <td><div class="hbar"><i style="width:22.7%"></i><span>11,944</span></div></td>
+    <td class="n">6%</td>
+    <td class="n">4,354</td><td class="n">36.5%</td></tr>
+  <tr class="more" style="display:none"><td class="n">27</td>
+    <td><a data-static="">豆包肉（若葉）</a></td>
+    <td class="n">125 個</td>
+    <td class="n"><span class="tp-ok">+212%</span></td>
+    <td><div class="hbar"><i style="width:22.5%"></i><span>11,875</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">4,625</td><td class="n">38.9%</td></tr>
+  <tr class="more" style="display:none"><td class="n">28</td>
+    <td><a data-static="">素香腸（楓雅）</a></td>
+    <td class="n">125 包</td>
+    <td class="n"><span class="tp-ok">+10%</span></td>
+    <td><div class="hbar"><i style="width:22.1%"></i><span>11,637</span></div></td>
+    <td class="n">9%</td>
+    <td class="n">4,137</td><td class="n">35.6%</td></tr>
+  <tr class="more" style="display:none"><td class="n">29</td>
+    <td><a data-static="">麻油猴頭菇</a></td>
+    <td class="n">64 盒</td>
+    <td class="n"><span class="tp-bad">-31%</span></td>
+    <td><div class="hbar"><i style="width:21.9%"></i><span>11,520</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,840</td><td class="n">33.3%</td></tr>
+  <tr class="more" style="display:none"><td class="n">30</td>
+    <td><a data-static="">素咖哩</a></td>
+    <td class="n">204 包</td>
+    <td class="n"><span class="tp-ok">+17%</span></td>
+    <td><div class="hbar"><i style="width:20.9%"></i><span>11,020</span></div></td>
+    <td class="n">8%</td>
+    <td class="n">3,880</td><td class="n">35.2%</td></tr>
+  <tr class="more" style="display:none"><td class="n">31</td>
+    <td><a data-static="">麵輪</a></td>
+    <td class="n">252 包</td>
+    <td class="n"><span class="tp-ok">+13%</span></td>
+    <td><div class="hbar"><i style="width:20.8%"></i><span>10,944</span></div></td>
+    <td class="n">14%</td>
+    <td class="n">3,888</td><td class="n">35.5%</td></tr>
+  <tr class="more" style="display:none"><td class="n">32</td>
+    <td><a data-static="">佛跳牆</a></td>
+    <td class="n">31 盒</td>
+    <td class="n"><span class="tp-ok">+41%</span></td>
+    <td><div class="hbar"><i style="width:20.6%"></i><span>10,850</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">4,030</td><td class="n">37.1%</td></tr>
+  <tr class="more" style="display:none"><td class="n">33</td>
+    <td><a data-static="">素滷肉燥</a></td>
+    <td class="n">182 包</td>
+    <td class="n"><span class="tp-ok">+57%</span></td>
+    <td><div class="hbar"><i style="width:18.1%"></i><span>9,530</span></div></td>
+    <td class="n">23%</td>
+    <td class="n">3,160</td><td class="n">33.2%</td></tr>
+  <tr class="more" style="display:none"><td class="n">34</td>
+    <td><a data-static="">素肉乾（原味）</a></td>
+    <td class="n">99 包</td>
+    <td class="n"><span class="tp-ok">+34%</span></td>
+    <td><div class="hbar"><i style="width:17.8%"></i><span>9,405</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,465</td><td class="n">36.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">35</td>
+    <td><a data-static="">義大利初榨橄欖油</a></td>
+    <td class="n">29 瓶</td>
+    <td class="n"><span class="tp-ok">+12%</span></td>
+    <td><div class="hbar"><i style="width:17.6%"></i><span>9,280</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,900</td><td class="n">31.2%</td></tr>
+  <tr class="more" style="display:none"><td class="n">36</td>
+    <td><a data-static="">素百頁豆腐</a></td>
+    <td class="n">118 包</td>
+    <td class="n"><span class="tp-ok">+2%</span></td>
+    <td><div class="hbar"><i style="width:17.5%"></i><span>9,200</span></div></td>
+    <td class="n">11%</td>
+    <td class="n">3,300</td><td class="n">35.9%</td></tr>
+  <tr class="more" style="display:none"><td class="n">37</td>
+    <td><a data-static="">素肉鬆</a></td>
+    <td class="n">75 罐</td>
+    <td class="n"><span class="tp-ok">+10%</span></td>
+    <td><div class="hbar"><i style="width:17.1%"></i><span>9,000</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,000</td><td class="n">33.3%</td></tr>
+  <tr class="more" style="display:none"><td class="n">38</td>
+    <td><a data-static="">素烤肉串</a></td>
+    <td class="n">79 包</td>
+    <td class="n"><span class="tp-ok">+36%</span></td>
+    <td><div class="hbar"><i style="width:16.5%"></i><span>8,690</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,160</td><td class="n">36.4%</td></tr>
+  <tr class="more" style="display:none"><td class="n">39</td>
+    <td><a data-static="">原味起司條</a></td>
+    <td class="n">104 包</td>
+    <td class="n"><span class="tp-ok">+13%</span></td>
+    <td><div class="hbar"><i style="width:15.8%"></i><span>8,320</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,120</td><td class="n">37.5%</td></tr>
+  <tr class="more" style="display:none"><td class="n">40</td>
+    <td><a data-static="">素麻婆豆腐</a></td>
+    <td class="n">145 包</td>
+    <td class="n"><span class="tp-bad">-17%</span></td>
+    <td><div class="hbar"><i style="width:15.1%"></i><span>7,975</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,900</td><td class="n">36.4%</td></tr>
+  <tr class="more" style="display:none"><td class="n">41</td>
+    <td><a data-static="">豆包（若葉）</a></td>
+    <td class="n">194 包</td>
+    <td class="n"><span class="tp-ok">+4%</span></td>
+    <td><div class="hbar"><i style="width:14.7%"></i><span>7,760</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">3,104</td><td class="n">40.0%</td></tr>
+  <tr class="more" style="display:none"><td class="n">42</td>
+    <td><a data-static="">素雞肉串</a></td>
+    <td class="n">75 包</td>
+    <td class="n"><span class="tp-ok">+19%</span></td>
+    <td><div class="hbar"><i style="width:14.2%"></i><span>7,500</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,625</td><td class="n">35.0%</td></tr>
+  <tr class="more" style="display:none"><td class="n">43</td>
+    <td><a data-static="">漢方十全大補湯</a></td>
+    <td class="n">32 盒</td>
+    <td class="n"><span class="tp-ok">+3%</span></td>
+    <td><div class="hbar"><i style="width:14.0%"></i><span>7,360</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,560</td><td class="n">34.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">44</td>
+    <td><a data-static="">高湯塊</a></td>
+    <td class="n">104 盒</td>
+    <td class="n"><span class="tp-ok">+6%</span></td>
+    <td><div class="hbar"><i style="width:13.8%"></i><span>7,280</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,600</td><td class="n">35.7%</td></tr>
+  <tr class="more" style="display:none"><td class="n">45</td>
+    <td><a data-static="">香菇素蠔油</a></td>
+    <td class="n">65 瓶</td>
+    <td class="n"><span class="tp-ok">+14%</span></td>
+    <td><div class="hbar"><i style="width:13.6%"></i><span>7,150</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,600</td><td class="n">36.4%</td></tr>
+  <tr class="more" style="display:none"><td class="n">46</td>
+    <td><a data-static="">玉米濃湯粉包</a></td>
+    <td class="n">74 盒</td>
+    <td class="n"><span class="tp-ok">+19%</span></td>
+    <td><div class="hbar"><i style="width:13.3%"></i><span>7,030</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,590</td><td class="n">36.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">47</td>
+    <td><a data-static="">素肉乾（黑胡椒）</a></td>
+    <td class="n">73 包</td>
+    <td class="n"><span class="tp-ok">+7%</span></td>
+    <td><div class="hbar"><i style="width:13.2%"></i><span>6,935</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,555</td><td class="n">36.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">48</td>
+    <td><a data-static="">素肉乾（辣味）</a></td>
+    <td class="n">65 包</td>
+    <td class="n"><span class="tp-ok">+12%</span></td>
+    <td><div class="hbar"><i style="width:11.7%"></i><span>6,175</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,275</td><td class="n">36.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">49</td>
+    <td><a data-static="">辣味起司條</a></td>
+    <td class="n">70 包</td>
+    <td class="n"><span class="tp-ok">+27%</span></td>
+    <td><div class="hbar"><i style="width:10.6%"></i><span>5,600</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,100</td><td class="n">37.5%</td></tr>
+  <tr class="more" style="display:none"><td class="n">50</td>
+    <td><a data-static="">素米血</a></td>
+    <td class="n">76 包</td>
+    <td class="n"><span class="tp-ok">+19%</span></td>
+    <td><div class="hbar"><i style="width:10.1%"></i><span>5,320</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">1,900</td><td class="n">35.7%</td></tr>
+  <tr class="more" style="display:none"><td class="n">51</td>
+    <td><a data-static="">素香腸（太平洋）</a></td>
+    <td class="n">58 包</td>
+    <td class="n"><span class="tp-ok">+12%</span></td>
+    <td><div class="hbar"><i style="width:9.9%"></i><span>5,220</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">2,030</td><td class="n">38.9%</td></tr>
+  <tr class="more" style="display:none"><td class="n">52</td>
+    <td><a data-static="">素壽桃</a></td>
+    <td class="n">355 個</td>
+    <td class="n"><span class="muted">新</span></td>
+    <td><div class="hbar"><i style="width:8.4%"></i><span>4,425</span></div></td>
+    <td class="n">81%</td>
+    <td class="n">1,585</td><td class="n">35.8%</td></tr>
+  <tr class="more" style="display:none"><td class="n">53</td>
+    <td><a data-static="">發糕</a></td>
+    <td class="n">180 個</td>
+    <td class="n"><span class="muted">新</span></td>
+    <td><div class="hbar"><i style="width:7.1%"></i><span>3,750</span></div></td>
+    <td class="n">80%</td>
+    <td class="n">1,590</td><td class="n">42.4%</td></tr>
+  <tr class="more" style="display:none"><td class="n">54</td>
+    <td><a data-static="">紅龜粿</a></td>
+    <td class="n">114 個</td>
+    <td class="n"><span class="muted">新</span></td>
+    <td><div class="hbar"><i style="width:5.4%"></i><span>2,820</span></div></td>
+    <td class="n">85%</td>
+    <td class="n">1,110</td><td class="n">39.4%</td></tr>
+  
+</table>
+<p><button type="button" class="btn small" onclick="document.querySelectorAll('tr.more').forEach(t => t.style.display = ''); this.remove()">顯示全部 54 項</button></p>
+<p class="small muted">零售的數量已經扣掉退貨。毛利＝營業額 − 進貨成本；寄售和沒填進價的顯示「—」。每項商品的定位（明星、主力、潛力、待檢討）在「<a href="../system/dashboard-p_28-tab_profit.html#quad">獲利</a>」。</p>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

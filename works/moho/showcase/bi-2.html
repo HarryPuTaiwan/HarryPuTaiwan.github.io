@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>市場分析與營運儀表板｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/bi-1.html" data-next="../showcase/bi-3.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Business Intelligence</p>
+  <h1><span class="tp-icon">📊</span><span>市場分析與營運儀表板</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide  has-big has-viz">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>02</b>解法一｜AI 營運系統</p>
+    <h2 style="--k:1">單一儀表板掌握營運全貌</h2>
+    <ul><li style="--k:2">六個面向，共用同一段期間</li><li style="--k:3">每個數字都跟前期比</li><li style="--k:4">碰到節日自動標出來</li></ul>
+    
+    
+    
+    
+    <p class="tp-case" style="--k:7"><b>應用情境</b>選擇「本月」，六個分頁同時切到同一段期間，並與上月同期比較。</p>
+    
+    <p class="tp-demo" style="--k:7"><a class="tp-demobtn" href="../system/dashboard-show_dashboard.html">
+      <small>AI 營運系統</small><span>看實際畫面：儀表板 <b>→</b></span></a>
+      </p>
+    
+  </div>
+  
+  
+  
+  <figure class="tp-viz" data-viz="sales">
+    <div class="tp-viz-body"><noscript>這一頁的圖需要開啟 JavaScript。</noscript></div>
+    <figcaption>近 28 天（8/17–9/13）｜教學示範資料，系統計算</figcaption>
+    <script type="application/json">{"caption": "\u8fd1 28 \u5929\uff088/17\u20139/13\uff09\uff5c\u6559\u5b78\u793a\u7bc4\u8cc7\u6599\uff0c\u7cfb\u7d71\u5373\u6642\u8a08\u7b97", "days": [{"d": "8/17", "fest": true, "retail": 21381, "wholesale": 0}, {"d": "8/18", "fest": true, "retail": 26689, "wholesale": 0}, {"d": "8/19", "fest": true, "retail": 26587, "wholesale": 898}, {"d": "8/20", "fest": true, "retail": 26265, "wholesale": 26760}, {"d": "8/21", "fest": true, "retail": 24260, "wholesale": 0}, {"d": "8/22", "fest": true, "retail": 34093, "wholesale": 1747}, {"d": "8/23", "fest": true, "retail": 31020, "wholesale": 0}, {"d": "8/24", "fest": true, "retail": 21405, "wholesale": 2532}, {"d": "8/25", "fest": true, "retail": 24730, "wholesale": 0}, {"d": "8/26", "fest": true, "retail": 23222, "wholesale": 598}, {"d": "8/27", "fest": true, "retail": 25766, "wholesale": 27620}, {"d": "8/28", "fest": true, "retail": 27282, "wholesale": 0}, {"d": "8/29", "fest": true, "retail": 34452, "wholesale": 12164}, {"d": "8/30", "fest": true, "retail": 30676, "wholesale": 0}, {"d": "8/31", "fest": true, "retail": 20396, "wholesale": 0}, {"d": "9/1", "fest": true, "retail": 25339, "wholesale": 0}, {"d": "9/2", "fest": true, "retail": 24740, "wholesale": 0}, {"d": "9/3", "fest": true, "retail": 25951, "wholesale": 6788}, {"d": "9/4", "fest": true, "retail": 27589, "wholesale": 0}, {"d": "9/5", "fest": true, "retail": 34808, "wholesale": 4066}, {"d": "9/6", "fest": true, "retail": 33303, "wholesale": 0}, {"d": "9/7", "fest": true, "retail": 21999, "wholesale": 0}, {"d": "9/8", "fest": true, "retail": 24635, "wholesale": 0}, {"d": "9/9", "fest": true, "retail": 26613, "wholesale": 968}, {"d": "9/10", "fest": true, "retail": 27835, "wholesale": 5820}, {"d": "9/11", "fest": false, "retail": 13338, "wholesale": 0}, {"d": "9/12", "fest": false, "retail": 21818, "wholesale": 6875}, {"d": "9/13", "fest": false, "retail": 20287, "wholesale": 0}], "days_n": 28, "events": ["\u8fb2\u66c6\u4e03\u6708"], "fest_n": 25, "pct": 27.049882334786467, "retail": 726479, "total": 823315, "type": "sales", "wholesale": 96836}</script>
+  </figure>
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/bi-1.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/bi-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/bi-2.html" class="on" title="解法一｜AI 營運系統"><i></i><span>解法一｜AI 營運系統</span></a><a href="../showcase/bi-3.html" class="" title="解法二｜AI 營運系統"><i></i><span>解法二｜AI 營運系統</span></a><a href="../showcase/bi-4.html" class="" title="解法三｜AI 營運系統"><i></i><span>解法三｜AI 營運系統</span></a><a href="../showcase/bi-5.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/bi-3.html"><span class="tp-long">看解法二：AI 營運系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+<script src="../assets/showcase_bi.js" defer></script>
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

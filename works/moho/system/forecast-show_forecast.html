@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>需求預估</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<link rel="stylesheet" href="../assets/spotlight.css">
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" open><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="on">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>需求預估</h1></div>
+<div class="grid2">
+<div class="card">
+  <h3>28 個合格日</h3>
+  <p>7/16（四）～8/12（三），共 28 天。</p>
+  <p class="small muted">不算五大節、拜拜日、農曆七月整月和七月後 14 天，往前補到 28 天。只算零售，批發另外加。</p>
+  <details class="calc"><summary>這次剔除的日期（32 天）</summary>
+    <p class="small">8/13（四） 農曆七月；8/14（五） 農曆七月；8/15（六） 農曆七月；8/16（日） 農曆七月；8/17（一） 農曆七月；8/18（二） 農曆七月；8/19（三） 農曆七月；8/20（四） 農曆七月；8/21（五） 農曆七月；8/22（六） 農曆七月；8/23（日） 農曆七月；8/24（一） 農曆七月；8/25（二） 農曆七月；8/26（三） 農曆七月；8/27（四） 中元（拜拜日）；8/28（五） 農曆七月；8/29（六） 農曆七月；8/30（日） 農曆七月；8/31（一） 農曆七月；9/1（二） 農曆七月；9/2（三） 農曆七月；9/3（四） 農曆七月；9/4（五） 農曆七月；9/5（六） 農曆七月；9/6（日） 農曆七月；9/7（一） 農曆七月；9/8（二） 農曆七月；9/9（三） 農曆七月；9/10（四） 農曆七月；9/11（五） 七月結束後 14 天；9/12（六） 七月結束後 14 天；9/13（日） 七月結束後 14 天</p></details>
+</div>
+<div class="card">
+  <h3>星期係數 <small class="muted">一週裡哪天賣得多、哪天賣得少</small></h3>
+  
+  <table class="tbl small wdtbl"><tr><th></th><th class="n">週一</th><th class="n">週二</th><th class="n">週三</th><th class="n">週四</th><th class="n">週五</th><th class="n">週六</th><th class="n">週日</th></tr>
+  <tr><td>全店平均</td><td class="n wd-down">0.76</td><td class="n ">0.96</td><td class="n ">0.95</td><td class="n ">0.95</td><td class="n ">0.93</td><td class="n wd-up">1.24</td><td class="n wd-up">1.21</td></tr>
+  <tr><td>素烤肉串<br><small class="muted">A10・用自己的銷量算</small></td><td class="n ">1.05</td><td class="n wd-down">0.47</td><td class="n wd-down">0.82</td><td class="n wd-up">1.17</td><td class="n ">1.05</td><td class="n wd-up">1.28</td><td class="n wd-up">1.17</td></tr></table>
+  <p class="small">1.00 是平常；<span class="wd-up">1.30</span> 表示那天大約賣平常的 1.3 倍，<span class="wd-down">0.80</span> 表示少兩成。第二列是下面「品項日均」選的品項，換品項這裡跟著換。</p>
+  <details class="why"><summary>怎麼算、有沒有用在叫貨</summary><p>用同樣 28 個合格日，算每個星期幾平均賣多少，再除以整體平均；七天加起來是 7，一週總量不變，只是把量挪到賣得多的那幾天。
+    品項本身 28 天賣不到 28 個單位，就改用同品類合計的；同品類也太少，就用全店的。<br>
+    目前叫貨建議預設<b>不乘</b>星期係數（規則版）；只有在下面「星期係數要不要用」切換過的品類才會乘。</p></details>
+</div>
+</div>
+
+<h2>節日係數</h2>
+<table class="tbl small"><tr><th>期間</th><th>起訖</th><th>品類</th><th class="n">倍數</th><th>依據</th></tr>
+<tr><td>農曆七月：素三牲</td><td class="nowrap">8/13（四）～9/10（四）</td><td>素三牲</td><td class="n">×5.0</td><td class="small">[08:13]</td></tr><tr><td>農曆七月：素料</td><td class="nowrap">8/13（四）～9/10（四）</td><td>中秋烤肉料、冷凍水餃、冷凍火鍋料、冷凍素肉、冷凍調理包、冷藏豆製品、堅果、常溫乾貨醬料、常溫調理包、常溫雜貨、泡芙、素三牲</td><td class="n">×1.3</td><td class="small">[08:13]；素料品類依設定</td></tr><tr><td>七月結束後 14 天：素三牲</td><td class="nowrap">9/11（五）～9/24（四）</td><td>素三牲</td><td class="n">×0.6</td><td class="small">[08:29–08:34]</td></tr><tr><td>中秋前 7 天到中秋：烤肉料</td><td class="nowrap">9/18（五）～9/25（五）</td><td>中秋烤肉料</td><td class="n">×3.5</td><td class="small">[08:37–08:44]</td></tr><tr><td>冬季：火鍋料與冷凍調理包</td><td class="nowrap">11/1（日）～2027/2/28（日）</td><td>冷凍火鍋料、冷凍調理包</td><td class="n">×1.8</td><td class="small">[08:44]</td></tr><tr><td>清明前 3 天到當天：素三牲</td><td class="nowrap">4/2（四）～4/5（日）</td><td>素三牲</td><td class="n">×2.0</td><td class="small">[08:44]</td></tr><tr><td>端午前 3 天到當天：素三牲</td><td class="nowrap">6/16（二）～6/19（五）</td><td>素三牲</td><td class="n">×2.0</td><td class="small">[08:44]</td></tr><tr><td>過年前兩週（暫定，待核定）</td><td class="nowrap">2/3（二）～2/16（一）</td><td>@佛跳牆、堅果、素三牲</td><td class="n">×3.0</td><td class="small">[08:44]；起訖日待店家核定</td></tr><tr><td>過年前兩週（暫定，待核定）</td><td class="nowrap">2027/1/23（六）～2027/2/5（五）</td><td>@佛跳牆、堅果、素三牲</td><td class="n">×3.0</td><td class="small">[08:44]；起訖日待店家核定</td></tr></table>
+<details class="why"><summary>節日係數規則</summary><p>同一天碰到好幾個節日係數，取最大的、不相乘；夏天不打折；初一十五、神明生日、冬至、尾牙不調整。要改到 <a data-static="">店家設定</a>。</p></details>
+
+<h2>品項日均 <small class="muted">完整精度計算，只在顯示時四捨五入</small></h2>
+<form class="row"><select name="pid" onchange="staticNotice()"><option value="A01" >A01 素貢丸</option><option value="A02" >A02 起司丸</option><option value="A03" >A03 香菇丸</option><option value="A04" >A04 芋頭丸</option><option value="A05" >A05 素魚餃</option><option value="A06" >A06 素甜不辣</option><option value="A07" >A07 素肉片</option><option value="A08" >A08 高麗菜素水餃</option><option value="A09" >A09 素香腸</option><option value="A10" selected>A10 素烤肉串</option><option value="A11" >A11 素百頁豆腐</option><option value="A12" >A12 麻油猴頭菇</option><option value="A13" >A13 佛跳牆</option><option value="A14" >A14 漢方十全大補湯</option><option value="B01" >B01 素貢丸</option><option value="B02" >B02 香菇丸</option><option value="B03" >B03 芋頭丸</option><option value="B04" >B04 素雞塊</option><option value="B05" >B05 高麗菜素水餃</option><option value="B06" >B06 素香腸</option><option value="B07" >B07 素雞肉串</option><option value="B08" >B08 素米血</option><option value="C01" >C01 豆包</option><option value="C02" >C02 素雞</option><option value="C03" >C03 烤麩</option><option value="C04" >C04 麵輪</option><option value="C05" >C05 豆干</option><option value="C06" >C06 鮮豆皮</option><option value="C07" >C07 豆包雞</option><option value="C08" >C08 豆包魚</option><option value="C09" >C09 豆包肉</option><option value="D01" >D01 豆包</option><option value="D02" >D02 豆包雞</option><option value="D03" >D03 豆包魚</option><option value="D04" >D04 豆包肉</option><option value="D05" >D05 素咖哩</option><option value="D06" >D06 素麻婆豆腐</option><option value="D07" >D07 素滷肉燥</option><option value="D08" >D08 素肉乾（原味）</option><option value="D09" >D09 素肉乾（黑胡椒）</option><option value="D10" >D10 素肉乾（辣味）</option><option value="D11" >D11 素肉鬆</option><option value="D12" >D12 香菇素蠔油</option><option value="E01" >E01 素壽桃</option><option value="E02" >E02 發糕</option><option value="E03" >E03 紅龜粿</option><option value="F01" >F01 腰果</option><option value="F02" >F02 核桃</option><option value="F03" >F03 夏威夷豆</option><option value="F04" >F04 高湯塊</option><option value="F05" >F05 原味起司條</option><option value="F06" >F06 辣味起司條</option><option value="F07" >F07 玉米濃湯粉包</option><option value="F08" >F08 義大利初榨橄欖油</option><option value="Z01" >Z01 草莓鮮奶泡芙</option><option value="Z03" >Z03 鮮果布蕾泡芙</option><option value="Z04" >Z04 覆盆子鮮奶泡芙</option><option value="Z05" >Z05 蘭姆葡萄泡芙</option><option value="Z06" >Z06 藍莓優格泡芙</option><option value="Z07" >Z07 香橙優格泡芙</option><option value="Z08" >Z08 卡布奇諾泡芙</option><option value="Z09" >Z09 抹茶鮮奶泡芙</option><option value="Z10" >Z10 紅豆鮮奶泡芙</option><option value="Z11" >Z11 香芋布蕾泡芙</option><option value="Z12" >Z12 花生布蕾泡芙</option><option value="Z13" >Z13 芝麻布蕾泡芙</option><option value="Z14" >Z14 瑞士巧克力泡芙</option><option value="Z15" >Z15 酥皮特濃鮮奶泡芙</option><option value="Z16" >Z16 微笑小泡芙綜合口味6入</option><option value="Z17" >Z17 微笑小泡芙綜合口味12入</option></select></form>
+
+<p>素烤肉串：60 ÷ 28 = <b>2.14</b> 包／天。
+  <a data-static="">看逐日試算 →</a></p>
+
+<h2 id="validation">星期係數要不要用？ <small class="muted">預測校驗：規則版 vs 星期係數版</small></h2>
+<p class="hint">拿最近 6 週，每一天都只用「當時已經有的資料」預測一次，再跟實際賣的比。<b>規則版</b>＝日均 × 節日係數（目前叫貨用的）；<b>星期係數版</b>＝再乘上星期係數。
+  表裡的 % 是「預測和實際差多少」，越小越準。</p>
+<div style="overflow-x:auto">
+<table class="tbl small valtbl">
+  <tr><th rowspan="2">品類</th><th colspan="6" class="c">每週哪個比較準（滑鼠移上去看誤差）</th>
+    <th colspan="2" class="c">6 週平均差多少</th><th rowspan="2" class="c">最近 4 週<br>星期係數版贏</th><th rowspan="2">結論</th><th rowspan="2">目前使用</th></tr>
+  <tr><th class="c">8/3週</th><th class="c">8/10週</th><th class="c">8/17週<br><small class="muted">近4週</small></th><th class="c">8/24週<br><small class="muted">近4週</small></th><th class="c">8/31週<br><small class="muted">近4週</small></th><th class="c">9/7週<br><small class="muted">近4週</small></th><th class="n">規則版</th><th class="n">星期係數版</th></tr>
+  
+  <tr><td>中秋烤肉料</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 49%、星期係數版差 55%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 52%、星期係數版差 51%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 52%、星期係數版差 56%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 58%、星期係數版差 57%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 55%、星期係數版差 65%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 58%、星期係數版差 58%">星期</span></td>
+    <td class="n v-best">54%</td>
+    <td class="n ">57%</td>
+    <td class="c">2 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>冷凍水餃</td>
+    
+    <td class="c"><span class="vbadge v-wd" title="規則版差 61%、星期係數版差 56%">星期</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 40%、星期係數版差 39%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 28%、星期係數版差 32%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 27%、星期係數版差 36%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 32%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 50%、星期係數版差 49%">星期</span></td>
+    <td class="n v-best">38%</td>
+    <td class="n ">39%</td>
+    <td class="c">1 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>冷凍火鍋料</td>
+    
+    <td class="c"><span class="vbadge v-wd" title="規則版差 31%、星期係數版差 31%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 35%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 32%、星期係數版差 31%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 31%、星期係數版差 32%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 25%、星期係數版差 23%">星期</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 36%、星期係數版差 35%">星期</span></td>
+    <td class="n ">31%</td>
+    <td class="n v-best">31%</td>
+    <td class="c">3 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>冷凍素肉</td>
+    
+    <td class="c"><span class="vbadge v-wd" title="規則版差 36%、星期係數版差 32%">星期</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 39%、星期係數版差 29%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 26%、星期係數版差 31%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 22%、星期係數版差 27%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 41%、星期係數版差 38%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 40%">規則</span></td>
+    <td class="n v-best">32%</td>
+    <td class="n ">33%</td>
+    <td class="c">1 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>冷凍調理包</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 63%、星期係數版差 68%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 58%、星期係數版差 75%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 75%、星期係數版差 86%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 80%、星期係數版差 89%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 68%、星期係數版差 57%">星期</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 99%、星期係數版差 97%">星期</span></td>
+    <td class="n v-best">73%</td>
+    <td class="n ">77%</td>
+    <td class="c">2 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>冷藏豆製品</td>
+    
+    <td class="c"><span class="vbadge v-wd" title="規則版差 30%、星期係數版差 29%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 26%、星期係數版差 30%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 31%、星期係數版差 29%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 34%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 25%、星期係數版差 25%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 28%、星期係數版差 30%">規則</span></td>
+    <td class="n v-best">29%</td>
+    <td class="n ">30%</td>
+    <td class="c">1 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>堅果</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 43%、星期係數版差 46%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 44%、星期係數版差 50%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 50%、星期係數版差 68%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 55%、星期係數版差 47%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 49%、星期係數版差 53%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 48%、星期係數版差 61%">規則</span></td>
+    <td class="n v-best">48%</td>
+    <td class="n ">55%</td>
+    <td class="c">1 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>常溫乾貨醬料</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 54%、星期係數版差 62%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 49%、星期係數版差 40%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 44%、星期係數版差 57%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 44%、星期係數版差 49%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 55%、星期係數版差 58%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 51%、星期係數版差 53%">規則</span></td>
+    <td class="n v-best">50%</td>
+    <td class="n ">52%</td>
+    <td class="c">0 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>常溫調理包</td>
+    
+    <td class="c"><span class="vbadge v-wd" title="規則版差 47%、星期係數版差 44%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 31%、星期係數版差 33%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 33%、星期係數版差 32%">星期</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 37%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 32%、星期係數版差 46%">規則</span></td>
+    <td class="c"><span class="vbadge v-wd" title="規則版差 33%、星期係數版差 32%">星期</span></td>
+    <td class="n v-best">34%</td>
+    <td class="n ">37%</td>
+    <td class="c">2 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>常溫雜貨</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 56%、星期係數版差 57%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 56%、星期係數版差 63%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 54%、星期係數版差 57%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 33%、星期係數版差 40%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 44%、星期係數版差 45%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 64%、星期係數版差 74%">規則</span></td>
+    <td class="n v-best">50%</td>
+    <td class="n ">55%</td>
+    <td class="c">0 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+  <tr><td>素三牲</td>
+    
+    <td class="c"><span class="vbadge v-rule" title="規則版差 62%、星期係數版差 65%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 33%、星期係數版差 55%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 30%、星期係數版差 44%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 35%、星期係數版差 40%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 30%、星期係數版差 46%">規則</span></td>
+    <td class="c"><span class="vbadge v-rule" title="規則版差 41%、星期係數版差 47%">規則</span></td>
+    <td class="n v-best">34%</td>
+    <td class="n ">46%</td>
+    <td class="c">0 / 4</td>
+    <td><span class="muted">維持規則版</span></td>
+    <td>規則版</td></tr>
+  
+</table></div>
+<div class="card">
+  <h3>切換品類的預測方式</h3>
+  <p class="small">最近 4 週星期係數版都比較準（4 / 4）的品類才能切換；切換會留紀錄，可以隨時改回。目前可以切換：沒有。</p>
+  <form method="post" action="/forecast/model" class="row">
+    <select name="category"><option>冷凍火鍋料</option><option>冷凍素肉</option><option>冷凍水餃</option><option>中秋烤肉料</option><option>冷凍調理包</option><option>冷藏豆製品</option><option>素三牲</option><option>常溫調理包</option><option>常溫乾貨醬料</option><option>拜拜糕粿</option><option>堅果</option><option>常溫雜貨</option><option>泡芙</option></select>
+    <select name="model"><option value="rule">規則版</option><option value="weekday">星期係數版</option></select>
+    <button class="btn small">套用</button>
+  </form>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+<script>window.SHOW_TOPIC="../showcase/stock-3.html";window.SHOW_NEXT=null;window.SHOW_STEPS=[{"sel": ".wdtbl", "text": "\u6578\u5b57\u8d8a\u5927\uff0c\u90a3\u5929\u8d8a\u597d\u8ce3\uff1b\u4e00\u773c\u5c31\u770b\u5f97\u51fa\u9031\u672b\u6bd4\u5e73\u65e5\u597d\u8ce3\u3002", "title": "1. \u5e73\u65e5\u548c\u9031\u672b\u4e5f\u4e0d\u4e00\u6a23"}, {"sel": ".valtbl", "text": "\u7cfb\u7d71\u6bcf\u9031\u62ff\u5be6\u969b\u8ce3\u51fa\u7684\u91cf\u5c0d\u7b54\u6848\uff0c\u770b\u7167\u898f\u5247\u53eb\u548c\u7167\u661f\u671f\u53eb\u54ea\u500b\u6e96\uff1b\u6e96\u7684\u624d\u7528\uff0c\u4e0d\u6703\u8d8a\u6539\u8d8a\u5dee\uff0c\u4e5f\u80fd\u96a8\u6642\u6539\u56de\u3002", "title": "2. \u6bcf\u9031\u5c0d\u7b54\u6848\uff0c\u54ea\u7a2e\u6e96\u5c31\u7528\u54ea\u7a2e"}];</script>
+<script src="../assets/spotlight.js"></script>
+<script src="../assets/static.js"></script></body>
+</html>

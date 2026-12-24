@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 輔助流程自動化與案件追蹤｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/trust-1.html" data-next="../showcase/trust-3.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>AI-Assisted Workflow Automation &amp; Case Tracking</p>
+  <h1><span class="tp-icon">🤝</span><span><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide tp-illustrated tp-solution  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>02</b>解法一｜客服後送系統</p>
+    <h2 style="--k:1">整合跨角色協作，讓系統主動推進流程</h2>
+    <ul><li style="--k:2">以 AI 降低人工資料整理負擔</li><li style="--k:3">以共用平台取代分散的郵件往返</li><li style="--k:4">以系統主動追蹤取代人工催辦</li></ul>
+    
+    
+    
+    
+    
+    
+    
+    
+  </div>
+  <figure class="tp-illustration">
+
+<div class="trust-diagram">
+<svg class="trust-svg trust-wide" viewBox="0 0 700 350" role="img" aria-label="共用案件管理系統居中：AI 輔助抽取逐字稿給客服，客服與系統雙向連接，門市與系統雙向連接，系統指派任務給業務窗口並將逾期升級通報區經理；底部為逾期催辦、升級通報、日報對帳。">
+  <defs>
+    <marker id="ts-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f6b68"/></marker>
+    <marker id="ts-ar-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker>
+  </defs>
+  
+  <rect class="s-node" x="10" y="40" width="150" height="64" rx="5"/><text class="s-lbl" x="85" y="68" text-anchor="middle">AI 輔助</text><text class="s-sub" x="85" y="88" text-anchor="middle">逐字稿抽取</text>
+  <rect class="s-node" x="10" y="146" width="150" height="64" rx="5"/><text class="s-lbl" x="85" y="174" text-anchor="middle">客服</text><text class="s-sub" x="85" y="194" text-anchor="middle">核對・建單・追蹤</text>
+  <path class="s-arrow" d="M85 104V144" marker-end="url(#ts-ar)"/>
+  
+  <rect class="s-core" x="226" y="30" width="248" height="212" rx="6"/>
+  <text class="s-core-t" x="350" y="64" text-anchor="middle">共用案件管理系統</text>
+  <text class="s-core-s" x="350" y="104" text-anchor="middle">案號・狀態・處理歷程</text>
+  <text class="s-core-s" x="350" y="140" text-anchor="middle">自動建單與通報</text>
+  <text class="s-core-s" x="350" y="176" text-anchor="middle">標準化回報與任務協作</text>
+  <text class="s-core-s" x="350" y="212" text-anchor="middle">系統通知 ＋ Email</text>
+  
+  <path class="s-arrow" d="M160 178H224" marker-start="url(#ts-ar)" marker-end="url(#ts-ar)"/>
+  
+  <rect class="s-node" x="540" y="30" width="150" height="62" rx="5"/><text class="s-lbl" x="615" y="57" text-anchor="middle">門市</text><text class="s-sub" x="615" y="77" text-anchor="middle">處理・回報・結案</text>
+  <rect class="s-node" x="540" y="104" width="150" height="62" rx="5"/><text class="s-lbl" x="615" y="131" text-anchor="middle">業務窗口</text><text class="s-sub" x="615" y="151" text-anchor="middle">指派任務給品保／外送</text>
+  <rect class="s-node s-alert" x="540" y="178" width="150" height="62" rx="5"/><text class="s-lbl s-o" x="615" y="205" text-anchor="middle">區經理</text><text class="s-sub s-o" x="615" y="225" text-anchor="middle">逾期升級通報</text>
+  <path class="s-arrow" d="M476 61H538" marker-start="url(#ts-ar)" marker-end="url(#ts-ar)"/>
+  <path class="s-arrow" d="M476 135H538" marker-end="url(#ts-ar)"/>
+  <path class="s-arrow s-arrow-o" d="M476 209H538" marker-end="url(#ts-ar-o)"/>
+  
+  <path class="s-arrow s-thin" d="M350 242V280"/>
+  <rect class="s-core" x="10" y="280" width="680" height="52" rx="6"/>
+  <text class="s-core-s s-b" x="127" y="312" text-anchor="middle">逾期催辦</text>
+  <text class="s-core-s s-b" x="350" y="312" text-anchor="middle">升級通報</text>
+  <text class="s-core-s s-b" x="573" y="312" text-anchor="middle">日報對帳</text>
+  <path class="s-sep" d="M238 292V320M462 292V320"/>
+</svg>
+<svg class="trust-svg trust-narrow" viewBox="0 0 360 520" role="img" aria-label="共用案件管理系統（直式）：AI 輔助抽取逐字稿給客服，客服與系統雙向連接；系統與門市雙向連接，指派任務給業務窗口，逾期升級通報區經理；底部為逾期催辦、升級通報、日報對帳。">
+  <defs>
+    <marker id="tsn-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f6b68"/></marker>
+    <marker id="tsn-ar-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker>
+  </defs>
+  <rect class="s-node" x="10" y="10" width="150" height="56" rx="5"/><text class="s-lbl" x="85" y="35" text-anchor="middle">AI 輔助</text><text class="s-sub" x="85" y="54" text-anchor="middle">逐字稿抽取</text>
+  <rect class="s-node" x="200" y="10" width="150" height="56" rx="5"/><text class="s-lbl" x="275" y="35" text-anchor="middle">客服</text><text class="s-sub" x="275" y="54" text-anchor="middle">核對・建單・追蹤</text>
+  <path class="s-arrow" d="M160 38H198" marker-end="url(#tsn-ar)"/>
+  <path class="s-arrow" d="M275 66V106" marker-start="url(#tsn-ar)" marker-end="url(#tsn-ar)"/>
+  <rect class="s-core" x="10" y="108" width="340" height="170" rx="6"/>
+  <text class="s-core-t" x="180" y="140" text-anchor="middle">共用案件管理系統</text>
+  <text class="s-core-s" x="180" y="177" text-anchor="middle">案號・狀態・處理歷程</text>
+  <text class="s-core-s" x="180" y="207" text-anchor="middle">自動建單與通報</text>
+  <text class="s-core-s" x="180" y="237" text-anchor="middle">標準化回報與任務協作</text>
+  <text class="s-core-s" x="180" y="267" text-anchor="middle">系統通知 ＋ Email</text>
+  <path class="s-arrow" d="M65 280V328" marker-start="url(#tsn-ar)" marker-end="url(#tsn-ar)"/>
+  <path class="s-arrow" d="M180 280V328" marker-end="url(#tsn-ar)"/>
+  <path class="s-arrow s-arrow-o" d="M295 280V328" marker-end="url(#tsn-ar-o)"/>
+  <rect class="s-node" x="10" y="330" width="110" height="68" rx="5"/><text class="s-lbl" x="65" y="357" text-anchor="middle">門市</text><text class="s-sub" x="65" y="376" text-anchor="middle">處理・回報</text><text class="s-sub" x="65" y="391" text-anchor="middle">・結案</text>
+  <rect class="s-node" x="125" y="330" width="110" height="68" rx="5"/><text class="s-lbl" x="180" y="357" text-anchor="middle">業務窗口</text><text class="s-sub" x="180" y="376" text-anchor="middle">指派任務給</text><text class="s-sub" x="180" y="391" text-anchor="middle">品保／外送</text>
+  <rect class="s-node s-alert" x="240" y="330" width="110" height="68" rx="5"/><text class="s-lbl s-o" x="295" y="357" text-anchor="middle">區經理</text><text class="s-sub s-o" x="295" y="376" text-anchor="middle">逾期升級</text><text class="s-sub s-o" x="295" y="391" text-anchor="middle">通報</text>
+  <path class="s-arrow s-thin" d="M180 398V432"/>
+  <rect class="s-core" x="10" y="434" width="340" height="70" rx="6"/>
+  <text class="s-core-s s-b" x="65" y="474" text-anchor="middle">逾期催辦</text>
+  <text class="s-core-s s-b" x="180" y="474" text-anchor="middle">升級通報</text>
+  <text class="s-core-s s-b" x="295" y="474" text-anchor="middle">日報對帳</text>
+  <path class="s-sep" d="M122 450V488M238 450V488"/>
+</svg>
+</div>
+</figure>
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/trust-1.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/trust-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/trust-2.html" class="on" title="解法一｜客服後送系統"><i></i><span>解法一｜客服後送系統</span></a><a href="../showcase/trust-3.html" class="" title="解法二｜客服後送系統"><i></i><span>解法二｜客服後送系統</span></a><a href="../showcase/trust-4.html" class="" title="解法三｜客服後送系統"><i></i><span>解法三｜客服後送系統</span></a><a href="../showcase/trust-5.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/trust-3.html"><span class="tp-long">看解法二：客服後送系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

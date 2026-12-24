@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI/UX 優化與情境測試｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/uiux-2.html" data-next="../showcase/index.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>UX Design &amp; Usability Testing</p>
+  <h1><span class="tp-icon">🎨</span><span>UI/UX 優化與情境測試</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+
+<link rel="stylesheet" href="../assets/uiux.css">
+
+
+
+
+<article class="tp-slide  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>03</b>技術原理</p>
+
+    <h2 style="--k:1">依使用者需求設立頁面，用 AI 扮演多角色實測</h2>
+    
+    <ol class="tp-flow"><li class="" style="--k:2"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a12 12 0 0 0-8 21c2 2 3 4 3 6h10c0-2 1-4 3-6a12 12 0 0 0-8-21zM19 38h10M21 43h6"/></svg><b>參考</b><span>借鏡成熟產品的互動模式，降低學習成本</span></li><li class="ux-key" style="--k:3"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 9h28v22H4zM12 38h12M18 31v7M36 17h8v24h-8zM39 37h2"/></svg><b>設計</b><span><strong>依使用者需求設立頁面</strong>，首頁與版面隨角色、裝置調整</span></li><li class="ux-key" style="--k:4"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 8a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM4 40a13 13 0 0 1 26 0M32 9a7 7 0 0 1 0 13M35 28a13 13 0 0 1 9 12"/></svg><b>模擬</b><span><strong>AI 扮演多種角色</strong>，以合成資料重播真實流程</span></li><li class="" style="--k:5"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h24a2 2 0 0 1 2 2v32a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM16 17l3 3 5-6M16 31l3 3 5-6M29 18h4M29 32h4"/></svg><b>驗證</b><span>測試機器人自動執行 <strong>10 個情境</strong>、驗證 <strong>30 項需求</strong></span></li></ol>
+    <div class="ux-duo" style="--k:7">
+      <section><h3>使用者需求 → 頁面</h3><p><b>客服</b><span>要掌握所有案件</span><i>→</i><em>四欄案件看板</em></p><p><b>門市</b><span>要知道今天先做什麼</span><i>→</i><em>手機今日待辦</em></p><p><b>主管</b><span>要看整體處理狀況</span><i>→</i><em>報表與對帳</em></p></section>
+      <section><h3>AI 扮演 6 組角色實測</h3><div class="ux-roles"><span>客服</span><span>單一門市</span><span>多家門市</span><span>品保</span><span>區經理</span><span>組織管理＋主管</span></div>
+        <p class="ux-result"><span>各自操作系統、互相檢查</span><i>→</i><em>找出 12 項修改，已全部完成</em></p></section>
+    </div>
+  </div>
+
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/uiux-2.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/uiux-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/uiux-2.html" class="" title="解法｜客服後送系統"><i></i><span>解法｜客服後送系統</span></a><a href="../showcase/uiux-3.html" class="on" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn" href="../showcase/index.html"><span class="tp-long">回到所有主題</span><span class="tp-short">所有主題</span> →</a>
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

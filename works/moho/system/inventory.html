@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日庫存</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="on">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>每日庫存</h1>
+  <form class="row" method="get">
+    <input type="date" name="day" value="2026-09-14" onchange="staticNotice()">
+    <select name="storage" onchange="staticNotice()"><option value="">全部溫層</option><option >冷凍</option><option >冷藏</option><option >常溫</option><option >當日鮮品</option></select>
+    <input name="q" value="" placeholder="品名或品號">
+    <button class="btn small">篩選</button>
+  </form></div>
+<p class="hint">
+  今天：期初是昨晚打烊剩的，賣出是預估的（POS 最後匯入 9/14（一） 11:02）。
+  
+  點商品看每一筆進出和批次。</p>
+<details class="why"><summary>怎麼算的</summary><p>期末 ＝ 期初 ＋ 進貨 － 賣出 ± 調整；隔天的期初就是今天的期末。<br>
+  <b>過去</b>：從 9/13（日） 的盤點開始，加上每一筆記錄（到貨登記、POS 匯入的賣出、報廢、送善緣、盤點更正）。<br>
+  <b>今天</b>：期初是昨晚打烊剩的；POS 還沒匯入，賣出先用預估（零售日均 × 節日、星期係數，加上今天要出的批發單）。<br>
+  <b>未來</b>：每天照同樣的預估往後推；在路上的採購單在預計到貨日加進來。<br>
+  可售 ＝ 期末 － 零售預訂保留的量；冷凍佔用是換算成箱數（不滿一箱算一箱）。</p></details>
+<table class="tbl small">
+  <tr><th>品號</th><th>品名</th><th>溫層</th><th class="n">期初</th><th class="n">進貨</th><th class="n">賣出</th><th class="n" title="盤點後數量和帳上不同時的更正">調整</th><th class="n">期末</th>
+    <th class="n" title="期末扣掉零售預訂保留的量">可售</th><th class="n">零售預留</th><th class="n">寄放</th><th class="n">冷凍佔用</th><th>類型</th></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A01?day=2026-09-14'">
+    <td>A01</td><td>素貢丸（楓雅）</td><td>冷凍</td>
+    <td class="n">24 包</td><td class="n">40 包</td><td class="n">13 包</td>
+    <td class="n"></td>
+    <td class="n"><b>51 包</b></td><td class="n">51 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">3 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A02?day=2026-09-14'">
+    <td>A02</td><td>起司丸</td><td>冷凍</td>
+    <td class="n">26 包</td><td class="n">20 包</td><td class="n">5 包</td>
+    <td class="n"></td>
+    <td class="n"><b>41 包</b></td><td class="n">41 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">3 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A03?day=2026-09-14'">
+    <td>A03</td><td>香菇丸（楓雅）</td><td>冷凍</td>
+    <td class="n">27 包</td><td class="n">40 包</td><td class="n">10 包</td>
+    <td class="n"></td>
+    <td class="n"><b>57 包</b></td><td class="n">57 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">3 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A04?day=2026-09-14'">
+    <td>A04</td><td>芋頭丸（楓雅）</td><td>冷凍</td>
+    <td class="n">13 包</td><td class="n">40 包</td><td class="n">8 包</td>
+    <td class="n"></td>
+    <td class="n"><b>45 包</b></td><td class="n">45 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">3 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A05?day=2026-09-14'">
+    <td>A05</td><td>素魚餃</td><td>冷凍</td>
+    <td class="n">14 包</td><td class="n">20 包</td><td class="n">7 包</td>
+    <td class="n"></td>
+    <td class="n"><b>27 包</b></td><td class="n">27 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A06?day=2026-09-14'">
+    <td>A06</td><td>素甜不辣</td><td>冷凍</td>
+    <td class="n">12 包</td><td class="n">40 包</td><td class="n">8 包</td>
+    <td class="n"></td>
+    <td class="n"><b>44 包</b></td><td class="n">44 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">3 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A07?day=2026-09-14'">
+    <td>A07</td><td>素肉片</td><td>冷凍</td>
+    <td class="n">23 包</td><td class="n">20 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>38 包</b></td><td class="n">38 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A08?day=2026-09-14'">
+    <td>A08</td><td>高麗菜素水餃（楓雅）</td><td>冷凍</td>
+    <td class="n">4 包</td><td class="n">24 包</td><td class="n">5 包</td>
+    <td class="n"></td>
+    <td class="n"><b>23 包</b></td><td class="n">23 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A09?day=2026-09-14'">
+    <td>A09</td><td>素香腸（楓雅）</td><td>冷凍</td>
+    <td class="n">0 包</td><td class="n">24 包</td><td class="n">3 包</td>
+    <td class="n"></td>
+    <td class="n"><b>21 包</b></td><td class="n">21 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A10?day=2026-09-14'">
+    <td>A10</td><td>素烤肉串</td><td>冷凍</td>
+    <td class="n">10 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>8 包</b></td><td class="n">8 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A11?day=2026-09-14'">
+    <td>A11</td><td>素百頁豆腐</td><td>冷凍</td>
+    <td class="n">24 包</td><td class="n">0 包</td><td class="n">4 包</td>
+    <td class="n"></td>
+    <td class="n"><b>20 包</b></td><td class="n">20 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A12?day=2026-09-14'">
+    <td>A12</td><td>麻油猴頭菇</td><td>冷凍</td>
+    <td class="n">0 盒</td><td class="n">12 盒</td><td class="n">2 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>10 盒</b></td><td class="n">10 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A13?day=2026-09-14'">
+    <td>A13</td><td>佛跳牆</td><td>冷凍</td>
+    <td class="n">0 盒</td><td class="n">12 盒</td><td class="n">1 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>11 盒</b></td><td class="n">11 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/A14?day=2026-09-14'">
+    <td>A14</td><td>漢方十全大補湯</td><td>冷凍</td>
+    <td class="n">15 盒</td><td class="n">0 盒</td><td class="n">1 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>14 盒</b></td><td class="n">14 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B01?day=2026-09-14'">
+    <td>B01</td><td>素貢丸（太平洋）</td><td>冷凍</td>
+    <td class="n">19 包</td><td class="n">0 包</td><td class="n">8 包</td>
+    <td class="n"></td>
+    <td class="n"><b>11 包</b></td><td class="n">11 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B02?day=2026-09-14'">
+    <td>B02</td><td>香菇丸（太平洋）</td><td>冷凍</td>
+    <td class="n">26 包</td><td class="n">0 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>20 包</b></td><td class="n">20 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B03?day=2026-09-14'">
+    <td>B03</td><td>芋頭丸（太平洋）</td><td>冷凍</td>
+    <td class="n">31 包</td><td class="n">0 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>25 包</b></td><td class="n">25 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B04?day=2026-09-14'">
+    <td>B04</td><td>素雞塊</td><td>冷凍</td>
+    <td class="n">16 包</td><td class="n">20 包</td><td class="n">5 包</td>
+    <td class="n"></td>
+    <td class="n"><b>31 包</b></td><td class="n">31 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B05?day=2026-09-14'">
+    <td>B05</td><td>高麗菜素水餃（太平洋）</td><td>冷凍</td>
+    <td class="n">19 包</td><td class="n">0 包</td><td class="n">4 包</td>
+    <td class="n"></td>
+    <td class="n"><b>15 包</b></td><td class="n">15 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B06?day=2026-09-14'">
+    <td>B06</td><td>素香腸（太平洋）</td><td>冷凍</td>
+    <td class="n">15 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>13 包</b></td><td class="n">13 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B07?day=2026-09-14'">
+    <td>B07</td><td>素雞肉串</td><td>冷凍</td>
+    <td class="n">7 包</td><td class="n">24 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>29 包</b></td><td class="n">29 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">2 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/B08?day=2026-09-14'">
+    <td>B08</td><td>素米血</td><td>冷凍</td>
+    <td class="n">23 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>21 包</b></td><td class="n">21 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n">1 箱</td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C01?day=2026-09-14'">
+    <td>C01</td><td>豆包（長綺）</td><td>冷藏</td>
+    <td class="n">86 包</td><td class="n">0 包</td><td class="n">14 包</td>
+    <td class="n"></td>
+    <td class="n"><b>72 包</b></td><td class="n">72 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C02?day=2026-09-14'">
+    <td>C02</td><td>素雞</td><td>冷藏</td>
+    <td class="n">82 包</td><td class="n">0 包</td><td class="n">10 包</td>
+    <td class="n"></td>
+    <td class="n"><b>72 包</b></td><td class="n">72 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C03?day=2026-09-14'">
+    <td>C03</td><td>烤麩</td><td>冷藏</td>
+    <td class="n">58 包</td><td class="n">0 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>52 包</b></td><td class="n">52 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C04?day=2026-09-14'">
+    <td>C04</td><td>麵輪</td><td>冷藏</td>
+    <td class="n">53 包</td><td class="n">0 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>47 包</b></td><td class="n">47 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C05?day=2026-09-14'">
+    <td>C05</td><td>豆干</td><td>冷藏</td>
+    <td class="n">118 包</td><td class="n">0 包</td><td class="n">13 包</td>
+    <td class="n"></td>
+    <td class="n"><b>105 包</b></td><td class="n">105 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C06?day=2026-09-14'">
+    <td>C06</td><td>鮮豆皮</td><td>冷藏</td>
+    <td class="n">38 包</td><td class="n">0 包</td><td class="n">9 包</td>
+    <td class="n"></td>
+    <td class="n"><b>29 包</b></td><td class="n">29 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C07?day=2026-09-14'">
+    <td>C07</td><td>豆包雞（長綺）</td><td>冷藏</td>
+    <td class="n">18 個</td><td class="n">0 個</td><td class="n">1 個</td>
+    <td class="n"></td>
+    <td class="n"><b>17 個</b></td><td class="n">17 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C08?day=2026-09-14'">
+    <td>C08</td><td>豆包魚（長綺）</td><td>冷藏</td>
+    <td class="n">18 個</td><td class="n">0 個</td><td class="n">1 個</td>
+    <td class="n"></td>
+    <td class="n"><b>17 個</b></td><td class="n">17 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/C09?day=2026-09-14'">
+    <td>C09</td><td>豆包肉（長綺）</td><td>冷藏</td>
+    <td class="n">13 個</td><td class="n">0 個</td><td class="n">1 個</td>
+    <td class="n"></td>
+    <td class="n"><b>12 個</b></td><td class="n">12 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D01?day=2026-09-14'">
+    <td>D01</td><td>豆包（若葉）</td><td>冷藏</td>
+    <td class="n">52 包</td><td class="n">0 包</td><td class="n">6 包</td>
+    <td class="n"></td>
+    <td class="n"><b>46 包</b></td><td class="n">46 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D02?day=2026-09-14'">
+    <td>D02</td><td>豆包雞（若葉）</td><td>冷藏</td>
+    <td class="n">10 個</td><td class="n">0 個</td><td class="n">1 個</td>
+    <td class="n"></td>
+    <td class="n"><b>9 個</b></td><td class="n">9 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D03?day=2026-09-14'">
+    <td>D03</td><td>豆包魚（若葉）</td><td>冷藏</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D04?day=2026-09-14'">
+    <td>D04</td><td>豆包肉（若葉）</td><td>冷藏</td>
+    <td class="n">10 個</td><td class="n">0 個</td><td class="n">1 個</td>
+    <td class="n"></td>
+    <td class="n"><b>9 個</b></td><td class="n">9 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D05?day=2026-09-14'">
+    <td>D05</td><td>素咖哩</td><td>常溫</td>
+    <td class="n">51 包</td><td class="n">0 包</td><td class="n">5 包</td>
+    <td class="n"></td>
+    <td class="n"><b>46 包</b></td><td class="n">46 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D06?day=2026-09-14'">
+    <td>D06</td><td>素麻婆豆腐</td><td>常溫</td>
+    <td class="n">40 包</td><td class="n">0 包</td><td class="n">4 包</td>
+    <td class="n"></td>
+    <td class="n"><b>36 包</b></td><td class="n">36 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D07?day=2026-09-14'">
+    <td>D07</td><td>素滷肉燥</td><td>常溫</td>
+    <td class="n">54 包</td><td class="n">0 包</td><td class="n">4 包</td>
+    <td class="n"></td>
+    <td class="n"><b>50 包</b></td><td class="n">50 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D08?day=2026-09-14'">
+    <td>D08</td><td>素肉乾（原味）</td><td>常溫</td>
+    <td class="n">41 包</td><td class="n">0 包</td><td class="n">3 包</td>
+    <td class="n"></td>
+    <td class="n"><b>38 包</b></td><td class="n">38 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D09?day=2026-09-14'">
+    <td>D09</td><td>素肉乾（黑胡椒）</td><td>常溫</td>
+    <td class="n">33 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>31 包</b></td><td class="n">31 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D10?day=2026-09-14'">
+    <td>D10</td><td>素肉乾（辣味）</td><td>常溫</td>
+    <td class="n">48 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>46 包</b></td><td class="n">46 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D11?day=2026-09-14'">
+    <td>D11</td><td>素肉鬆</td><td>常溫</td>
+    <td class="n">20 罐</td><td class="n">0 罐</td><td class="n">2 罐</td>
+    <td class="n"></td>
+    <td class="n"><b>18 罐</b></td><td class="n">18 罐</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/D12?day=2026-09-14'">
+    <td>D12</td><td>香菇素蠔油</td><td>常溫</td>
+    <td class="n">26 瓶</td><td class="n">0 瓶</td><td class="n">2 瓶</td>
+    <td class="n"></td>
+    <td class="n"><b>24 瓶</b></td><td class="n">24 瓶</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/E01?day=2026-09-14'">
+    <td>E01</td><td>素壽桃</td><td>當日鮮品</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/E02?day=2026-09-14'">
+    <td>E02</td><td>發糕</td><td>當日鮮品</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/E03?day=2026-09-14'">
+    <td>E03</td><td>紅龜粿</td><td>當日鮮品</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F01?day=2026-09-14'">
+    <td>F01</td><td>腰果</td><td>冷藏</td>
+    <td class="n">24 包</td><td class="n">0 包</td><td class="n">3 包</td>
+    <td class="n"></td>
+    <td class="n"><b>21 包</b></td><td class="n">21 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F02?day=2026-09-14'">
+    <td>F02</td><td>核桃</td><td>冷藏</td>
+    <td class="n">19 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>17 包</b></td><td class="n">17 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F03?day=2026-09-14'">
+    <td>F03</td><td>夏威夷豆</td><td>冷藏</td>
+    <td class="n">25 包</td><td class="n">9 包</td><td class="n">3 包</td>
+    <td class="n"></td>
+    <td class="n"><b>31 包</b></td><td class="n">31 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F04?day=2026-09-14'">
+    <td>F04</td><td>高湯塊</td><td>常溫</td>
+    <td class="n">44 盒</td><td class="n">0 盒</td><td class="n">3 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>41 盒</b></td><td class="n">41 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F05?day=2026-09-14'">
+    <td>F05</td><td>原味起司條</td><td>常溫</td>
+    <td class="n">48 包</td><td class="n">0 包</td><td class="n">3 包</td>
+    <td class="n"></td>
+    <td class="n"><b>45 包</b></td><td class="n">45 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F06?day=2026-09-14'">
+    <td>F06</td><td>辣味起司條</td><td>常溫</td>
+    <td class="n">45 包</td><td class="n">0 包</td><td class="n">2 包</td>
+    <td class="n"></td>
+    <td class="n"><b>43 包</b></td><td class="n">43 包</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F07?day=2026-09-14'">
+    <td>F07</td><td>玉米濃湯粉包</td><td>常溫</td>
+    <td class="n">28 盒</td><td class="n">0 盒</td><td class="n">2 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>26 盒</b></td><td class="n">26 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/F08?day=2026-09-14'">
+    <td>F08</td><td>義大利初榨橄欖油</td><td>常溫</td>
+    <td class="n">18 瓶</td><td class="n">0 瓶</td><td class="n">1 瓶</td>
+    <td class="n"></td>
+    <td class="n"><b>17 瓶</b></td><td class="n">17 瓶</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z01?day=2026-09-14'">
+    <td>Z01</td><td>草莓鮮奶泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">1 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z03?day=2026-09-14'">
+    <td>Z03</td><td>鮮果布蕾泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">5 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z04?day=2026-09-14'">
+    <td>Z04</td><td>覆盆子鮮奶泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">3 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z05?day=2026-09-14'">
+    <td>Z05</td><td>蘭姆葡萄泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">1 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z06?day=2026-09-14'">
+    <td>Z06</td><td>藍莓優格泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">3 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z07?day=2026-09-14'">
+    <td>Z07</td><td>香橙優格泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z08?day=2026-09-14'">
+    <td>Z08</td><td>卡布奇諾泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">1 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z09?day=2026-09-14'">
+    <td>Z09</td><td>抹茶鮮奶泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">2 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z10?day=2026-09-14'">
+    <td>Z10</td><td>紅豆鮮奶泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z11?day=2026-09-14'">
+    <td>Z11</td><td>香芋布蕾泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">1 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z12?day=2026-09-14'">
+    <td>Z12</td><td>花生布蕾泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z13?day=2026-09-14'">
+    <td>Z13</td><td>芝麻布蕾泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">1 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z14?day=2026-09-14'">
+    <td>Z14</td><td>瑞士巧克力泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved">10 個</td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z15?day=2026-09-14'">
+    <td>Z15</td><td>酥皮特濃鮮奶泡芙</td><td>冷凍</td>
+    <td class="n">0 個</td><td class="n">0 個</td><td class="n">0 個</td>
+    <td class="n"></td>
+    <td class="n"><b>0 個</b></td><td class="n">0 個</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z16?day=2026-09-14'">
+    <td>Z16</td><td>微笑小泡芙綜合口味6入</td><td>冷凍</td>
+    <td class="n">0 盒</td><td class="n">0 盒</td><td class="n">0 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>0 盒</b></td><td class="n">0 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/inventory/Z17?day=2026-09-14'">
+    <td>Z17</td><td>微笑小泡芙綜合口味12入</td><td>冷凍</td>
+    <td class="n">0 盒</td><td class="n">0 盒</td><td class="n">0 盒</td>
+    <td class="n"></td>
+    <td class="n"><b>0 盒</b></td><td class="n">0 盒</td>
+    <td class="n reserved"></td><td class="n"></td><td class="n"></td><td class="small">今天（預估）</td></tr>
+  
+</table>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

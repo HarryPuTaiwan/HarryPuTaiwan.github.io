@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>實作案例｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit cs-page" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="" data-next="../showcase/index.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="on">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero">
+  <p class="tm-eyebrow"><span></span>Case Studies</p>
+  <h1>兩個應用情境</h1>
+</section>
+<section class="cs-grid">
+  
+  <article class="cs-card" style="--i:0">
+    <header class="cs-head">
+      <span class="cs-icon"><img src="../assets/brand/avatar.png" alt=""></span>
+      <div>
+        <p class="cs-tag">中小企業｜食品批發</p>
+        <h2>AI 營運系統</h2>
+      </div>
+    </header>
+    <div class="cs-story"><p style="--j:0">案例：中小型食品批發 / 零售商，訂單多來自熟客的 LINE 訊息，接單、叫貨與庫存管理由經營者一人兼顧，決策高度仰賴個人經驗。</p>
+      <ul class="cs-pains"><li style="--j:1">訂單仰賴人工抄寫、確認細節，混雜在 LINE 文字、語音之中</li><li style="--j:2">叫貨量全憑經驗估算，企業知識不易傳承</li><li style="--j:3">庫存管理不易，受到進貨、銷貨等多因素共同影響</li><li style="--j:4">營收、毛利散落在單據中，難以即時掌握經營狀況與優化營運</li></ul></div>
+    <div class="cs-people"><span class="cs-label">利害關係人</span>
+      <ul><li style="--j:0"><b>經營者</b><span>決策、核准訂單</span></li><li style="--j:1"><b>客戶</b><span>LINE 下單、調整訂單</span></li><li style="--j:2"><b>供應商</b><span>供貨、配合到貨日</span></li></ul></div>
+    
+      
+      <a class="cs-open" href="../system/dashboard.html">開啟系統 →</a>
+    
+  </article>
+  
+  <article class="cs-card" style="--i:1">
+    <header class="cs-head">
+      <span class="cs-icon">🎧</span>
+      <div>
+        <p class="cs-tag">客服中心｜餐飲連鎖</p>
+        <h2>客服後送系統</h2>
+      </div>
+    </header>
+    <div class="cs-story"><p style="--j:0">案例：連鎖餐飲客服中心，線上無法處理的客訴須轉交門市（後送），再追蹤至結案。</p>
+      <ul class="cs-pains"><li style="--j:1">流程橫跨客服、門市、區經理與企業內部窗口，資訊分散、權責不易釐清</li><li style="--j:2">仰賴 Email 往返及人工登記，重複性行政作業繁多</li><li style="--j:3">案件進度與處理期限仰賴人工掌握，容易發生延誤或漏追</li><li style="--j:4">處理紀錄分散，增加事後稽核與問題追溯的難度</li></ul></div>
+    <div class="cs-people"><span class="cs-label">利害關係人</span>
+      <ul><li style="--j:0"><b>客服專員 / 主管</b><span>建單、追蹤進度、稽核</span></li><li style="--j:1"><b>門市 / 區經理</b><span>處理客訴、督導所轄門市</span></li><li style="--j:2"><b>企業內部窗口</b><span>品保、營運、外送等部門</span></li></ul></div>
+    
+      
+      
+    
+  </article>
+  
+</section>
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

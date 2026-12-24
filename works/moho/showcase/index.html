@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 商業應用｜期末成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc is-home fit" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/cases.html" data-next="">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="on">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+
+<section class="tm-hero">
+  <p class="tm-eyebrow"><span></span>Value Proposition</p>
+  <h1>我們能幫企業解決哪些問題？</h1>
+</section>
+<section class="hp-grid">
+  
+  <a class="hp-card" href="../showcase/line-1.html" style="--i:0">
+    <span class="hp-no">01</span>
+    <span class="hp-title"><span class="hp-icon">💬</span><span class="hp-buzz">對話式 AI 商務</span></span>
+    <span class="hp-en">Conversational &amp; Voice AI</span>
+    <ul class="hp-points"><li>客人用語音、文字直接下單，AI 彙整</li><li>AI × BI 經營者隨時能查營運數字</li><li>AI 理解語意，系統規則把關查詢流程</li></ul>
+  </a>
+  
+  <a class="hp-card" href="../showcase/stock-1.html" style="--i:1">
+    <span class="hp-no">02</span>
+    <span class="hp-title"><span class="hp-icon">📦</span><span class="hp-buzz">庫存管理與需求預測</span></span>
+    <span class="hp-en">Inventory &amp; Demand Forecasting</span>
+    <ul class="hp-points"><li>可解釋的需求預測，經回測驗證</li><li>節日、季節、星期效應分開計算</li><li>倉容瓶頸提前預警並提出調整方案</li></ul>
+  </a>
+  
+  <a class="hp-card" href="../showcase/bi-1.html" style="--i:2">
+    <span class="hp-no">03</span>
+    <span class="hp-title"><span class="hp-icon">📊</span><span class="hp-buzz">市場分析與營運儀表板</span></span>
+    <span class="hp-en">Business Intelligence</span>
+    <ul class="hp-points"><li>業績、獲利、商品、客戶等六大面向，一頁掌握</li><li>商品四象限找出該推、該調整的品項</li><li>自動排除節日干擾，每日推播營運風險</li></ul>
+  </a>
+  
+  <a class="hp-card" href="../showcase/trust-1.html" style="--i:3">
+    <span class="hp-no">04</span>
+    <span class="hp-title"><span class="hp-icon">🤝</span><span class="hp-buzz"><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></span>
+    <span class="hp-en">AI-Assisted Workflow Automation &amp; Case Tracking</span>
+    <ul class="hp-points"><li>AI 抽取資訊，人工核對後自動建單</li><li>共用案件平台，標準化回報與協作</li><li>自動逾期催辦與升級通報</li></ul>
+  </a>
+  
+  <a class="hp-card" href="../showcase/governance-1.html" style="--i:4">
+    <span class="hp-no">05</span>
+    <span class="hp-title"><span class="hp-icon">🛡️</span><span class="hp-buzz">數位治理與資訊安全</span></span>
+    <span class="hp-en">Digital Governance &amp; Security</span>
+    <ul class="hp-points"><li>全程稽核紀錄，不可竄改</li><li>依角色最小授權，組織資料隔離</li><li>個資不寫入日誌，降低外洩風險</li></ul>
+  </a>
+  
+  <a class="hp-card" href="../showcase/uiux-1.html" style="--i:5">
+    <span class="hp-no">06</span>
+    <span class="hp-title"><span class="hp-icon">🎨</span><span class="hp-buzz">UI/UX 優化與情境測試</span></span>
+    <span class="hp-en">UX Design &amp; Usability Testing</span>
+    <ul class="hp-points"><li>參考成熟產品設計，降低學習成本</li><li>手機優先，第一線人員容易上手</li><li>自動化情境測試，確保改版品質</li></ul>
+  </a>
+  
+</section>
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

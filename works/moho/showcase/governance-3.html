@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數位治理與資訊安全｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/governance-2.html" data-next="../showcase/governance-4.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Digital Governance &amp; Security</p>
+  <h1><span class="tp-icon">🛡️</span><span>數位治理與資訊安全</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<link rel="stylesheet" href="../assets/governance.css">
+<article class="tp-slide gov">
+  <div>
+    <p class="tp-kicker"><b>03</b>存取控管｜客服後送系統</p>
+    
+    <h2>信義店的客訴，<br><span>誰有權查看？</span></h2>
+    <div class="intro">門市人員只看得到本店案件，區經理則能查看轄區內各店的案件。</div>
+    
+    <div class="takeaway"><strong>2<small>種角色</small></strong><span>依職務與轄區設定查閱權限</span></div>
+  </div>
+  <section class="visual">
+    <header><small>信義店　/　#0248</small><small>情境示例</small>
+      <strong>角色與門市權限</strong>
+    </header>
+    
+      <table>
+        <thead><tr><th>門市</th><th>信義店店員</th><th>北區經理</th></tr></thead>
+        <tbody>
+          
+          <tr><th scope="row">信義店</th>
+            
+            <td><b>✓ 可查看</b></td>
+            
+            <td><b>✓ 可查看</b></td>
+            
+          </tr>
+          
+          <tr><th scope="row">松山店</th>
+            
+            <td>無權限</td>
+            
+            <td><b>✓ 可查看</b></td>
+            
+          </tr>
+          
+          <tr><th scope="row">台中店</th>
+            
+            <td>無權限</td>
+            
+            <td>無權限</td>
+            
+          </tr>
+          
+        </tbody>
+      </table>
+      <div class="note">同屬北區的松山店，只有區經理能跨店查閱。</div>
+    
+  </section>
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/governance-2.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/governance-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/governance-2.html" class="" title="操作稽核"><i></i><span>操作稽核</span></a><a href="../showcase/governance-3.html" class="on" title="存取控管"><i></i><span>存取控管</span></a><a href="../showcase/governance-4.html" class="" title="案件對帳"><i></i><span>案件對帳</span></a></span>
+  <a class="tp-btn pri" href="../showcase/governance-4.html"><span class="tp-long">下一頁</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

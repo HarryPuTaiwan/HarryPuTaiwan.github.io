@@ -98,7 +98,7 @@ window.RESUME = {
       notAtWork: s => `「${s}」為工作以外的學習經驗`,
       hlClear: "清除標示",
       duration: (y, m) => [y && `${y} 年`, m && `${m} 個月`].filter(Boolean).join(" "),
-      pfTitle: "作品集", pfCats: { all: "全部", ml: "專案與機器學習", viz: "視覺化", ws: "工作坊" }, pfOpen: "在 Google Drive 開啟 →",
+      pfTitle: "作品集", pfCats: { all: "全部", ml: "專案與機器學習", viz: "視覺化", ws: "工作坊" }, pfOpen: "在 Google Drive 開啟 →", pfAll: "看全部作品", worksTitle: "看我做過的作品", worksMore: "更多作品", worksOpen: "看作品 →", worksResume: "看履歷",
       eduTitle: "學歷 · 證照 · 語言", edu: "學歷", certs: "證照", langs: "語言",
       verify: "線上驗證", certPdf: "證書 PDF",
       contactTitle: "聯絡我", contactText: "歡迎透過 LinkedIn 或 Email（pontussecret@gmail.com）與我聯繫。",
@@ -195,6 +195,10 @@ window.RESUME = {
         results: ["轉換率 1.9 倍", "60% 客戶採用率", "推薦系統離線點擊 +42%"]
       }
     ],
+    works: [
+      { url: "works/moho/", img: "works/img/moho.jpg", meta: "課程專題 · 系統開發", title: "AI 營運系統", desc: "食品批發商行用 LINE 語音、文字接單；系統算好叫貨量，提前預警冷凍庫超量與缺貨。" },
+      { url: "works/steward/", img: "works/img/steward.jpg", meta: "課程小組專題 · 產品規劃、MCP 開發、系統整合", title: "Steward AI 職涯分身", desc: "獵頭直接問 AI 分身，回答附出處；薪資等敏感問題交回本人決定。" }
+    ],
     portfolio: [
       { ref: "Ref1", cat: "ml", title: "顧客分群與行銷最佳化", desc: "分析顧客人口特徵、瀏覽與交易行為，建立預測模型最佳化受眾投放，A/B 測試轉換率為基準方法的 1.9 倍。" },
       { ref: "Ref2", cat: "ml", title: "協同過濾推薦系統", desc: "實作協同過濾推薦系統提升商品探索，離線評估網站點擊數提升 42%。" },
@@ -235,7 +239,7 @@ window.RESUME = {
       notAtWork: s => `“${s}” was learned outside of work`,
       hlClear: "Clear",
       duration: (y, m) => [y && `${y} yr${y > 1 ? "s" : ""}`, m && `${m} mo${m > 1 ? "s" : ""}`].filter(Boolean).join(" "),
-      pfTitle: "Portfolio", pfCats: { all: "All", ml: "Projects & ML", viz: "Visualization", ws: "Workshops" }, pfOpen: "Open in Google Drive →",
+      pfTitle: "Portfolio", pfCats: { all: "All", ml: "Projects & ML", viz: "Visualization", ws: "Workshops" }, pfOpen: "Open in Google Drive →", pfAll: "See all work", worksTitle: "See my work", worksMore: "More work", worksOpen: "View project →", worksResume: "View resume",
       eduTitle: "Education · Certifications · Languages", edu: "Education", certs: "Certifications", langs: "Languages",
       verify: "Verify online", certPdf: "Certificate PDF",
       contactTitle: "Contact", contactText: "Feel free to reach me on LinkedIn or by email (pontussecret@gmail.com).",
@@ -331,6 +335,10 @@ window.RESUME = {
         ],
         results: ["1.9x conversion rate", "60% client adoption", "Recommender: +42% clicks (offline)"]
       }
+    ],
+    works: [
+      { url: "works/moho/", img: "works/img/moho.jpg", meta: "Course project · System development", title: "AI Operations System", desc: "A food wholesaler takes orders by LINE voice or text; the system works out what to reorder and warns early about freezer overflow and stock-outs. (In Chinese)" },
+      { url: "works/steward/", img: "works/img/steward.jpg", meta: "Course team project · Product planning, MCP, system integration", title: "Steward AI", desc: "Recruiters ask an AI career agent directly and get sourced answers; sensitive questions such as salary go back to the owner. (In Chinese)" }
     ],
     portfolio: [
       { ref: "Ref1", cat: "ml", title: "Customer Segmentation & Marketing Optimization", desc: "Profiled customers by demographics, browsing and transactions and built a predictive model to optimize audience targeting; A/B testing showed a 1.9x conversion rate versus baseline." },

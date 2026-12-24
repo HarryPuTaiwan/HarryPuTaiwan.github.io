@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冷凍庫</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="on">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>冷凍庫庫容</h1><span class="muted">容量 90 箱，到 81 箱（九成）會提醒</span></div>
+<p class="hint">每天一根，高度是當天最滿的時候有幾箱。滑鼠移到柱子上看每個品項占幾箱。3 箱以下的品項合成一段<b>灰色</b>放在最上面，明細一樣看得到。</p><details class="why"><summary>怎麼算的</summary><p>冷凍品換算成箱數疊起來（不滿一箱算一箱），包含還沒出貨的批發單、在路上的貨和客人寄放的。高度是「收貨尖峰」——當天先收貨、還沒出貨時最滿的時候。</p></details>
+<div data-show="fz-chart">
+
+<div class="card fzchart" style="--h:420px">
+  <div class="fzplot">
+    <div class="fzline cap" style="bottom:90.91%"><span>容量 90</span></div>
+    <div class="fzline warn" style="bottom:81.82%"><span>九成 81</span></div>
+    
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">45</b>
+      <div class="fzstack" style="height:45.45%">
+        
+        <i class="cs" style="flex:37"></i>
+        <i class="c2" style="flex:4"></i><i class="c0" style="flex:4"></i>
+      </div>
+      <span class="fzday">9/14（一）</span>
+      <div class="fztip">
+        <b>9/14（一）：收貨尖峰 45 箱、打烊 41 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot cs"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot cs"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol bad" tabindex="0">
+      <b class="fznum">91</b>
+      <div class="fzstack" style="height:91.92%">
+        
+        <i class="cs" style="flex:33"></i>
+        <i class="c5" style="flex:4"></i><i class="c5" style="flex:4"></i><i class="c1" style="flex:5"></i><i class="c6" style="flex:5"></i><i class="c7" style="flex:7"></i><i class="c4" style="flex:8"></i><i class="c2" style="flex:11"></i><i class="c0" style="flex:14"></i>
+      </div>
+      <span class="fzday">9/15（二）</span>
+      <div class="fztip">
+        <b>9/15（二）：收貨尖峰 91 箱、打烊 83 箱</b>
+        <div class="tp-bad">超過容量 1 箱</div>
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">14 箱</td><td class="muted">今天到 11</td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">11 箱</td><td class="muted">今天到 8</td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">8 箱</td><td class="muted">今天到 6</td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">7 箱</td><td class="muted">今天到 5</td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted">今天到 3</td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted">今天到 4</td></tr><tr><td><i class="dot c5"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot c5"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">4 箱</td><td class="muted">今天到 2</td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 2、批發出 0.5</td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted">今天到 1</td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol warn" tabindex="0">
+      <b class="fznum">83</b>
+      <div class="fzstack" style="height:83.84%">
+        
+        <i class="cs" style="flex:34"></i>
+        <i class="c1" style="flex:5"></i><i class="c6" style="flex:5"></i><i class="c7" style="flex:7"></i><i class="c4" style="flex:8"></i><i class="c2" style="flex:11"></i><i class="c0" style="flex:13"></i>
+      </div>
+      <span class="fzday">9/16（三）</span>
+      <div class="fztip">
+        <b>9/16（三）：收貨尖峰 83 箱、打烊 77 箱</b>
+        <div class="tp-bad">超過九成</div>
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">13 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">11 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">8 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">7 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">77</b>
+      <div class="fzstack" style="height:77.78%">
+        
+        <i class="cs" style="flex:31"></i>
+        <i class="c1" style="flex:5"></i><i class="c6" style="flex:5"></i><i class="c7" style="flex:6"></i><i class="c4" style="flex:7"></i><i class="c2" style="flex:10"></i><i class="c0" style="flex:13"></i>
+      </div>
+      <span class="fzday">9/17（四）</span>
+      <div class="fztip">
+        <b>9/17（四）：收貨尖峰 77 箱、打烊 74 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">13 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">10 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">7 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">74</b>
+      <div class="fzstack" style="height:74.75%">
+        
+        <i class="cs" style="flex:29"></i>
+        <i class="c1" style="flex:5"></i><i class="c6" style="flex:5"></i><i class="c7" style="flex:6"></i><i class="c4" style="flex:7"></i><i class="c2" style="flex:10"></i><i class="c0" style="flex:12"></i>
+      </div>
+      <span class="fzday">9/18（五）</span>
+      <div class="fztip">
+        <b>9/18（五）：收貨尖峰 74 箱、打烊 63 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">12 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">10 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">7 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">3 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">63</b>
+      <div class="fzstack" style="height:63.64%">
+        
+        <i class="cs" style="flex:22"></i>
+        <i class="c1" style="flex:4"></i><i class="c6" style="flex:4"></i><i class="c7" style="flex:6"></i><i class="c4" style="flex:7"></i><i class="c2" style="flex:9"></i><i class="c0" style="flex:11"></i>
+      </div>
+      <span class="fzday">9/19（六）</span>
+      <div class="fztip">
+        <b>9/19（六）：收貨尖峰 63 箱、打烊 58 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">11 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">9 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">7 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">58</b>
+      <div class="fzstack" style="height:58.59%">
+        
+        <i class="cs" style="flex:19"></i>
+        <i class="c1" style="flex:4"></i><i class="c6" style="flex:4"></i><i class="c7" style="flex:5"></i><i class="c4" style="flex:6"></i><i class="c2" style="flex:9"></i><i class="c0" style="flex:11"></i>
+      </div>
+      <span class="fzday">9/20（日）</span>
+      <div class="fztip">
+        <b>9/20（日）：收貨尖峰 58 箱、打烊 49 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">11 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">9 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素百頁豆腐<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素貢丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">49</b>
+      <div class="fzstack" style="height:49.49%">
+        
+        <i class="cs" style="flex:12"></i>
+        <i class="c1" style="flex:4"></i><i class="c6" style="flex:4"></i><i class="c7" style="flex:5"></i><i class="c4" style="flex:6"></i><i class="c2" style="flex:8"></i><i class="c0" style="flex:10"></i>
+      </div>
+      <span class="fzday">9/21（一）</span>
+      <div class="fztip">
+        <b>9/21（一）：收貨尖峰 49 箱、打烊 43 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">10 箱</td><td class="muted"></td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">8 箱</td><td class="muted"></td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted"></td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">5 箱</td><td class="muted"></td></tr><tr><td><i class="dot c6"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">2 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素烤肉串<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>高麗菜素水餃<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">43</b>
+      <div class="fzstack" style="height:43.43%">
+        
+        <i class="cs" style="flex:12"></i>
+        <i class="c1" style="flex:4"></i><i class="c7" style="flex:4"></i><i class="c4" style="flex:6"></i><i class="c2" style="flex:8"></i><i class="c0" style="flex:9"></i>
+      </div>
+      <span class="fzday">9/22（二）</span>
+      <div class="fztip">
+        <b>9/22（二）：收貨尖峰 43 箱、打烊 8 箱</b>
+        
+        <table><tr><td><i class="dot c0"></i>素貢丸<small>（楓雅）</small></td>
+          <td class="n">9 箱</td><td class="muted">批發出 10</td></tr><tr><td><i class="dot c2"></i>香菇丸<small>（楓雅）</small></td>
+          <td class="n">8 箱</td><td class="muted">批發出 8</td></tr><tr><td><i class="dot c4"></i>素魚餃<small>（楓雅）</small></td>
+          <td class="n">6 箱</td><td class="muted">批發出 5</td></tr><tr><td><i class="dot c7"></i>高麗菜素水餃<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted">批發出 4</td></tr><tr><td><i class="dot c1"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">4 箱</td><td class="muted">批發出 3</td></tr><tr><td><i class="dot cs"></i>素肉片<small>（楓雅）</small></td>
+          <td class="n">3 箱</td><td class="muted">批發出 3</td></tr><tr><td><i class="dot cs"></i>起司丸<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素香腸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">9</b>
+      <div class="fzstack" style="height:9.09%">
+        
+        <i class="cs" style="flex:9"></i>
+        
+      </div>
+      <span class="fzday">9/23（三）</span>
+      <div class="fztip">
+        <b>9/23（三）：收貨尖峰 9 箱、打烊 5 箱</b>
+        
+        <table><tr><td><i class="dot cs"></i>素甜不辣<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>麻油猴頭菇<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>芋頭丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞肉串<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted">今天到 1</td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">5</b>
+      <div class="fzstack" style="height:5.05%">
+        
+        <i class="cs" style="flex:5"></i>
+        
+      </div>
+      <span class="fzday">9/24（四）</span>
+      <div class="fztip">
+        <b>9/24（四）：收貨尖峰 5 箱、打烊 4 箱</b>
+        
+        <table><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素雞塊<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">4</b>
+      <div class="fzstack" style="height:4.04%">
+        
+        <i class="cs" style="flex:4"></i>
+        
+      </div>
+      <span class="fzday">9/25（五）</span>
+      <div class="fztip">
+        <b>9/25（五）：收貨尖峰 4 箱、打烊 3 箱</b>
+        
+        <table><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>香菇丸<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">3</b>
+      <div class="fzstack" style="height:3.03%">
+        
+        <i class="cs" style="flex:3"></i>
+        
+      </div>
+      <span class="fzday">9/26（六）</span>
+      <div class="fztip">
+        <b>9/26（六）：收貨尖峰 3 箱、打烊 2 箱</b>
+        
+        <table><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>素米血<small>（太平）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+    <div class="fzcol " tabindex="0">
+      <b class="fznum">2</b>
+      <div class="fzstack" style="height:2.02%">
+        
+        <i class="cs" style="flex:2"></i>
+        
+      </div>
+      <span class="fzday">9/27（日）</span>
+      <div class="fztip">
+        <b>9/27（日）：收貨尖峰 2 箱、打烊 1 箱</b>
+        
+        <table><tr><td><i class="dot cs"></i>佛跳牆<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr><tr><td><i class="dot cs"></i>漢方十全大補湯<small>（楓雅）</small></td>
+          <td class="n">1 箱</td><td class="muted"></td></tr></table>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<h2>延後建議 <small class="muted">解決「冷凍庫快滿時要想叫哪一家晚點送」[14:54]</small></h2>
+
+<div class="card" data-show="fz-plan">
+  <p>接下來 14 天有 <b>2</b> 天超過 81 箱：9/15（二） 91 箱、9/16（三） 83 箱。
+    照下面的建議延後後：9/15（二） <b>77</b> 箱、9/16（三） <b>77</b> 箱。
+      
+    </p>
+  
+  <div class="card" style="background:#faf8f3;margin:8px 0">
+    <b>楓雅食品：請把下面 12 箱改日期送</b>
+    <ul class="small" style="margin:4px 0"><li>原訂 9/15（二） 的 香菇丸 8 箱 → 改 <b>9/16（三）</b> 送</li><li>原訂 9/15（二） 的 素肉片 3 箱、素香腸 1 箱 → 改 <b>9/17（四）</b> 送</li></ul>
+    <div class="small muted">這些品項延到新日期前都不會低於安全量；挪過去之後，冷凍庫也不會因此超過 81 箱。</div>
+    <div class="row" style="margin-top:6px" data-show="fz-msg"><textarea readonly rows="4" style="flex:1;font:inherit">您好，我是睦和素食商行何小姐。因為冷凍庫容量不足，想麻煩調整以下品項的到貨日：
+・原訂 9/15（二）的香菇丸 8 箱 → 改 9/16（三）送
+・原訂 9/15（二）的素肉片 3 箱、素香腸 1 箱 → 改 9/17（四）送
+其餘照原訂時間，謝謝！</textarea>
+      <button class="btn small" onclick="navigator.clipboard.writeText(this.previousElementSibling.value);toast('已複製，可以貼給供應商')">複製</button></div>
+  </div>
+  
+  <div class="card" style="background:#faf8f3;margin:8px 0">
+    <b>太平洋食品：請把下面 2 箱改日期送</b>
+    <ul class="small" style="margin:4px 0"><li>原訂 9/15（二） 的 素香腸 1 箱、素雞肉串 1 箱 → 改 <b>9/17（四）</b> 送</li></ul>
+    <div class="small muted">這些品項延到新日期前都不會低於安全量；挪過去之後，冷凍庫也不會因此超過 81 箱。</div>
+    <div class="row" style="margin-top:6px" ><textarea readonly rows="4" style="flex:1;font:inherit">您好，我是睦和素食商行何小姐。因為冷凍庫容量不足，想麻煩調整以下品項的到貨日：
+・原訂 9/15（二）的素香腸 1 箱、素雞肉串 1 箱 → 改 9/17（四）送
+其餘照原訂時間，謝謝！</textarea>
+      <button class="btn small" onclick="navigator.clipboard.writeText(this.previousElementSibling.value);toast('已複製，可以貼給供應商')">複製</button></div>
+  </div>
+  
+  
+  <form method="post" action="/freezer/adopt" data-show="fz-adopt">
+    <input type="hidden" name="line" value="34"><input type="hidden" name="line" value="36"><input type="hidden" name="line" value="27"><input type="hidden" name="line" value="28"><input type="hidden" name="line" value="31">
+    <button class="btn primary">採納：登錄新的到貨日</button>
+    <span class="muted small">原因自動帶入「我方」，不計入供應商延誤統計。</span>
+  </form>
+  <details class="calc"><summary>候選與可延天數</summary>
+    <table class="tbl small"><tr><th>採購單</th><th>品項</th><th class="n">箱</th><th>原到貨</th><th>最晚可收</th><th class="n">可延天數</th></tr>
+    <tr><td>PO0912A</td><td>素肉片</td><td class="n">3.0</td><td>9/15（二）</td>
+      <td>9/17（四）</td><td class="n">2</td></tr><tr><td>PO0912A</td><td>素香腸</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/17（四）</td><td class="n">2</td></tr><tr><td>PO0911B</td><td>素香腸</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/17（四）</td><td class="n">2</td></tr><tr><td>PO0911B</td><td>素雞肉串</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/17（四）</td><td class="n">2</td></tr><tr><td>PO0912A</td><td>香菇丸</td><td class="n">8.0</td><td>9/15（二）</td>
+      <td>9/16（三）</td><td class="n">1</td></tr><tr><td>PO0912A</td><td>素甜不辣</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/16（三）</td><td class="n">1</td></tr><tr><td>PO0912A</td><td>素百頁豆腐</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/16（三）</td><td class="n">1</td></tr><tr><td>PO0911B</td><td>素雞塊</td><td class="n">1.0</td><td>9/15（二）</td>
+      <td>9/16（三）</td><td class="n">1</td></tr></table>
+    <p class="small">從最早超量的那天開始處理：可延天數多的先、其次箱數多的，一筆一筆加，直到那天降到 81 箱以下，再處理下一個超量日。</p></details>
+</div>
+
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

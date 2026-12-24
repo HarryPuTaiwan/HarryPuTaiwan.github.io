@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>效期與即期</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="on">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>效期與即期</h1></div>
+<details class="why"><summary>出貨規則</summary><p>出貨一律先出最早到期的。過期的不能賣但還佔位置；沒填到期日的先不自動出貨。</p></details>
+<table class="tbl small">
+  <tr><th>狀態</th><th>品項</th><th>批號</th><th>到期日</th><th class="n">剩幾天</th><th class="n">數量</th><th>處置</th></tr>
+  
+  <tr><td><span class="tag yellow">即期</span></td>
+    <td><a data-static="">鮮豆皮</a> <small class="muted">長綺素食</small></td><td>C06-0912</td>
+    <td class="nowrap">9/16（三）</td><td class="n">2</td>
+    <td class="n">8 包</td>
+    <td>
+      
+      <form method="post" action="/batch/40/dispose" class="row" data-confirm="確定登錄這筆處置？報廢、送善緣會從庫存扣掉並算進損失。">
+        <select name="kind"><option>降價出清</option><option>送善緣</option><option>報廢</option></select>
+        <input name="qty" type="number" class="num" step="1" value="8"><input name="reason" placeholder="原因（選填）">
+        <button class="btn small">登錄</button></form>
+      </td></tr>
+  
+  <tr><td><span class="tag yellow">即期</span></td>
+    <td><a data-static="">鮮豆皮</a> <small class="muted">長綺素食</small></td><td>C06-0913</td>
+    <td class="nowrap">9/17（四）</td><td class="n">3</td>
+    <td class="n">30 包</td>
+    <td>
+      
+      <form method="post" action="/batch/41/dispose" class="row" data-confirm="確定登錄這筆處置？報廢、送善緣會從庫存扣掉並算進損失。">
+        <select name="kind"><option>降價出清</option><option>送善緣</option><option>報廢</option></select>
+        <input name="qty" type="number" class="num" step="1" value="30"><input name="reason" placeholder="原因（選填）">
+        <button class="btn small">登錄</button></form>
+      </td></tr>
+  
+  <tr><td><span class="tag yellow">即期</span></td>
+    <td><a data-static="">核桃</a> <small class="muted">愛祥貿易</small></td><td>F02-0909</td>
+    <td class="nowrap">10/9（五）</td><td class="n">25</td>
+    <td class="n">19 包</td>
+    <td>
+      
+      <form method="post" action="/batch/50/dispose" class="row" data-confirm="確定登錄這筆處置？報廢、送善緣會從庫存扣掉並算進損失。">
+        <select name="kind"><option>降價出清</option><option>送善緣</option><option>報廢</option></select>
+        <input name="qty" type="number" class="num" step="1" value="19"><input name="reason" placeholder="原因（選填）">
+        <button class="btn small">登錄</button></form>
+      </td></tr>
+  
+  <tr><td><span class="tag red">缺效期</span></td>
+    <td><a data-static="">麵輪</a> <small class="muted">長綺素食</small></td><td>C04-0910</td>
+    <td class="nowrap">—</td><td class="n"></td>
+    <td class="n">23 包</td>
+    <td>
+      
+        <form method="post" action="/batch/36/expiry" class="row"><input type="date" name="expiry" required><button class="btn small">補填到期日</button></form>
+      </td></tr>
+  
+</table>
+<details class="why"><summary>三種處置的差別</summary><p>先出最早到期的不用操作。降價出清的照常賣，之後不再提醒；送善緣只限還沒過期的；過期的只能報廢。</p></details>
+
+<h2>損失統計 <small class="muted">主檔進價 × 數量</small></h2>
+<p>報廢 NT$0・捐贈 NT$0
+  </p>
+<table class="tbl small"><tr><th>原因</th><th>品項</th><th>品類</th><th class="n">數量</th><th class="n">金額</th></tr>
+<tr><td colspan="5" class="empty">還沒有報廢或捐贈</td></tr></table>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_90-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_90-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_90-tab_products.html" class="">商品</a><a href="../system/dashboard-p_90-tab_customers.html" class="on">客戶</a><a href="../system/dashboard-p_90-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_90-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_customers.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_customers.html" class="">近 28 天</a><a href="../system/dashboard-p_month-tab_customers.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_customers.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_customers.html" class="on">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 6/16（二）～9/13（日）（90 天）；比較的是前一段 3/18（三）～6/15（一）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 端午前 3 天到當天（6/16（二）～6/19（五），4 天）、農曆七月（8/13（四）～9/10（四），29 天）；
+  前期包含 清明前 3 天到當天（4/2（四）～4/5（日），4 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+
+<div class="kpis">
+  <div class="kpi"><small>批發營業額</small><b>270,528</b> <small>元・<span class="tp-ok">比前期 +861%</span></small></div>
+  <div class="kpi"><small>批發毛利</small><b>62,399</b> <small>元・23.1%</small></div>
+  <div class="kpi"><small>訂單</small><b>77</b> <small>張・平均每張 3,513 元</small></div>
+  <div class="kpi warn"><small>前兩大客人占</small><b>56%</b> <small>心蓮素食自助餐、善緣關懷協會</small></div>
+</div>
+<p class="small">⚠ 客人很集中：前兩家就占批發營業額 56%。這兩家少叫或換供應商，影響會很大，平常要顧好。</p>
+
+<p class="small">⚠ <b>單多、每張金額小</b>：妙香素食麵店（26 張，平均每張 841 元）、炭吉串燒（13 張，平均每張 756 元）。
+  每一張單都要整理、揀貨，處理成本相對高。可以考慮設最低訂購金額，或約固定的叫貨日、合併成一張。</p>
+<table class="tbl">
+  <tr><th class="n">#</th><th>客人</th><th>類型</th><th>交貨</th><th class="n">訂單</th><th style="width:22%">營業額</th><th class="n">占比</th><th class="n">累計</th>
+    <th class="n">毛利</th><th class="n">毛利率</th><th class="n">平均每張</th><th class="n">每張幾項</th></tr>
+  <tr>
+    <td class="n">1</td><td><b>心蓮素食自助餐</b></td>
+    <td>自助餐</td><td>送貨</td><td class="n">13</td>
+    <td><div class="hbar"><i style="width:100.0%"></i><span>97,380</span></div></td>
+    <td class="n">36.0%</td><td class="n muted">36%</td>
+    <td class="n">21,680</td><td class="n">22.3%</td>
+    <td class="n ">7,491</td><td class="n">6.0</td></tr><tr>
+    <td class="n">2</td><td><b>善緣關懷協會</b></td>
+    <td>慈善團體</td><td>送貨</td><td class="n">3</td>
+    <td><div class="hbar"><i style="width:54.6%"></i><span>53,180</span></div></td>
+    <td class="n">19.7%</td><td class="n muted">56%</td>
+    <td class="n">11,700</td><td class="n">22.0%</td>
+    <td class="n ">17,727</td><td class="n">5.0</td></tr><tr>
+    <td class="n">3</td><td><b>綠野素食便當</b></td>
+    <td>便當店</td><td>送貨</td><td class="n">13</td>
+    <td><div class="hbar"><i style="width:36.2%"></i><span>35,216</span></div></td>
+    <td class="n">13.0%</td><td class="n muted">69%</td>
+    <td class="n">8,261</td><td class="n">23.5%</td>
+    <td class="n ">2,709</td><td class="n">4.0</td></tr><tr>
+    <td class="n">4</td><td><b>蓮樺寺</b></td>
+    <td>寺</td><td>送貨</td><td class="n">7</td>
+    <td><div class="hbar"><i style="width:27.4%"></i><span>26,650</span></div></td>
+    <td class="n">9.9%</td><td class="n muted">79%</td>
+    <td class="n">5,940</td><td class="n">22.3%</td>
+    <td class="n ">3,807</td><td class="n">5.9</td></tr><tr>
+    <td class="n">5</td><td><b>萬代湳孟宮</b></td>
+    <td>宮廟</td><td>送貨</td><td class="n">2</td>
+    <td><div class="hbar"><i style="width:27.1%"></i><span>26,410</span></div></td>
+    <td class="n">9.8%</td><td class="n muted">88%</td>
+    <td class="n">7,610</td><td class="n">28.8%</td>
+    <td class="n ">13,205</td><td class="n">5.5</td></tr><tr>
+    <td class="n">6</td><td><b>妙香素食麵店</b> <span class="tag yellow">單多金額小</span></td>
+    <td>麵店</td><td>自取</td><td class="n">26</td>
+    <td><div class="hbar"><i style="width:22.4%"></i><span>21,858</span></div></td>
+    <td class="n">8.1%</td><td class="n muted">96%</td>
+    <td class="n">4,979</td><td class="n">22.8%</td>
+    <td class="n tp-bad">841</td><td class="n">4.7</td></tr><tr>
+    <td class="n">7</td><td><b>炭吉串燒</b> <span class="tag yellow">單多金額小</span></td>
+    <td>串燒店</td><td>自取</td><td class="n">13</td>
+    <td><div class="hbar"><i style="width:10.1%"></i><span>9,834</span></div></td>
+    <td class="n">3.6%</td><td class="n muted">100%</td>
+    <td class="n">2,229</td><td class="n">22.7%</td>
+    <td class="n tp-bad">756</td><td class="n">2.5</td></tr>
+</table>
+<details class="why"><summary>怎麼算的</summary><p>營業額用訂單上的單價；以前的訂單沒有記單價的，用商品主檔的批發價。進貨成本用商品主檔現在的進價。
+  「單多金額小」：下單次數在全部客人的中位數以上，而且平均每張不到全部平均（3,513 元）的一半。
+  「累計」是從第一名加到這一名占全部的幾成。</p></details>
+
+<p class="small muted">客人的地址、送貨順序在<a data-static="">客人與 LINE 好友</a>按「編輯」修改。</p>
+<p class="small muted">熟客都照平常的間隔在下單。</p>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

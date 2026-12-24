@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI/UX 優化與情境測試｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/index.html" data-next="../showcase/uiux-2.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>UX Design &amp; Usability Testing</p>
+  <h1><span class="tp-icon">🎨</span><span>UI/UX 優化與情境測試</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+
+<link rel="stylesheet" href="../assets/uiux.css">
+
+
+
+
+<article class="tp-slide  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>01</b>商業問題</p>
+
+    <h2 style="--k:1">系統功能再強，現場用不順就會被放棄</h2>
+    
+    <ul class="ux-boxes"><li style="--k:2"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M16 5h16a3 3 0 0 1 3 3v32a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zM21 38h6M4 24h5M39 24h5M7 20l-4 4 4 4M41 20l4 4-4 4"/></svg><span>第一線多用手機，操作不便就不會使用</span></li><li style="--k:3"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h10v10H6zM22 8h10v10H22zM6 24h10v10H6zM30 22a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM36 36l7 7"/></svg><span>功能持續增加，使用者找不到入口</span></li><li style="--k:4"><svg class="ux-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h22a2 2 0 0 1 2 2v14M34 42H10a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2M14 15l2 2 4-4M14 25l2 2 4-4M25 15h4M25 25h3M14 35h6M36 27l9 16H27zM36 33v4M36 40v.2"/></svg><span>改版依賴人工測試，漏測直接衝擊現場</span></li></ul>
+  </div>
+
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/index.html">← 所有主題</a>
+  <span class="tp-dots"><a href="../showcase/uiux-1.html" class="on" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/uiux-2.html" class="" title="解法｜客服後送系統"><i></i><span>解法｜客服後送系統</span></a><a href="../showcase/uiux-3.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/uiux-2.html"><span class="tp-long">看解法：客服後送系統</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

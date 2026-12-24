@@ -139,6 +139,10 @@ h2 { margin: 0; font-size: 1.45rem; }
 .card h3 { margin: 4px 0 6px; font-size: 1.02rem; }
 .card p { margin: 0 0 10px; font-size: .9rem; color: var(--muted); flex: 1; }
 .card-more { font-size: .85rem; color: var(--accent); font-weight: 600; }
+.works { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 18px; }
+.work { overflow: hidden; }
+.work img { width: calc(100% + 32px); height: auto; margin: -16px -16px 14px; border-bottom: 1px solid var(--line); }
+.work h3 { font-size: 1.2rem; }
 
 /* Education */
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_28-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_28-tab_profit.html" class="on">獲利</a><a href="../system/dashboard-p_28-tab_products.html" class="">商品</a><a href="../system/dashboard-p_28-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_28-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_28-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_profit.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_profit.html" class="on">近 28 天</a><a href="../system/dashboard-p_month-tab_profit.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_profit.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_profit.html" class="">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 8/17（一）～9/13（日）（28 天）；比較的是前一段 7/20（一）～8/16（日）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 農曆七月（8/17（一）～9/10（四），25 天）；
+  前期包含 農曆七月（8/13（四）～8/16（日），4 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+<h2 id="profit">毛利 <small class="muted">毛利＝營業額 − 進貨成本</small></h2>
+<table class="tbl pft">
+  <tr><th></th><th class="n">零售</th><th class="n">批發</th><th class="n">合計</th></tr>
+  <tr><td>營業額</td><td class="n">726,479 <small class="muted">（88%）</small></td><td class="n">96,836 <small class="muted">（12%）</small></td><td class="n">823,315</td></tr>
+  <tr><td>進貨成本 <span title="賣出數量 × 商品主檔現在的進價">ⓘ</span></td><td class="n">461,371</td><td class="n">73,597</td><td class="n">534,968</td></tr>
+  <tr class="b"><td><b>毛利</b></td><td class="n"><b class="">265,108</b></td><td class="n"><b class="">23,239</b></td><td class="n"><b class="">288,347</b></td></tr>
+  <tr><td>毛利率</td><td class="n"><b>36.5%</b></td><td class="n"><b>24.0%</b></td><td class="n"><b>35.0%</b></td></tr>
+  <tr><td>毛利比前期</td><td class="n"><span class="tp-ok"> +29%</span></td><td class="n"><span class="tp-ok"> +29%</span></td><td class="n"><span class="tp-ok"> +29%</span></td></tr>
+</table>
+<p class="small muted">進貨成本用商品主檔「現在」的進價；進價改過的話，以前的毛利也會跟著變。批發價比零售價低，所以批發的毛利率比較低。
+  </p>
+
+<div class="card quad" id="quad"><h3>商品四象限 <small class="muted">近 28 天（8/17（一）～9/13（日））</small></h3>
+<div class="quad-ctl small">
+  <span class="seg"><a href="../system/dashboard-ch_all-p_28-tab_profit.html#quad" class="on">合計</a><a href="../system/dashboard-ch_retail-p_28-tab_profit.html#quad" class="">只看零售</a><a href="../system/dashboard-ch_wholesale-p_28-tab_profit.html#quad" class="">只看批發</a></span>
+  <form method="post" action="/dashboard/target" class="inline">目標毛利率
+    <input type="number" name="target" value="35" min="1" max="90" step="0.5" style="width:4.5em" required> %
+    <input type="hidden" name="ch" value="all"><input type="hidden" name="p" value="28"><button class="btn small">更新</button></form>
+</div>
+
+  <div class="qlegend small">
+    <span>點的大小＝毛利（面積照實際比例）：<svg width="13.0" height="13.0" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5" class="qd"/></svg> 1,000 元　<svg width="24.0" height="24.0" aria-hidden="true"><circle cx="12.0" cy="12.0" r="10.0" class="qd"/></svg> 5,000 元　<svg width="32.4" height="32.4" aria-hidden="true"><circle cx="16.2" cy="16.2" r="14.2" class="qd"/></svg> 10,000 元</span>
+    
+  </div>
+  
+    <div class="quad-wrap">
+  <svg viewBox="0 0 660 420" role="img" aria-label="商品四象限散布圖，51 項商品；下面有每一群的清單">
+    <rect x="56" y="24" width="584" height="320" fill="#fff" stroke="#e3e0d8"/>
+    <line x1="86.2129586223849" y1="24" x2="86.2129586223849" y2="344" stroke="#f0eee8"/>
+      <text x="86.2129586223849" y="360" text-anchor="middle" class="qa">20</text><line x1="212.64418423475794" y1="24" x2="212.64418423475794" y2="344" stroke="#f0eee8"/>
+      <text x="212.64418423475794" y="360" text-anchor="middle" class="qa">50</text><line x1="308.2857142857143" y1="24" x2="308.2857142857143" y2="344" stroke="#f0eee8"/>
+      <text x="308.2857142857143" y="360" text-anchor="middle" class="qa">100</text><line x1="403.92724433667064" y1="24" x2="403.92724433667064" y2="344" stroke="#f0eee8"/>
+      <text x="403.92724433667064" y="360" text-anchor="middle" class="qa">200</text><line x1="530.3584699490436" y1="24" x2="530.3584699490436" y2="344" stroke="#f0eee8"/>
+      <text x="530.3584699490436" y="360" text-anchor="middle" class="qa">500</text><line x1="626.0" y1="24" x2="626.0" y2="344" stroke="#f0eee8"/>
+      <text x="626.0" y="360" text-anchor="middle" class="qa">1,000</text>
+    <line x1="56" y1="330.0" x2="640" y2="330.0" stroke="#f0eee8"/>
+      <text x="50" y="334.0" text-anchor="end" class="qa">30%</text><line x1="56" y1="232.66666666666669" x2="640" y2="232.66666666666669" stroke="#f0eee8"/>
+      <text x="50" y="236.66666666666669" text-anchor="end" class="qa">35%</text><line x1="56" y1="135.33333333333334" x2="640" y2="135.33333333333334" stroke="#f0eee8"/>
+      <text x="50" y="139.33333333333334" text-anchor="end" class="qa">40%</text><line x1="56" y1="38.0" x2="640" y2="38.0" stroke="#f0eee8"/>
+      <text x="50" y="42.0" text-anchor="end" class="qa">45%</text>
+    
+    <rect x="56" y="213.2" width="584" height="38.933333333333366" fill="#eef1f0"/>
+    
+    <line x1="359.5546338529406" y1="24" x2="359.5546338529406" y2="344" stroke="#9aa5a2" stroke-dasharray="4 4"/>
+    <line x1="56" y1="232.66666666666669" x2="640" y2="232.66666666666669" stroke="#5f6f6b" stroke-dasharray="5 3"/>
+    <text x="636" y="227.66666666666669" text-anchor="end" class="qa">目標 35%</text>
+    <text x="363.5546338529406" y="36" class="qa">中位數 145</text>
+    <text x="640" y="16" text-anchor="end" class="ql">明星 ↗</text>
+    <text x="640" y="378" text-anchor="end" class="ql">主力 ↘</text>
+    <text x="56" y="16" class="ql">↖ 潛力</text>
+    <text x="56" y="378" class="ql">↙ 待檢討</text>
+    <text x="348.0" y="394" text-anchor="middle" class="qa">期間內賣出數量（對數刻度：每一格是前一格的 2～2.5 倍）</text>
+    <text x="14" y="184.0" text-anchor="middle" class="qa" transform="rotate(-90 14 184.0)">毛利率</text>
+    <circle cx="569.9" cy="320.1" r="18.0"
+      class="qd" tabindex="0" data-tip="素貢丸（楓雅）｜主力&#10;銷售額 52,710 元・賣 666 包&#10;毛利 16,080 元・毛利率 30.5%&#10;批發占比 35%"><title>素貢丸（楓雅）</title></circle><circle cx="510.5" cy="274.9" r="15.3"
+      class="qd" tabindex="0" data-tip="香菇丸（楓雅）｜主力&#10;銷售額 35,455 元・賣 433 包&#10;毛利 11,640 元・毛利率 32.8%&#10;批發占比 18%"><title>香菇丸（楓雅）</title></circle><circle cx="423.8" cy="244.5" r="15.2"
+      class="qd" tabindex="0" data-tip="高麗菜素水餃（楓雅）｜主力（接近目標）&#10;銷售額 33,450 元・賣 231 包&#10;毛利 11,505 元・毛利率 34.4%&#10;批發占比 18%"><title>高麗菜素水餃（楓雅）</title></circle><circle cx="478.8" cy="257.2" r="14.6"
+      class="qd" tabindex="0" data-tip="豆包雞（長綺）｜主力&#10;銷售額 31,150 元・賣 344 個&#10;毛利 10,510 元・毛利率 33.7%&#10;批發占比 23%"><title>豆包雞（長綺）</title></circle><circle cx="478.8" cy="257.2" r="14.6"
+      class="qd" tabindex="0" data-tip="豆包魚（長綺）｜主力&#10;銷售額 31,150 元・賣 344 個&#10;毛利 10,510 元・毛利率 33.7%&#10;批發占比 23%"><title>豆包魚（長綺）</title></circle><circle cx="477.1" cy="257.9" r="14.5"
+      class="qd" tabindex="0" data-tip="豆包肉（長綺）｜主力&#10;銷售額 30,770 元・賣 340 個&#10;毛利 10,370 元・毛利率 33.7%&#10;批發占比 23%"><title>豆包肉（長綺）</title></circle><circle cx="491.0" cy="225.0" r="14.4"
+      class="qd" tabindex="0" data-tip="素貢丸（太平洋）｜明星（接近目標）&#10;銷售額 29,100 元・賣 376 包&#10;毛利 10,300 元・毛利率 35.4%&#10;批發占比 16%"><title>素貢丸（太平洋）</title></circle><circle cx="585.2" cy="249.5" r="13.9"
+      class="qd" tabindex="0" data-tip="豆包（長綺）｜主力（接近目標）&#10;銷售額 28,240 元・賣 744 包&#10;毛利 9,640 元・毛利率 34.1%&#10;批發占比 22%"><title>豆包（長綺）</title></circle><circle cx="462.6" cy="243.1" r="13.4"
+      class="qd" tabindex="0" data-tip="芋頭丸（楓雅）｜主力（接近目標）&#10;銷售額 25,680 元・賣 306 包&#10;毛利 8,850 元・毛利率 34.5%&#10;批發占比 6%"><title>芋頭丸（楓雅）</title></circle><circle cx="438.5" cy="255.2" r="13.1"
+      class="qd" tabindex="0" data-tip="素雞塊｜主力&#10;銷售額 25,250 元・賣 257 包&#10;毛利 8,545 元・毛利率 33.8%&#10;批發占比 8%"><title>素雞塊</title></circle><circle cx="409.3" cy="206.1" r="12.9"
+      class="qd" tabindex="0" data-tip="素肉片｜明星&#10;銷售額 22,880 元・賣 208 包&#10;毛利 8,320 元・毛利率 36.4%&#10;批發占比 0%"><title>素肉片</title></circle><circle cx="379.9" cy="236.6" r="12.8"
+      class="qd" tabindex="0" data-tip="高麗菜素水餃（太平洋）｜主力（接近目標）&#10;銷售額 23,190 元・賣 168 包&#10;毛利 8,070 元・毛利率 34.8%&#10;批發占比 8%"><title>高麗菜素水餃（太平洋）</title></circle><circle cx="476.7" cy="257.9" r="12.5"
+      class="qd" tabindex="0" data-tip="素甜不辣｜主力&#10;銷售額 23,010 元・賣 339 包&#10;毛利 7,755 元・毛利率 33.7%&#10;批發占比 15%"><title>素甜不辣</title></circle><circle cx="435.8" cy="184.0" r="12.3"
+      class="qd" tabindex="0" data-tip="素魚餃｜明星&#10;銷售額 20,160 元・賣 252 包&#10;毛利 7,560 元・毛利率 37.5%&#10;批發占比 0%"><title>素魚餃</title></circle><circle cx="540.0" cy="231.2" r="12.1"
+      class="qd" tabindex="0" data-tip="素雞｜明星（接近目標）&#10;銷售額 20,640 元・賣 536 包&#10;毛利 7,240 元・毛利率 35.1%&#10;批發占比 16%"><title>素雞</title></circle><circle cx="536.0" cy="133.4" r="11.9"
+      class="qd" tabindex="0" data-tip="豆干｜明星&#10;銷售額 17,395 元・賣 521 包&#10;毛利 6,975 元・毛利率 40.1%&#10;批發占比 19%"><title>豆干</title></circle><circle cx="331.1" cy="265.1" r="11.9"
+      class="qd" tabindex="0" data-tip="腰果｜待檢討&#10;銷售額 21,240 元・賣 118 包&#10;毛利 7,080 元・毛利率 33.3%&#10;批發占比 0%"><title>腰果</title></circle><circle cx="395.4" cy="196.8" r="11.5"
+      class="qd" tabindex="0" data-tip="起司丸｜明星&#10;銷售額 17,860 元・賣 188 包&#10;毛利 6,580 元・毛利率 36.8%&#10;批發占比 0%"><title>起司丸</title></circle><circle cx="423.2" cy="222.2" r="11.3"
+      class="qd" tabindex="0" data-tip="香菇丸（太平洋）｜明星（接近目標）&#10;銷售額 17,840 元・賣 230 包&#10;毛利 6,340 元・毛利率 35.5%&#10;批發占比 15%"><title>香菇丸（太平洋）</title></circle><circle cx="441.7" cy="135.3" r="10.3"
+      class="qd" tabindex="0" data-tip="鮮豆皮｜明星&#10;銷售額 13,150 元・賣 263 包&#10;毛利 5,260 元・毛利率 40.0%&#10;批發占比 0%"><title>鮮豆皮</title></circle><circle cx="350.7" cy="155.8" r="10.1"
+      class="qd" tabindex="0" data-tip="豆包魚（若葉）｜潛力&#10;銷售額 12,920 元・賣 136 個&#10;毛利 5,032 元・毛利率 38.9%&#10;批發占比 0%"><title>豆包魚（若葉）</title></circle><circle cx="272.2" cy="265.1" r="10.0"
+      class="qd" tabindex="0" data-tip="核桃｜待檢討&#10;銷售額 15,015 元・賣 77 包&#10;毛利 5,005 元・毛利率 33.3%&#10;批發占比 0%"><title>核桃</title></circle><circle cx="345.5" cy="155.8" r="9.9"
+      class="qd" tabindex="0" data-tip="豆包雞（若葉）｜潛力&#10;銷售額 12,445 元・賣 131 個&#10;毛利 4,847 元・毛利率 38.9%&#10;批發占比 0%"><title>豆包雞（若葉）</title></circle><circle cx="373.1" cy="184.0" r="9.8"
+      class="qd" tabindex="0" data-tip="芋頭丸（太平洋）｜明星&#10;銷售額 12,800 元・賣 160 包&#10;毛利 4,800 元・毛利率 37.5%&#10;批發占比 0%"><title>芋頭丸（太平洋）</title></circle><circle cx="339.1" cy="155.8" r="9.7"
+      class="qd" tabindex="0" data-tip="豆包肉（若葉）｜潛力&#10;銷售額 11,875 元・賣 125 個&#10;毛利 4,625 元・毛利率 38.9%&#10;批發占比 0%"><title>豆包肉（若葉）</title></circle><circle cx="248.8" cy="294.6" r="9.6"
+      class="qd" tabindex="0" data-tip="夏威夷豆｜待檢討&#10;銷售額 14,300 元・賣 65 包&#10;毛利 4,550 元・毛利率 31.8%&#10;批發占比 0%"><title>夏威夷豆</title></circle><circle cx="436.4" cy="204.4" r="9.4"
+      class="qd" tabindex="0" data-tip="烤麩｜明星&#10;銷售額 11,944 元・賣 253 包&#10;毛利 4,354 元・毛利率 36.5%&#10;批發占比 6%"><title>烤麩</title></circle><circle cx="339.1" cy="222.0" r="9.1"
+      class="qd" tabindex="0" data-tip="素香腸（楓雅）｜潛力（接近目標）&#10;銷售額 11,637 元・賣 125 包&#10;毛利 4,137 元・毛利率 35.6%&#10;批發占比 9%"><title>素香腸（楓雅）</title></circle><circle cx="146.7" cy="191.0" r="9.0"
+      class="qd" tabindex="0" data-tip="佛跳牆｜潛力&#10;銷售額 10,850 元・賣 31 盒&#10;毛利 4,030 元・毛利率 37.1%&#10;批發占比 0%"><title>佛跳牆</title></circle><circle cx="435.8" cy="222.4" r="8.9"
+      class="qd" tabindex="0" data-tip="麵輪｜明星（接近目標）&#10;銷售額 10,944 元・賣 252 包&#10;毛利 3,888 元・毛利率 35.5%&#10;批發占比 14%"><title>麵輪</title></circle><circle cx="246.7" cy="265.1" r="8.8"
+      class="qd" tabindex="0" data-tip="麻油猴頭菇｜待檢討&#10;銷售額 11,520 元・賣 64 盒&#10;毛利 3,840 元・毛利率 33.3%&#10;批發占比 0%"><title>麻油猴頭菇</title></circle><circle cx="406.7" cy="228.6" r="8.8"
+      class="qd" tabindex="0" data-tip="素咖哩｜明星（接近目標）&#10;銷售額 11,020 元・賣 204 包&#10;毛利 3,880 元・毛利率 35.2%&#10;批發占比 8%"><title>素咖哩</title></circle><circle cx="306.9" cy="196.8" r="8.4"
+      class="qd" tabindex="0" data-tip="素肉乾（原味）｜潛力&#10;銷售額 9,405 元・賣 99 包&#10;毛利 3,465 元・毛利率 36.8%&#10;批發占比 0%"><title>素肉乾（原味）</title></circle><circle cx="331.1" cy="215.7" r="8.2"
+      class="qd" tabindex="0" data-tip="素百頁豆腐｜潛力（接近目標）&#10;銷售額 9,200 元・賣 118 包&#10;毛利 3,300 元・毛利率 35.9%&#10;批發占比 11%"><title>素百頁豆腐</title></circle><circle cx="275.8" cy="206.1" r="8.0"
+      class="qd" tabindex="0" data-tip="素烤肉串｜潛力&#10;銷售額 8,690 元・賣 79 包&#10;毛利 3,160 元・毛利率 36.4%&#10;批發占比 0%"><title>素烤肉串</title></circle><circle cx="390.9" cy="268.5" r="8.0"
+      class="qd" tabindex="0" data-tip="素滷肉燥｜主力&#10;銷售額 9,530 元・賣 182 包&#10;毛利 3,160 元・毛利率 33.2%&#10;批發占比 23%"><title>素滷肉燥</title></circle><circle cx="399.7" cy="135.3" r="7.9"
+      class="qd" tabindex="0" data-tip="豆包（若葉）｜明星&#10;銷售額 7,760 元・賣 194 包&#10;毛利 3,104 元・毛利率 40.0%&#10;批發占比 0%"><title>豆包（若葉）</title></circle><circle cx="313.7" cy="184.0" r="7.9"
+      class="qd" tabindex="0" data-tip="原味起司條｜潛力&#10;銷售額 8,320 元・賣 104 包&#10;毛利 3,120 元・毛利率 37.5%&#10;批發占比 0%"><title>原味起司條</title></circle><circle cx="268.6" cy="265.1" r="7.8"
+      class="qd" tabindex="0" data-tip="素肉鬆｜待檢討&#10;銷售額 9,000 元・賣 75 罐&#10;毛利 3,000 元・毛利率 33.3%&#10;批發占比 0%"><title>素肉鬆</title></circle><circle cx="359.6" cy="206.1" r="7.6"
+      class="qd" tabindex="0" data-tip="素麻婆豆腐｜明星&#10;銷售額 7,975 元・賣 145 包&#10;毛利 2,900 元・毛利率 36.4%&#10;批發占比 0%"><title>素麻婆豆腐</title></circle><circle cx="137.5" cy="305.7" r="7.6"
+      class="qd" tabindex="0" data-tip="義大利初榨橄欖油｜待檢討&#10;銷售額 9,280 元・賣 29 瓶&#10;毛利 2,900 元・毛利率 31.2%&#10;批發占比 0%"><title>義大利初榨橄欖油</title></circle><circle cx="268.6" cy="232.7" r="7.3"
+      class="qd" tabindex="0" data-tip="素雞肉串｜潛力（接近目標）&#10;銷售額 7,500 元・賣 75 包&#10;毛利 2,625 元・毛利率 35.0%&#10;批發占比 0%"><title>素雞肉串</title></circle><circle cx="151.1" cy="236.9" r="7.2"
+      class="qd" tabindex="0" data-tip="漢方十全大補湯｜待檢討（接近目標）&#10;銷售額 7,360 元・賣 32 盒&#10;毛利 2,560 元・毛利率 34.8%&#10;批發占比 0%"><title>漢方十全大補湯</title></circle><circle cx="264.9" cy="196.8" r="7.2"
+      class="qd" tabindex="0" data-tip="素肉乾（黑胡椒）｜潛力&#10;銷售額 6,935 元・賣 73 包&#10;毛利 2,555 元・毛利率 36.8%&#10;批發占比 0%"><title>素肉乾（黑胡椒）</title></circle><circle cx="248.8" cy="206.1" r="7.2"
+      class="qd" tabindex="0" data-tip="香菇素蠔油｜潛力&#10;銷售額 7,150 元・賣 65 瓶&#10;毛利 2,600 元・毛利率 36.4%&#10;批發占比 0%"><title>香菇素蠔油</title></circle><circle cx="313.7" cy="218.8" r="7.2"
+      class="qd" tabindex="0" data-tip="高湯塊｜潛力（接近目標）&#10;銷售額 7,280 元・賣 104 盒&#10;毛利 2,600 元・毛利率 35.7%&#10;批發占比 0%"><title>高湯塊</title></circle><circle cx="266.7" cy="196.8" r="7.2"
+      class="qd" tabindex="0" data-tip="玉米濃湯粉包｜潛力&#10;銷售額 7,030 元・賣 74 盒&#10;毛利 2,590 元・毛利率 36.8%&#10;批發占比 0%"><title>玉米濃湯粉包</title></circle><circle cx="248.8" cy="196.8" r="6.8"
+      class="qd" tabindex="0" data-tip="素肉乾（辣味）｜潛力&#10;銷售額 6,175 元・賣 65 包&#10;毛利 2,275 元・毛利率 36.8%&#10;批發占比 0%"><title>素肉乾（辣味）</title></circle><circle cx="259.1" cy="184.0" r="6.5"
+      class="qd" tabindex="0" data-tip="辣味起司條｜潛力&#10;銷售額 5,600 元・賣 70 包&#10;毛利 2,100 元・毛利率 37.5%&#10;批發占比 0%"><title>辣味起司條</title></circle><circle cx="233.1" cy="157.0" r="6.4"
+      class="qd" tabindex="0" data-tip="素香腸（太平洋）｜潛力&#10;銷售額 5,220 元・賣 58 包&#10;毛利 2,030 元・毛利率 38.9%&#10;批發占比 0%"><title>素香腸（太平洋）</title></circle><circle cx="270.4" cy="218.8" r="6.2"
+      class="qd" tabindex="0" data-tip="素米血｜潛力（接近目標）&#10;銷售額 5,320 元・賣 76 包&#10;毛利 1,900 元・毛利率 35.7%&#10;批發占比 0%"><title>素米血</title></circle>
+  </svg>
+  <div class="qtip" hidden></div>
+  </div>
+  <p class="small muted">縱軸的分界是目標毛利率 35%，淺色帶是 ±1%：落在帶子裡的差一點點，不急著下結論。
+    橫軸的分界是全部商品賣出數量的中位數 145；數量照各商品自己的單位算（個、包、瓶、盒、罐混在一起），貴的商品賣得少是正常的。
+    批發價比零售價低，批發占比高的商品毛利率自然低；可以切「只看零售」比較。
+    毛利＝營業額 − 進貨成本，列入的商品合計 284,062 元。
+    寄售 3 項不列入（賣多少算多少，不是我們買斷的）。
+    </p>
+  <div class="grid2 quad-lists">
+    <div><h4>明星 <small class="muted">賣得多、毛利率達標・14 項</small></h4>
+      <p class="small">顧好庫存，不要缺貨；這些是店裡的招牌。</p>
+      <table class="tbl small"><tr><th>商品</th><th class="n">數量</th><th class="n">毛利率</th><th class="n">批發</th><th class="n">毛利</th></tr>
+      <tr><td><a data-static="">素貢丸（太平洋）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">376 包</td><td class="n">35.4%</td><td class="n">16%</td>
+        <td class="n">10,300</td></tr><tr><td><a data-static="">素肉片</a></td>
+        <td class="n">208 包</td><td class="n">36.4%</td><td class="n">0%</td>
+        <td class="n">8,320</td></tr><tr><td><a data-static="">素魚餃</a></td>
+        <td class="n">252 包</td><td class="n">37.5%</td><td class="n">0%</td>
+        <td class="n">7,560</td></tr><tr><td><a data-static="">素雞</a> <span class="qst band">接近目標</span></td>
+        <td class="n">536 包</td><td class="n">35.1%</td><td class="n">16%</td>
+        <td class="n">7,240</td></tr><tr><td><a data-static="">豆干</a></td>
+        <td class="n">521 包</td><td class="n">40.1%</td><td class="n">19%</td>
+        <td class="n">6,975</td></tr><tr><td><a data-static="">起司丸</a></td>
+        <td class="n">188 包</td><td class="n">36.8%</td><td class="n">0%</td>
+        <td class="n">6,580</td></tr><tr><td><a data-static="">香菇丸（太平洋）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">230 包</td><td class="n">35.5%</td><td class="n">15%</td>
+        <td class="n">6,340</td></tr><tr><td><a data-static="">鮮豆皮</a></td>
+        <td class="n">263 包</td><td class="n">40.0%</td><td class="n">0%</td>
+        <td class="n">5,260</td></tr>
+      <tr><td colspan="5"><details><summary class="small">其他 6 項</summary>
+        芋頭丸（太平洋）（37.5%・毛利 4,800）、烤麩（36.5%・毛利 4,354）、麵輪（35.5%・毛利 3,888）、素咖哩（35.2%・毛利 3,880）、豆包（若葉）（40.0%・毛利 3,104）、素麻婆豆腐（36.4%・毛利 2,900）</details></td></tr>
+      </table></div>
+    <div><h4>潛力 <small class="muted">賣得少、毛利率達標・18 項</small></h4>
+      <p class="small">利潤好但賣得少：可以多推、放顯眼的位置、讓 LINE 客人知道。</p>
+      <table class="tbl small"><tr><th>商品</th><th class="n">數量</th><th class="n">毛利率</th><th class="n">批發</th><th class="n">毛利</th></tr>
+      <tr><td><a data-static="">豆包魚（若葉）</a></td>
+        <td class="n">136 個</td><td class="n">38.9%</td><td class="n">0%</td>
+        <td class="n">5,032</td></tr><tr><td><a data-static="">豆包雞（若葉）</a></td>
+        <td class="n">131 個</td><td class="n">38.9%</td><td class="n">0%</td>
+        <td class="n">4,847</td></tr><tr><td><a data-static="">豆包肉（若葉）</a></td>
+        <td class="n">125 個</td><td class="n">38.9%</td><td class="n">0%</td>
+        <td class="n">4,625</td></tr><tr><td><a data-static="">素香腸（楓雅）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">125 包</td><td class="n">35.6%</td><td class="n">9%</td>
+        <td class="n">4,137</td></tr><tr><td><a data-static="">佛跳牆</a></td>
+        <td class="n">31 盒</td><td class="n">37.1%</td><td class="n">0%</td>
+        <td class="n">4,030</td></tr><tr><td><a data-static="">素肉乾（原味）</a></td>
+        <td class="n">99 包</td><td class="n">36.8%</td><td class="n">0%</td>
+        <td class="n">3,465</td></tr><tr><td><a data-static="">素百頁豆腐</a> <span class="qst band">接近目標</span></td>
+        <td class="n">118 包</td><td class="n">35.9%</td><td class="n">11%</td>
+        <td class="n">3,300</td></tr><tr><td><a data-static="">素烤肉串</a></td>
+        <td class="n">79 包</td><td class="n">36.4%</td><td class="n">0%</td>
+        <td class="n">3,160</td></tr>
+      <tr><td colspan="5"><details><summary class="small">其他 10 項</summary>
+        原味起司條（37.5%・毛利 3,120）、素雞肉串（35.0%・毛利 2,625）、香菇素蠔油（36.4%・毛利 2,600）、高湯塊（35.7%・毛利 2,600）、玉米濃湯粉包（36.8%・毛利 2,590）、素肉乾（黑胡椒）（36.8%・毛利 2,555）、素肉乾（辣味）（36.8%・毛利 2,275）、辣味起司條（37.5%・毛利 2,100）、素香腸（太平洋）（38.9%・毛利 2,030）、素米血（35.7%・毛利 1,900）</details></td></tr>
+      </table></div>
+    <div><h4>主力 <small class="muted">賣得多、毛利率沒達標・12 項</small></h4>
+      <p class="small">量大利薄：看批發占比，可能是批發多；不然可以跟供應商談進價，或微調售價。</p>
+      <table class="tbl small"><tr><th>商品</th><th class="n">數量</th><th class="n">毛利率</th><th class="n">批發</th><th class="n">毛利</th></tr>
+      <tr><td><a data-static="">素貢丸（楓雅）</a></td>
+        <td class="n">666 包</td><td class="n">30.5%</td><td class="n">35%</td>
+        <td class="n">16,080</td></tr><tr><td><a data-static="">香菇丸（楓雅）</a></td>
+        <td class="n">433 包</td><td class="n">32.8%</td><td class="n">18%</td>
+        <td class="n">11,640</td></tr><tr><td><a data-static="">高麗菜素水餃（楓雅）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">231 包</td><td class="n">34.4%</td><td class="n">18%</td>
+        <td class="n">11,505</td></tr><tr><td><a data-static="">豆包雞（長綺）</a></td>
+        <td class="n">344 個</td><td class="n">33.7%</td><td class="n">23%</td>
+        <td class="n">10,510</td></tr><tr><td><a data-static="">豆包魚（長綺）</a></td>
+        <td class="n">344 個</td><td class="n">33.7%</td><td class="n">23%</td>
+        <td class="n">10,510</td></tr><tr><td><a data-static="">豆包肉（長綺）</a></td>
+        <td class="n">340 個</td><td class="n">33.7%</td><td class="n">23%</td>
+        <td class="n">10,370</td></tr><tr><td><a data-static="">豆包（長綺）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">744 包</td><td class="n">34.1%</td><td class="n">22%</td>
+        <td class="n">9,640</td></tr><tr><td><a data-static="">芋頭丸（楓雅）</a> <span class="qst band">接近目標</span></td>
+        <td class="n">306 包</td><td class="n">34.5%</td><td class="n">6%</td>
+        <td class="n">8,850</td></tr>
+      <tr><td colspan="5"><details><summary class="small">其他 4 項</summary>
+        素雞塊（33.8%・毛利 8,545）、高麗菜素水餃（太平洋）（34.8%・毛利 8,070）、素甜不辣（33.7%・毛利 7,755）、素滷肉燥（33.2%・毛利 3,160）</details></td></tr>
+      </table></div>
+    <div><h4>待檢討 <small class="muted">賣得少、毛利率沒達標・7 項</small></h4>
+      <p class="small">考慮少備一點貨，或換掉、下架。</p>
+      <table class="tbl small"><tr><th>商品</th><th class="n">數量</th><th class="n">毛利率</th><th class="n">批發</th><th class="n">毛利</th></tr>
+      <tr><td><a data-static="">腰果</a></td>
+        <td class="n">118 包</td><td class="n">33.3%</td><td class="n">0%</td>
+        <td class="n">7,080</td></tr><tr><td><a data-static="">核桃</a></td>
+        <td class="n">77 包</td><td class="n">33.3%</td><td class="n">0%</td>
+        <td class="n">5,005</td></tr><tr><td><a data-static="">夏威夷豆</a></td>
+        <td class="n">65 包</td><td class="n">31.8%</td><td class="n">0%</td>
+        <td class="n">4,550</td></tr><tr><td><a data-static="">麻油猴頭菇</a></td>
+        <td class="n">64 盒</td><td class="n">33.3%</td><td class="n">0%</td>
+        <td class="n">3,840</td></tr><tr><td><a data-static="">素肉鬆</a></td>
+        <td class="n">75 罐</td><td class="n">33.3%</td><td class="n">0%</td>
+        <td class="n">3,000</td></tr><tr><td><a data-static="">義大利初榨橄欖油</a></td>
+        <td class="n">29 瓶</td><td class="n">31.2%</td><td class="n">0%</td>
+        <td class="n">2,900</td></tr><tr><td><a data-static="">漢方十全大補湯</a> <span class="qst band">接近目標</span></td>
+        <td class="n">32 盒</td><td class="n">34.8%</td><td class="n">0%</td>
+        <td class="n">2,560</td></tr>
+      
+      </table></div></div>
+  <script>
+  (() => {
+    const wrap = document.querySelector('.quad-wrap'), tip = wrap.querySelector('.qtip');
+    const show = el => { const b = el.getBoundingClientRect(), w = wrap.getBoundingClientRect();
+      tip.textContent = el.dataset.tip; tip.hidden = false;
+      tip.style.left = Math.min(b.left - w.left + 12, w.width - 240) + 'px'; tip.style.top = Math.min(b.top - w.top + 12, w.height - 150) + 'px';
+      wrap.querySelectorAll('.qd.on').forEach(x => x.classList.remove('on')); el.classList.add('on'); };
+    const hide = () => { tip.hidden = true; wrap.querySelectorAll('.qd.on').forEach(x => x.classList.remove('on')); };
+    wrap.querySelectorAll('.qd').forEach(el => { el.addEventListener('mouseenter', () => show(el)); el.addEventListener('focus', () => show(el));
+      el.addEventListener('mouseleave', hide); el.addEventListener('blur', hide); });
+  })();
+  </script>
+
+</div>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

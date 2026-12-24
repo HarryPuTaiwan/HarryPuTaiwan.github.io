@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>待確認訂單</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="on">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead">
+  <h1>待確認訂單</h1>
+  <div class="tabs">
+    <a data-static="" class="on">待核准 <b class="count">1</b></a>
+    <a data-static="" class="">客人還在挑 <span class="muted">(1)</span></a>
+    <a data-static="" class="">已退回／作廢</a>
+    <a href="../system/orders.html">已成立的訂單 →</a>
+  </div>
+</div>
+<div></div>
+
+<p class="hint">要您決定的事都在這裡：<b>新訂單</b>（核准後成立，移到「訂單總覽」）、<b>改期</b>、<b>取消申請</b>。按了之後客人會在 LINE 收到通知，處理過的改期和取消記在那張訂單的「歷程」。
+</p>
+
+
+
+
+
+<div class="card review nk-act">
+  <div class="rv-head">
+    <div><span class="kind k-new">新訂單</span> <b class="big">善緣關懷協會</b>
+      <div class="muted small">W202612-001・LINE・更新 9/14（一） 23:09</div></div>
+    <div class="rv-when"><small class="muted">送貨</small>
+      <b>9/15（二）</b></div>
+    <div class="rv-way"><small class="muted">方式</small><b>送貨</b>
+      <div class="small">新北市○○區○○路 128 號</div></div>
+    <div class="rv-total"><small class="muted">總額</small><b>NT$ 340</b>
+      </div>
+  </div>
+  <table class="tbl small rv-items">
+    <tr><td>紅龜粿 <small class="muted">（巧洋）</small></td>
+      <td class="n">10 個</td>
+      <td class="n muted">24</td>
+      <td class="n">240</td></tr>
+    <tr><td>發糕 <small class="muted">（巧洋）</small></td>
+      <td class="n">5 個</td>
+      <td class="n muted">20</td>
+      <td class="n">100</td></tr>
+    
+  </table>
+  <p class="flash err small">⚠ 發糕、紅龜粿只有拜拜日才有（巧洋當天早上送來），9/15（二）不是拜拜日；下一個拜拜日是 9/25（五）中秋。巧洋只在拜拜日送糕粿，核准前請先跟客人確認日期。</p>
+  
+  
+  
+  <div class="rv-foot">
+    
+      <form method="post" action="/drafts/1/approve" class="row" data-confirm="注意：發糕、紅龜粿只有拜拜日才有（巧洋當天早上送來），9/15（二）不是拜拜日；下一個拜拜日是 9/25（五）中秋。核准 W202612-001（善緣關懷協會）？核准後訂單成立，客人會在 LINE 收到成立通知。">
+        <input type="hidden" name="back_to" value="list">
+        
+        <button class="btn primary">核准成立</button></form>
+    
+    <a class="btn" data-static="">詳細</a>
+  </div>
+</div>
+
+<style>
+  .card.review { margin-bottom:12px; }
+  .rv-head { display:grid; grid-template-columns: 2fr 1.2fr 1.6fr 1fr; gap:12px; align-items:start; margin-bottom:8px; }
+  .rv-head small { display:block; } .rv-head b.big { font-size:16px; } .rv-total { text-align:right; } .rv-total b { font-size:17px; }
+  .rv-items td.n { width:7em; }
+  .kind { display:inline-block; font-size:12px; font-weight:600; padding:1px 8px; border-radius:10px; margin-right:4px; vertical-align:2px; }
+  .k-new { background:#dcefe9; color:#1d5c4f; } .k-rs { background:#e3e8f7; color:#2d3f7a; } .k-cx { background:#fbe3c4; color:#8a4b12; }
+  .rv-foot { display:flex; gap:10px; align-items:center; justify-content:flex-end; flex-wrap:wrap; margin-top:8px; }
+  .rv-foot ul { margin:0; padding-left:18px; flex-basis:100%; text-align:left; }
+  @media (max-width: 720px) { .rv-head { grid-template-columns: 1fr 1fr; } .rv-total { text-align:left; } }
+</style>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

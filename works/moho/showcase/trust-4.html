@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 輔助流程自動化與案件追蹤｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/trust-3.html" data-next="../showcase/trust-5.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>AI-Assisted Workflow Automation &amp; Case Tracking</p>
+  <h1><span class="tp-icon">🤝</span><span><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide tp-illustrated tp-collab  ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>04</b>解法三｜客服後送系統</p>
+    <h2 style="--k:1">跨角色協作與主動追蹤</h2>
+    
+    <div class="tp-sections" style="--k:2"><section><h3>跨角色協作</h3><ul><li>整合客服、門市及品保、外送等業務窗口的案件處理</li><li>支援標準化處理回報、協助請求、留言及任務指派</li></ul></section><section><h3>自動催辦與升級通報</h3><ul><li>達催辦期限，自動發送催辦通知</li><li>持續逾期達升級條件，自動通報區經理</li></ul></section></div>
+    
+    
+    
+    
+    
+    
+    
+  </div>
+  <figure class="tp-illustration">
+
+<div class="trust-collab">
+  <div class="trust-screen">
+    <div class="trust-screen-top"><b>客服後送系統</b><span>電腦端</span></div>
+    <div class="trust-app-main">
+      <header>案件工作台<span class="trust-case">202610-0020</span></header>
+      <p class="trust-status">狀態：持續逾期・已通報區經理</p>
+      <h4>案件處理歷程</h4>
+      <ol class="trust-timeline"><li>建立案件・通知門市及外送窗口</li><li>門市回報處理進度</li><li>指派外送窗口確認配送異常</li><li>逾期催辦・Email 通知</li><li>升級通報區經理</li></ol>
+      <span class="trust-button">新增留言</span> <span class="trust-button">指派任務</span>
+    </div>
+  </div>
+  <div class="trust-phone">
+    <header>門市處理回報</header>
+    <small class="trust-case">案號 202610-0020</small>
+    <label>聯絡人</label><div class="trust-field">唐小姐</div><label>聯絡經過</label><div class="trust-field">已電話聯繫</div><label>聯絡結果</label><div class="trust-field">顧客要求退費</div><label>處理方式</label><div class="trust-field">請外送窗口協助</div>
+    <span class="trust-button trust-button-alt">請客服協助</span><span class="trust-button">確認回報</span>
+  </div>
+</div>
+<figcaption>系統介面示意｜合成案例</figcaption>
+</figure>
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/trust-3.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/trust-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/trust-2.html" class="" title="解法一｜客服後送系統"><i></i><span>解法一｜客服後送系統</span></a><a href="../showcase/trust-3.html" class="" title="解法二｜客服後送系統"><i></i><span>解法二｜客服後送系統</span></a><a href="../showcase/trust-4.html" class="on" title="解法三｜客服後送系統"><i></i><span>解法三｜客服後送系統</span></a><a href="../showcase/trust-5.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/trust-5.html"><span class="tp-long">看技術原理</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

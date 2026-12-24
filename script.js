@@ -45,7 +45,7 @@
   }), { threshold: 0.4 });
   const inView = el => { const r = el.getBoundingClientRect(); return r.top < innerHeight * 0.85 && r.bottom > 60; };
 
-  let active = null, cat = "all";
+  let active = null;
 
   const render = () => {
     L = D[lang]; U = L.ui;
@@ -109,12 +109,9 @@
   };
 
   const renderPf = () => {
-    $("#pfTabs").setAttribute("aria-label", U.pfTitle);
-    $("#pfTabs").innerHTML = Object.entries(U.pfCats).map(([k, v]) => `<button class="tab${k === cat ? " on" : ""}" aria-pressed="${k === cat}" data-cat="${k}">${esc(v)}</button>`).join("");
-    $("#pfCards").innerHTML = L.portfolio.filter(p => cat === "all" || p.cat === cat).map(p => `
-      <a class="card" href="${esc(S.portfolioUrls[p.ref] || S.portfolioDrive)}" target="_blank" rel="noopener">
-        <span class="card-ref">${esc(p.ref)} · ${esc(U.pfCats[p.cat])}</span>
-        <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><span class="card-more">${esc(U.pfOpen)}</span>
+    $("#pfCards").innerHTML = L.works.map(w => `
+      <a class="card work" href="${esc(w.url)}"><img src="${esc(w.img)}" alt="" width="1280" height="800" loading="lazy">
+        <span class="card-ref">${esc(w.meta)}</span><h3>${esc(w.title)}</h3><p>${esc(w.desc)}</p><span class="card-more">${esc(U.worksOpen)}</span>
       </a>`).join("");
   };
 
@@ -163,7 +160,6 @@
   $("#skillGroups").addEventListener("click", e => { const c = e.target.closest(".chip[data-skill]"); if (c) highlight(c.dataset.skill); });
   $("#hlClear").addEventListener("click", () => highlight(active));
 
-  $("#pfTabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if (t) { cat = t.dataset.cat; renderPf(); } });
 
   $$(".copy-email").forEach(b => b.addEventListener("click", () => {
     navigator.clipboard.writeText("pontussecret@gmail.com").then(() => toast(U.copied), () => toast("pontussecret@gmail.com"));

@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>叫貨建議</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="on">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>叫貨建議</h1>
+  <div class="tabs"><a href="../system/replenish-show_need.html" class="">這幾天要叫的</a><a href="../system/replenish-show_all.html" class="on">全部品項</a></div>
+  <a class="btn" data-static="">下載補貨建議表（Excel）</a></div>
+<p class="hint">今天有 <b>8</b> 項要叫，合計 NT$28,280。標紅的是今天最晚要叫的。
+  POS 匯入、到貨、訂單成立或改期後都會自動重算。</p>
+<ol class="flowsteps">
+  <li><b>① 勾要叫的品項</b><small>建議要叫的已先勾好；不用叫的取消，想多叫的勾起來</small></li>
+  <li><b>② 每家按「建立採購草稿」</b><small>不會離開這頁</small></li>
+  <li><b>③ 打開草稿</b><small>改品項、箱數，核准後寄出</small></li>
+</ol>
+
+<section class="rsup" data-supplier="A">
+  <div class="rsup-head">
+    <h2>楓雅食品 <small class="muted">前置 3 天・今天叫 9/17（四） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small">已有草稿 <a data-static="">PO0914A →</a></span>
+      <button type="button" class="btn  rsup-make" title="用勾選的品項重新產生 PO0914A">用勾選的重新產生草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A01"  aria-label="叫 素貢丸"></td>
+      <td><a data-static="">素貢丸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 244 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 13.5 包/天・到貨前剩 244 包
+            ・之後 7 天要賣 294 包・安全量 40 包・要補 91 包</p>
+          <ol><li>28 日零售日均 13.46（377 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 294.25（含確認批發）</li><li>到貨前一晚結存 243.61；第 8 天（9/24（四））安全量 40.39</li><li>應補量 91.04 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A02"  aria-label="叫 起司丸"></td>
+      <td><a data-static="">起司丸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/16（三）</span></td>
+      <td>
+        9/17（四）貨到時還有約 30 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 5.5 包/天・到貨前剩 30 包
+            ・之後 7 天要賣 38 包・安全量 16 包・要補 25 包</p>
+          <ol><li>28 日零售日均 5.46（153 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 38.25（含確認批發）</li><li>到貨前一晚結存 29.61；第 8 天（9/24（四））安全量 16.39</li><li>應補量 25.04 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A03"  aria-label="叫 香菇丸"></td>
+      <td><a data-static="">香菇丸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 196 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 10.2 包/天・到貨前剩 196 包
+            ・之後 7 天要賣 232 包・安全量 31 包・要補 66 包</p>
+          <ol><li>28 日零售日均 10.21（286 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 231.50（含確認批發）</li><li>到貨前一晚結存 196.36；第 8 天（9/24（四））安全量 30.64</li><li>應補量 65.79 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A04" checked aria-label="叫 芋頭丸"></td>
+      <td><a data-static="">芋頭丸</a></td>
+      <td class="n"><b>3 箱</b><br><small>60 包・NT$3,300</small></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        每天約賣 8.3 包/天，9/17（四）貨到時只剩約 28 包，不夠 25 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 8.3 包/天・到貨前剩 28 包
+            ・之後 7 天要賣 58 包・安全量 25 包・要補 55 包</p>
+          <ol><li>28 日零售日均 8.29（232 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 58.00（含確認批發）</li><li>到貨前一晚結存 28.14；第 8 天（9/24（四））安全量 24.86</li><li>應補量 54.71 → 3 箱 × 20 = 60包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A05"  aria-label="叫 素魚餃"></td>
+      <td><a data-static="">素魚餃</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 134 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 6.6 包/天・到貨前剩 134 包
+            ・之後 7 天要賣 146 包・安全量 20 包・要補 31 包</p>
+          <ol><li>28 日零售日均 6.57（184 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 146.00（含確認批發）</li><li>到貨前一晚結存 134.29；第 8 天（9/24（四））安全量 19.71</li><li>應補量 31.43 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A06"  aria-label="叫 素甜不辣"></td>
+      <td><a data-static="">素甜不辣</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/17（四）</span></td>
+      <td>
+        9/17（四）貨到時還有約 48 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 8.0 包/天・到貨前剩 48 包
+            ・之後 7 天要賣 56 包・安全量 24 包・要補 32 包</p>
+          <ol><li>28 日零售日均 7.96（223 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 55.75（含確認批發）</li><li>到貨前一晚結存 48.11；第 8 天（9/24（四））安全量 23.89</li><li>應補量 31.54 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A07"  aria-label="叫 素肉片"></td>
+      <td><a data-static="">素肉片</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 87 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 5.5 包/天・到貨前剩 87 包
+            ・之後 7 天要賣 99 包・安全量 17 包・要補 29 包</p>
+          <ol><li>28 日零售日均 5.50（154 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 98.50（含確認批發）</li><li>到貨前一晚結存 86.50；第 8 天（9/24（四））安全量 16.50</li><li>應補量 28.50 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A08"  aria-label="叫 高麗菜素水餃"></td>
+      <td><a data-static="">高麗菜素水餃</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 72 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 5.4 包/天・到貨前剩 72 包
+            ・之後 7 天要賣 86 包・安全量 16 包・要補 30 包</p>
+          <ol><li>28 日零售日均 5.39（151 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 85.75（含確認批發）</li><li>到貨前一晚結存 71.82；第 8 天（9/24（四））安全量 16.18</li><li>應補量 30.11 → 0 箱 × 12 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A09" checked aria-label="叫 素香腸"></td>
+      <td><a data-static="">素香腸</a><br><small class="muted">旺季要提前叫</small></td>
+      <td class="n"><b>4 箱</b><br><small>96 包・NT$5,760</small></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        每天約賣 3.4 包/天，9/17（四）貨到時只剩約 38 包，不夠 36 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 3.4 包/天・到貨前剩 38 包
+            ・之後 7 天要賣 75 包・安全量 36 包・要補 72 包</p>
+          <ol><li>28 日零售日均 3.39（95 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 74.64（含確認批發）</li><li>到貨前一晚結存 37.82；第 8 天（9/24（四））安全量 35.62</li><li>應補量 72.45 → 4 箱 × 24 = 96包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A10" checked aria-label="叫 素烤肉串"></td>
+      <td><a data-static="">素烤肉串</a><br><small class="muted">旺季要提前叫</small></td>
+      <td class="n"><b>2 箱</b><br><small>48 包・NT$3,360</small></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        每天約賣 2.1 包/天，9/17（四）貨到時只剩約 28 包，不夠 23 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.1 包/天・到貨前剩 28 包
+            ・之後 7 天要賣 47 包・安全量 23 包・要補 42 包</p>
+          <ol><li>28 日零售日均 2.14（60 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 47.14（含確認批發）</li><li>到貨前一晚結存 27.57；第 8 天（9/24（四））安全量 22.50</li><li>應補量 42.07 → 2 箱 × 24 = 48包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A11" checked aria-label="叫 素百頁豆腐"></td>
+      <td><a data-static="">素百頁豆腐</a><br><small class="muted">旺季要提前叫</small></td>
+      <td class="n"><b>4 箱</b><br><small>96 包・NT$4,800</small></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        每天約賣 3.8 包/天，9/17（四）貨到時只剩約 37 包，不夠 39 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 3.8 包/天・到貨前剩 37 包
+            ・之後 7 天要賣 83 包・安全量 39 包・要補 85 包</p>
+          <ol><li>28 日零售日均 3.75（105 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 82.50（含確認批發）</li><li>到貨前一晚結存 36.75；第 8 天（9/24（四））安全量 39.38</li><li>應補量 85.12 → 4 箱 × 24 = 96包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A12"  aria-label="叫 麻油猴頭菇"></td>
+      <td><a data-static="">麻油猴頭菇</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/17（四）貨到時還有約 53 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.5 盒/天・到貨前剩 53 盒
+            ・之後 7 天要賣 53 盒・安全量 7 盒・要補 8 盒</p>
+          <ol><li>28 日零售日均 2.46（69 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 53.25（含確認批發）</li><li>到貨前一晚結存 52.61；第 8 天（9/24（四））安全量 7.39</li><li>應補量 8.04 → 0 箱 × 12 = 0盒</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A13"  aria-label="叫 佛跳牆"></td>
+      <td><a data-static="">佛跳牆</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/22（二）</span></td>
+      <td>
+        9/17（四）貨到時還有約 9 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.9 盒/天・到貨前剩 9 盒
+            ・之後 7 天要賣 6 盒・安全量 3 盒・要補 0 盒</p>
+          <ol><li>28 日零售日均 0.86（24 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 6.00（含確認批發）</li><li>到貨前一晚結存 9.43；第 8 天（9/24（四））安全量 2.57</li><li>應補量 -0.86 → 0 箱 × 12 = 0盒</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="A14"  aria-label="叫 漢方十全大補湯"></td>
+      <td><a data-static="">漢方十全大補湯</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/23（三）</span></td>
+      <td>
+        9/17（四）貨到時還有約 12 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 1.0 盒/天・到貨前剩 12 盒
+            ・之後 7 天要賣 7 盒・安全量 3 盒・要補 0 盒</p>
+          <ol><li>28 日零售日均 1.00（28 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：楓雅食品基本 3 天（最近 3 批平均晚 2.33 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 7.00（含確認批發）</li><li>到貨前一晚結存 12.00；第 8 天（9/24（四））安全量 3.00</li><li>應補量 -2.00 → 0 箱 × 12 = 0盒</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<section class="rsup" data-supplier="B">
+  <div class="rsup-head">
+    <h2>太平洋食品 <small class="muted">前置 4 天・今天叫 9/18（五） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small">已有核准待寄的單 <a data-static="">PO0914B →</a></span>
+      <button type="button" class="btn  rsup-make" title="用勾選的品項重新產生 PO0914B">用勾選的重新產生草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="cell-out">
+      <td><input type="checkbox" class="rsup-pick" value="B01" checked aria-label="叫 素貢丸"></td>
+      <td><a data-static="">素貢丸</a></td>
+      <td class="n"><b>4 箱</b><br><small>80 包・NT$4,000</small></td>
+      <td><span class="tag red">9/10（四）</span><br><span class="tag red">會缺貨</span></td>
+      <td>
+        每天約賣 8.0 包/天，9/18（五）貨到時只剩約 17 包，不夠 24 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 8.0 包/天・到貨前剩 17 包
+            ・之後 7 天要賣 56 包・安全量 24 包・要補 64 包</p>
+          <ol><li>28 日零售日均 8.04（225 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×1；7 天需求 56.25（含確認批發）</li><li>到貨前一晚結存 16.86；第 8 天（9/25（五））安全量 24.11</li><li>應補量 63.50 → 4 箱 × 20 = 80包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B02"  aria-label="叫 香菇丸"></td>
+      <td><a data-static="">香菇丸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/18（五）</span></td>
+      <td>
+        9/18（五）貨到時還有約 42 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 5.9 包/天・到貨前剩 42 包
+            ・之後 7 天要賣 42 包・安全量 18 包・要補 17 包</p>
+          <ol><li>28 日零售日均 5.93（166 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×1；7 天需求 41.50（含確認批發）</li><li>到貨前一晚結存 42.29；第 8 天（9/25（五））安全量 17.79</li><li>應補量 17.00 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B03"  aria-label="叫 芋頭丸"></td>
+      <td><a data-static="">芋頭丸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/16（三）</span></td>
+      <td>
+        9/18（五）貨到時還有約 29 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 5.5 包/天・到貨前剩 29 包
+            ・之後 7 天要賣 39 包・安全量 17 包・要補 27 包</p>
+          <ol><li>28 日零售日均 5.54（155 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×1；7 天需求 38.75（含確認批發）</li><li>到貨前一晚結存 28.86；第 8 天（9/25（五））安全量 16.61</li><li>應補量 26.50 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B04"  aria-label="叫 素雞塊"></td>
+      <td><a data-static="">素雞塊</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/17（四）</span></td>
+      <td>
+        9/18（五）貨到時還有約 34 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 5.4 包/天・到貨前剩 34 包
+            ・之後 7 天要賣 38 包・安全量 16 包・要補 20 包</p>
+          <ol><li>28 日零售日均 5.39（151 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×1；7 天需求 37.75（含確認批發）</li><li>到貨前一晚結存 34.43；第 8 天（9/25（五））安全量 16.18</li><li>應補量 19.50 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B05" checked aria-label="叫 高麗菜素水餃"></td>
+      <td><a data-static="">高麗菜素水餃</a></td>
+      <td class="n"><b>3 箱</b><br><small>36 包・NT$3,240</small></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        每天約賣 4.0 包/天，9/18（五）貨到時只剩約 15 包，不夠 12 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 4.0 包/天・到貨前剩 15 包
+            ・之後 7 天要賣 28 包・安全量 12 包・要補 25 包</p>
+          <ol><li>28 日零售日均 3.96（111 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×1；7 天需求 27.75（含確認批發）</li><li>到貨前一晚結存 15.14；第 8 天（9/25（五））安全量 11.89</li><li>應補量 24.50 → 3 箱 × 12 = 36包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B06"  aria-label="叫 素香腸"></td>
+      <td><a data-static="">素香腸</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/15（二）</span></td>
+      <td>
+        9/18（五）貨到時還有約 31 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 1.9 包/天・到貨前剩 31 包
+            ・之後 7 天要賣 47 包・安全量 20 包・要補 36 包</p>
+          <ol><li>28 日零售日均 1.93（54 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×3.5；7 天需求 47.25（含確認批發）</li><li>到貨前一晚結存 31.29；第 8 天（9/25（五））安全量 20.25</li><li>應補量 36.21 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="B07"  aria-label="叫 素雞肉串"></td>
+      <td><a data-static="">素雞肉串</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/16（三）</span></td>
+      <td>
+        9/18（五）貨到時還有約 45 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 2.4 包/天・到貨前剩 45 包
+            ・之後 7 天要賣 59 包・安全量 25 包・要補 38 包</p>
+          <ol><li>28 日零售日均 2.39（67 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×3.5；7 天需求 58.62（含確認批發）</li><li>到貨前一晚結存 45.43；第 8 天（9/25（五））安全量 25.12</li><li>應補量 38.32 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="cell-out">
+      <td><input type="checkbox" class="rsup-pick" value="B08" checked aria-label="叫 素米血"></td>
+      <td><a data-static="">素米血</a><br><small class="muted">旺季要提前叫</small></td>
+      <td class="n"><b>3 箱</b><br><small>72 包・NT$3,240</small></td>
+      <td><span class="tag red">9/13（日）</span><br><span class="tag red">會缺貨</span></td>
+      <td>
+        每天約賣 2.1 包/天，9/18（五）貨到時只剩約 14 包，不夠 23 包 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/18（五） 到（4 天）・每天約賣 2.1 包/天・到貨前剩 14 包
+            ・之後 7 天要賣 53 包・安全量 23 包・要補 61 包</p>
+          <ol><li>28 日零售日均 2.14（60 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 4 天：太平洋食品基本 4 天（最近 3 批平均晚 0.33 天，未達 3 天不修正）</li><li>到貨日 9/18（五），係數 ×3.5；7 天需求 52.50（含確認批發）</li><li>到貨前一晚結存 14.43；第 8 天（9/25（五））安全量 22.50</li><li>應補量 60.57 → 3 箱 × 24 = 72包</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<section class="rsup" data-supplier="C">
+  <div class="rsup-head">
+    <h2>長綺素食 <small class="muted">前置 2 天・今天叫 9/16（三） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small">已有草稿 <a data-static="">PO0914C →</a></span>
+      <button type="button" class="btn  rsup-make" title="用勾選的品項重新產生 PO0914C">用勾選的重新產生草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C01"  aria-label="叫 豆包"></td>
+      <td><a data-static="">豆包</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/15（二）</span></td>
+      <td>
+        9/16（三）貨到時還有約 57 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 14.5 包/天・到貨前剩 57 包
+            ・之後 7 天要賣 101 包・安全量 29 包・要補 73 包</p>
+          <ol><li>28 日零售日均 14.46（405 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 101.25（含確認批發）</li><li>到貨前一晚結存 57.07；第 8 天（9/23（三））安全量 28.93</li><li>應補量 73.11 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C02"  aria-label="叫 素雞"></td>
+      <td><a data-static="">素雞</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/17（四）</span></td>
+      <td>
+        9/16（三）貨到時還有約 61 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 10.4 包/天・到貨前剩 61 包
+            ・之後 7 天要賣 73 包・安全量 21 包・要補 33 包</p>
+          <ol><li>28 日零售日均 10.43（292 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 73.00（含確認批發）</li><li>到貨前一晚結存 61.14；第 8 天（9/23（三））安全量 20.86</li><li>應補量 32.71 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C03"  aria-label="叫 烤麩"></td>
+      <td><a data-static="">烤麩</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/16（三）貨到時還有約 45 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 6.4 包/天・到貨前剩 45 包
+            ・之後 7 天要賣 45 包・安全量 13 包・要補 13 包</p>
+          <ol><li>28 日零售日均 6.43（180 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 45.00（含確認批發）</li><li>到貨前一晚結存 45.14；第 8 天（9/23（三））安全量 12.86</li><li>應補量 12.71 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C04"  aria-label="叫 麵輪"></td>
+      <td><a data-static="">麵輪</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/16（三）貨到時還有約 42 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 5.8 包/天・到貨前剩 42 包
+            ・之後 7 天要賣 40 包・安全量 12 包・要補 10 包</p>
+          <ol><li>28 日零售日均 5.75（161 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 40.25（含確認批發）</li><li>到貨前一晚結存 41.50；第 8 天（9/23（三））安全量 11.50</li><li>應補量 10.25 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C05"  aria-label="叫 豆干"></td>
+      <td><a data-static="">豆干</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/18（五）</span></td>
+      <td>
+        9/16（三）貨到時還有約 92 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 13.2 包/天・到貨前剩 92 包
+            ・之後 7 天要賣 93 包・安全量 27 包・要補 28 包</p>
+          <ol><li>28 日零售日均 13.25（371 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 92.75（含確認批發）</li><li>到貨前一晚結存 91.50；第 8 天（9/23（三））安全量 26.50</li><li>應補量 27.75 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C06"  aria-label="叫 鮮豆皮"></td>
+      <td><a data-static="">鮮豆皮</a></td>
+      <td class="n"><span class="tag yellow">請您判斷</span></td>
+      <td><span class="tag red">9/14（一）</span></td>
+      <td>
+        冷藏放不久，叫一箱又會賣不完，請您決定要不要叫。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 9.5 包/天・到貨前剩 19 包
+            ・之後 7 天要賣 66 包・安全量 19 包・要補 66 包</p>
+          <ol><li>28 日零售日均 9.46（265 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×1；7 天需求 66.25（含確認批發）</li><li>到貨前一晚結存 19.07；第 8 天（9/23（三））安全量 18.93</li><li>應補量 66.11 → 0 箱 × 30 = 0包</li><li>冷藏上限：9/16（三）到 9/16（三）（轉即期前一天）可賣 19.07，扣前晚 19.07 後上限 0.00，往下取整 0 箱</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C07"  aria-label="叫 豆包雞"></td>
+      <td><a data-static="">豆包雞</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/22（二）</span></td>
+      <td>
+        9/16（三）貨到時還有約 15 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 2.4 個/天・到貨前剩 15 個
+            ・之後 7 天要賣 10 個・安全量 3 個・要補 0 個</p>
+          <ol><li>28 日零售日均 2.36（66 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×0.6；7 天需求 9.90（含確認批發）</li><li>到貨前一晚結存 15.17；第 8 天（9/23（三））安全量 2.83</li><li>應補量 -2.44 → 0 箱 × 10 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C08"  aria-label="叫 豆包魚"></td>
+      <td><a data-static="">豆包魚</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/23（三）</span></td>
+      <td>
+        9/16（三）貨到時還有約 15 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 2.1 個/天・到貨前剩 15 個
+            ・之後 7 天要賣 9 個・安全量 3 個・要補 0 個</p>
+          <ol><li>28 日零售日均 2.14（60 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×0.6；7 天需求 9.00（含確認批發）</li><li>到貨前一晚結存 15.43；第 8 天（9/23（三））安全量 2.57</li><li>應補量 -3.86 → 0 箱 × 10 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="C09"  aria-label="叫 豆包肉"></td>
+      <td><a data-static="">豆包肉</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/16（三）貨到時還有約 10 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/16（三） 到（2 天）・每天約賣 2.3 個/天・到貨前剩 10 個
+            ・之後 7 天要賣 10 個・安全量 3 個・要補 2 個</p>
+          <ol><li>28 日零售日均 2.32（65 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 2 天：長綺素食基本 2 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/16（三），係數 ×0.6；7 天需求 9.75（含確認批發）</li><li>到貨前一晚結存 10.21；第 8 天（9/23（三））安全量 2.79</li><li>應補量 2.32 → 0 箱 × 10 = 0個</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<section class="rsup" data-supplier="D">
+  <div class="rsup-head">
+    <h2>若葉實業 <small class="muted">前置 3 天・今天叫 9/17（四） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small">已有草稿 <a data-static="">PO0914D →</a></span>
+      <button type="button" class="btn  rsup-make" title="用勾選的品項重新產生 PO0914D">用勾選的重新產生草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D01"  aria-label="叫 豆包"></td>
+      <td><a data-static="">豆包</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/17（四）</span></td>
+      <td>
+        9/17（四）貨到時還有約 33 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 6.4 包/天・到貨前剩 33 包
+            ・之後 7 天要賣 45 包・安全量 13 包・要補 25 包</p>
+          <ol><li>28 日零售日均 6.39（179 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 44.75（含確認批發）</li><li>到貨前一晚結存 32.82；第 8 天（9/24（四））安全量 12.79</li><li>應補量 24.71 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D02"  aria-label="叫 豆包雞"></td>
+      <td><a data-static="">豆包雞</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/22（二）</span></td>
+      <td>
+        9/17（四）貨到時還有約 8 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 1.1 個/天・到貨前剩 8 個
+            ・之後 7 天要賣 5 個・安全量 1 個・要補 0 個</p>
+          <ol><li>28 日零售日均 1.11（31 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×0.6；7 天需求 4.65（含確認批發）</li><li>到貨前一晚結存 8.01；第 8 天（9/24（四））安全量 1.33</li><li>應補量 -2.03 → 0 箱 × 10 = 0個</li></ol></details></td></tr>
+    
+    <tr class="cell-out">
+      <td><input type="checkbox" class="rsup-pick" value="D03" checked aria-label="叫 豆包魚"></td>
+      <td><a data-static="">豆包魚</a></td>
+      <td class="n"><b>1 箱</b><br><small>10 個・NT$580</small></td>
+      <td><span class="tag red">9/11（五）</span><br><span class="tag red">會缺貨</span></td>
+      <td>
+        每天約賣 0.8 個/天，9/17（四）貨到時只剩約 0 個，不夠 1 個 的安全量。
+        
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.8 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 3 個・安全量 1 個・要補 4 個</p>
+          <ol><li>28 日零售日均 0.82（23 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×0.6；7 天需求 3.45（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.99</li><li>應補量 4.44 → 1 箱 × 10 = 10個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D04"  aria-label="叫 豆包肉"></td>
+      <td><a data-static="">豆包肉</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/24（四）</span></td>
+      <td>
+        9/17（四）貨到時還有約 8 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.9 個/天・到貨前剩 8 個
+            ・之後 7 天要賣 4 個・安全量 1 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.89（25 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×0.6；7 天需求 3.75（含確認批發）</li><li>到貨前一晚結存 8.39；第 8 天（9/24（四））安全量 1.07</li><li>應補量 -3.57 → 0 箱 × 10 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D05"  aria-label="叫 素咖哩"></td>
+      <td><a data-static="">素咖哩</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/17（四）</span></td>
+      <td>
+        9/17（四）貨到時還有約 36 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 5.1 包/天・到貨前剩 36 包
+            ・之後 7 天要賣 36 包・安全量 15 包・要補 15 包</p>
+          <ol><li>28 日零售日均 5.11（143 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 35.75（含確認批發）</li><li>到貨前一晚結存 35.68；第 8 天（9/24（四））安全量 15.32</li><li>應補量 15.39 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D06"  aria-label="叫 素麻婆豆腐"></td>
+      <td><a data-static="">素麻婆豆腐</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/18（五）</span></td>
+      <td>
+        9/17（四）貨到時還有約 28 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 4.0 包/天・到貨前剩 28 包
+            ・之後 7 天要賣 28 包・安全量 12 包・要補 12 包</p>
+          <ol><li>28 日零售日均 4.00（112 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 28.00（含確認批發）</li><li>到貨前一晚結存 28.00；第 8 天（9/24（四））安全量 12.00</li><li>應補量 12.00 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D07"  aria-label="叫 素滷肉燥"></td>
+      <td><a data-static="">素滷肉燥</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/21（一）</span></td>
+      <td>
+        9/17（四）貨到時還有約 42 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 3.9 包/天・到貨前剩 42 包
+            ・之後 7 天要賣 27 包・安全量 12 包・要補 0 包</p>
+          <ol><li>28 日零售日均 3.89（109 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 27.25（含確認批發）</li><li>到貨前一晚結存 42.32；第 8 天（9/24（四））安全量 11.68</li><li>應補量 -3.39 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D08"  aria-label="叫 素肉乾（原味）"></td>
+      <td><a data-static="">素肉乾（原味）</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/23（三）</span></td>
+      <td>
+        9/17（四）貨到時還有約 33 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.6 包/天・到貨前剩 33 包
+            ・之後 7 天要賣 18 包・安全量 8 包・要補 0 包</p>
+          <ol><li>28 日零售日均 2.61（73 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 18.25（含確認批發）</li><li>到貨前一晚結存 33.18；第 8 天（9/24（四））安全量 7.82</li><li>應補量 -7.11 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D09"  aria-label="叫 素肉乾（黑胡椒）"></td>
+      <td><a data-static="">素肉乾（黑胡椒）</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/22（二）</span></td>
+      <td>
+        9/17（四）貨到時還有約 26 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.4 包/天・到貨前剩 26 包
+            ・之後 7 天要賣 17 包・安全量 7 包・要補 0 包</p>
+          <ol><li>28 日零售日均 2.36（66 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 16.50（含確認批發）</li><li>到貨前一晚結存 25.93；第 8 天（9/24（四））安全量 7.07</li><li>應補量 -2.36 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D10"  aria-label="叫 素肉乾（辣味）"></td>
+      <td><a data-static="">素肉乾（辣味）</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">10/5（一）</span></td>
+      <td>
+        9/17（四）貨到時還有約 43 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 1.8 包/天・到貨前剩 43 包
+            ・之後 7 天要賣 12 包・安全量 5 包・要補 0 包</p>
+          <ol><li>28 日零售日均 1.75（49 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 12.25（含確認批發）</li><li>到貨前一晚結存 42.75；第 8 天（9/24（四））安全量 5.25</li><li>應補量 -25.25 → 0 箱 × 30 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D11"  aria-label="叫 素肉鬆"></td>
+      <td><a data-static="">素肉鬆</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/16（三）</span></td>
+      <td>
+        9/17（四）貨到時還有約 13 罐，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.3 罐/天・到貨前剩 13 罐
+            ・之後 7 天要賣 16 罐・安全量 7 罐・要補 10 罐</p>
+          <ol><li>28 日零售日均 2.32（65 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 16.25（含確認批發）</li><li>到貨前一晚結存 13.04；第 8 天（9/24（四））安全量 6.96</li><li>應補量 10.18 → 0 箱 × 24 = 0罐</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="D12"  aria-label="叫 香菇素蠔油"></td>
+      <td><a data-static="">香菇素蠔油</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/21（一）</span></td>
+      <td>
+        9/17（四）貨到時還有約 20 瓶，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 2.0 瓶/天・到貨前剩 20 瓶
+            ・之後 7 天要賣 14 瓶・安全量 6 瓶・要補 0 瓶</p>
+          <ol><li>28 日零售日均 1.96（55 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：若葉實業基本 3 天（最近 3 批平均晚 0.00 天，未達 3 天不修正）</li><li>到貨日 9/17（四），係數 ×1；7 天需求 13.75（含確認批發）</li><li>到貨前一晚結存 20.11；第 8 天（9/24（四））安全量 5.89</li><li>應補量 -0.46 → 0 箱 × 12 = 0瓶</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<section class="rsup" data-supplier="F">
+  <div class="rsup-head">
+    <h2>愛祥貿易 <small class="muted">前置 5 天・今天叫 9/19（六） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small"></span>
+      <button type="button" class="btn primary rsup-make" title="">建立採購草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F01"  aria-label="叫 腰果"></td>
+      <td><a data-static="">腰果</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/15（二）</span></td>
+      <td>
+        9/19（六）貨到時還有約 10 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.9 包/天・到貨前剩 10 包
+            ・之後 7 天要賣 20 包・安全量 6 包・要補 16 包</p>
+          <ol><li>28 日零售日均 2.86（80 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 20.00（含確認批發）</li><li>到貨前一晚結存 9.71；第 8 天（9/26（六））安全量 5.71</li><li>應補量 16.00 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F02"  aria-label="叫 核桃"></td>
+      <td><a data-static="">核桃</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/16（三）</span></td>
+      <td>
+        9/19（六）貨到時還有約 9 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.0 包/天・到貨前剩 9 包
+            ・之後 7 天要賣 14 包・安全量 4 包・要補 8 包</p>
+          <ol><li>28 日零售日均 1.96（55 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 13.75（含確認批發）</li><li>到貨前一晚結存 9.18；第 8 天（9/26（六））安全量 3.93</li><li>應補量 8.50 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F03"  aria-label="叫 夏威夷豆"></td>
+      <td><a data-static="">夏威夷豆</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/19（六）貨到時還有約 20 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.8 包/天・到貨前剩 20 包
+            ・之後 7 天要賣 19 包・安全量 6 包・要補 5 包</p>
+          <ol><li>28 日零售日均 2.75（77 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 19.25（含確認批發）</li><li>到貨前一晚結存 20.25；第 8 天（9/26（六））安全量 5.50</li><li>應補量 4.50 → 0 箱 × 20 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F04"  aria-label="叫 高湯塊"></td>
+      <td><a data-static="">高湯塊</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/19（六）</span></td>
+      <td>
+        9/19（六）貨到時還有約 28 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 3.2 盒/天・到貨前剩 28 盒
+            ・之後 7 天要賣 23 盒・安全量 10 盒・要補 4 盒</p>
+          <ol><li>28 日零售日均 3.21（90 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 22.50（含確認批發）</li><li>到貨前一晚結存 27.93；第 8 天（9/26（六））安全量 9.64</li><li>應補量 4.21 → 0 箱 × 24 = 0盒</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F05"  aria-label="叫 原味起司條"></td>
+      <td><a data-static="">原味起司條</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/22（二）</span></td>
+      <td>
+        9/19（六）貨到時還有約 34 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.9 包/天・到貨前剩 34 包
+            ・之後 7 天要賣 20 包・安全量 9 包・要補 0 包</p>
+          <ol><li>28 日零售日均 2.89（81 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 20.25（含確認批發）</li><li>到貨前一晚結存 33.54；第 8 天（9/26（六））安全量 8.68</li><li>應補量 -4.61 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F06"  aria-label="叫 辣味起司條"></td>
+      <td><a data-static="">辣味起司條</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/28（一）</span></td>
+      <td>
+        9/19（六）貨到時還有約 35 包，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.0 包/天・到貨前剩 35 包
+            ・之後 7 天要賣 14 包・安全量 6 包・要補 0 包</p>
+          <ol><li>28 日零售日均 1.96（55 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 13.75（含確認批發）</li><li>到貨前一晚結存 35.18；第 8 天（9/26（六））安全量 5.89</li><li>應補量 -15.54 → 0 箱 × 24 = 0包</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F07"  aria-label="叫 玉米濃湯粉包"></td>
+      <td><a data-static="">玉米濃湯粉包</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/18（五）</span></td>
+      <td>
+        9/19（六）貨到時還有約 17 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 2.2 盒/天・到貨前剩 17 盒
+            ・之後 7 天要賣 16 盒・安全量 7 盒・要補 5 盒</p>
+          <ol><li>28 日零售日均 2.21（62 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 15.50（含確認批發）</li><li>到貨前一晚結存 16.93；第 8 天（9/26（六））安全量 6.64</li><li>應補量 5.21 → 0 箱 × 24 = 0盒</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="F08"  aria-label="叫 義大利初榨橄欖油"></td>
+      <td><a data-static="">義大利初榨橄欖油</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td><span class="">9/26（六）</span></td>
+      <td>
+        9/19（六）貨到時還有約 14 瓶，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/19（六） 到（5 天）・每天約賣 0.9 瓶/天・到貨前剩 14 瓶
+            ・之後 7 天要賣 6 瓶・安全量 3 瓶・要補 0 瓶</p>
+          <ol><li>28 日零售日均 0.89（25 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 5 天：愛祥貿易基本 5 天（最近 3 批平均晚 1.33 天，未達 3 天不修正）</li><li>到貨日 9/19（六），係數 ×1；7 天需求 6.25（含確認批發）</li><li>到貨前一晚結存 13.54；第 8 天（9/26（六））安全量 2.68</li><li>應補量 -4.61 → 0 箱 × 12 = 0瓶</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<section class="rsup" data-supplier="Z">
+  <div class="rsup-head">
+    <h2>諾緯 <small class="muted">前置 3 天・今天叫 9/17（四） 到</small></h2>
+    <div class="rsup-act">
+      <span class="rsup-msg small"></span>
+      <button type="button" class="btn primary rsup-make" title="">建立採購草稿</button>
+    </div>
+  </div>
+  <table class="tbl small">
+    <tr><th style="width:34px"><input type="checkbox" class="rsup-all" title="這家全選" aria-label="這家全選"></th>
+      <th style="width:20%">品項</th><th class="n" style="width:14%">建議</th><th style="width:12%">最晚下單</th><th>為什麼</th></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z01"  aria-label="叫 草莓鮮奶泡芙"></td>
+      <td><a data-static="">草莓鮮奶泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z03"  aria-label="叫 鮮果布蕾泡芙"></td>
+      <td><a data-static="">鮮果布蕾泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z04"  aria-label="叫 覆盆子鮮奶泡芙"></td>
+      <td><a data-static="">覆盆子鮮奶泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z05"  aria-label="叫 蘭姆葡萄泡芙"></td>
+      <td><a data-static="">蘭姆葡萄泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z06"  aria-label="叫 藍莓優格泡芙"></td>
+      <td><a data-static="">藍莓優格泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z07"  aria-label="叫 香橙優格泡芙"></td>
+      <td><a data-static="">香橙優格泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z08"  aria-label="叫 卡布奇諾泡芙"></td>
+      <td><a data-static="">卡布奇諾泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z09"  aria-label="叫 抹茶鮮奶泡芙"></td>
+      <td><a data-static="">抹茶鮮奶泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z10"  aria-label="叫 紅豆鮮奶泡芙"></td>
+      <td><a data-static="">紅豆鮮奶泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z11"  aria-label="叫 香芋布蕾泡芙"></td>
+      <td><a data-static="">香芋布蕾泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z12"  aria-label="叫 花生布蕾泡芙"></td>
+      <td><a data-static="">花生布蕾泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z13"  aria-label="叫 芝麻布蕾泡芙"></td>
+      <td><a data-static="">芝麻布蕾泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z14"  aria-label="叫 瑞士巧克力泡芙"></td>
+      <td><a data-static="">瑞士巧克力泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z15"  aria-label="叫 酥皮特濃鮮奶泡芙"></td>
+      <td><a data-static="">酥皮特濃鮮奶泡芙</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 個，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 個/天・到貨前剩 0 個
+            ・之後 7 天要賣 0 個・安全量 0 個・要補 0 個</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 3 = 0個</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z16"  aria-label="叫 微笑小泡芙綜合口味6入"></td>
+      <td><a data-static="">微笑小泡芙綜合口味6入</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 盒/天・到貨前剩 0 盒
+            ・之後 7 天要賣 0 盒・安全量 0 盒・要補 0 盒</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 1 = 0盒</li></ol></details></td></tr>
+    
+    <tr class="">
+      <td><input type="checkbox" class="rsup-pick" value="Z17"  aria-label="叫 微笑小泡芙綜合口味12入"></td>
+      <td><a data-static="">微笑小泡芙綜合口味12入</a></td>
+      <td class="n"><span class="muted">不用叫</span></td>
+      <td></td>
+      <td>
+        9/17（四）貨到時還有約 0 盒，夠用。
+        <details class="calc"><summary>怎麼算的</summary>
+          <p class="small muted">今天叫 → 9/17（四） 到（3 天）・每天約賣 0.0 盒/天・到貨前剩 0 盒
+            ・之後 7 天要賣 0 盒・安全量 0 盒・要補 0 盒</p>
+          <ol><li>28 日零售日均 0.00（0 ÷ 28，7/16（四）～8/12（三））</li><li>前置天數 3 天：諾緯基本 3 天；最近不足 3 批，先用基本天數，待覆核</li><li>到貨日 9/17（四），係數 ×1；7 天需求 0.00（含確認批發）</li><li>到貨前一晚結存 0.00；第 8 天（9/24（四））安全量 0.00</li><li>應補量 0.00 → 0 箱 × 1 = 0盒</li></ol></details></td></tr>
+    
+  </table>
+  <p class="small muted">勾了但建議「不用叫」的，先放 1 箱，到草稿再改。</p>
+</section>
+
+<h3>之前的建議表</h3>
+<ul class="small"><li>12/11（五） 第 1 版（12/11（五） 07:50） <a data-static="">下載</a></li><li>12/10（四） 第 1 版（12/10（四） 07:50） <a data-static="">下載</a></li><li>12/9（三） 第 1 版（12/9（三） 07:50） <a data-static="">下載</a></li><li>12/8（二） 第 1 版（12/8（二） 14:42） <a data-static="">下載</a></li><li>9/14（一） 第 3 版（9/14（一） 13:26） <a data-static="">下載</a></li></ul>
+<script>
+document.querySelectorAll('.rsup').forEach(sec => {
+  const picks = () => [...sec.querySelectorAll('.rsup-pick')];
+  const all = sec.querySelector('.rsup-all');
+  const sync = () => { const p = picks(); all.checked = p.length && p.every(x => x.checked); all.indeterminate = !all.checked && p.some(x => x.checked); };
+  all.addEventListener('change', () => { picks().forEach(x => x.checked = all.checked); });
+  picks().forEach(x => x.addEventListener('change', sync)); sync();
+  const btn = sec.querySelector('.rsup-make'), msg = sec.querySelector('.rsup-msg');
+  btn.addEventListener('click', async () => {
+    const chosen = picks().filter(x => x.checked).map(x => x.value);
+    if (!chosen.length) { msg.innerHTML = '<span class="tp-bad">請至少勾一個品項</span>'; return; }
+    if (btn.title && !confirm(btn.title + '？原本草稿的品項和箱數會被換掉。')) return;
+    const fd = new FormData(); fd.append('supplier', sec.dataset.supplier); chosen.forEach(p => fd.append('pid', p));
+    btn.disabled = true; const label = btn.textContent; btn.textContent = '建立中…';
+    try {
+      const r = await fetch('/replenish/draft', { method: 'POST', body: fd });
+      const j = await r.json();
+      if (!j.ok) throw new Error(j.error || '建立失敗');
+      msg.innerHTML = `<span class="tp-ok">✓ ${j.msg}</span> <a href="${j.url}">打開草稿 →</a>`;
+      btn.textContent = '用勾選的重新產生草稿'; btn.classList.remove('primary'); btn.title = '用勾選的品項重新產生 ' + j.po_id;
+    } catch (e) {
+      msg.innerHTML = `<span class="tp-bad">${e.message}</span>`; btn.textContent = label;
+    } finally { btn.disabled = false; }
+  });
+});
+</script>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

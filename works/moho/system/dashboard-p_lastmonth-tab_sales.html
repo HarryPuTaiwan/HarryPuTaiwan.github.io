@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_lastmonth-tab_sales.html" class="on">業績</a><a href="../system/dashboard-p_lastmonth-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_lastmonth-tab_products.html" class="">商品</a><a href="../system/dashboard-p_lastmonth-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_lastmonth-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_lastmonth-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_sales.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_sales.html" class="">近 28 天</a><a href="../system/dashboard-p_month-tab_sales.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_sales.html" class="on">上個月</a><a href="../system/dashboard-p_90-tab_sales.html" class="">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 8/1（六）～8/31（一）（31 天）；比較的是前一段 7/1（三）～7/31（五）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 農曆七月（8/13（四）～8/31（一），19 天）
+  。
+  成長和「成長最多」的品項多半是節日帶動的。
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+<div class="kpis">
+  <div class="kpi"><small>營業額（合計）</small><b>859,596</b> <small>元・<span class="tp-ok">比前期 +30%</span></small></div>
+  <div class="kpi"><small>零售（門市 POS）</small><b>747,995</b> <small>元・<span class="tp-ok">比前期 +29%</span></small></div>
+  <div class="kpi"><small>批發（訂單）</small><b>111,601</b> <small>元・<span class="tp-ok">比前期 +32%</span></small></div>
+  <a class="kpi" href="../system/dashboard-p_lastmonth-tab_profit.html"><small>毛利（營業額 − 進貨成本）</small><b>299,212</b>
+    <small>元・毛利率 34.8%・<span class="tp-ok">比前期 +31%</span> →</small></a>
+</div>
+<div class="kpis">
+  <div class="kpi"><small>零售來客數</small><b>2,001</b> <small>位・每天 65・<span class="tp-ok">比前期 +26%</span></small></div>
+  <div class="kpi"><small>零售客單價</small><b>374</b> <small>元・<span class="tp-ok">比前期 +2%</span></small></div>
+</div>
+<p class="small">營業額為什麼變：零售來客數多了，影響 <b>+152,233</b> 元；
+  客單價高了，影響 <b>+17,636</b> 元；批發 <b>+26,990</b> 元。
+  主要是<b>來客數</b>。</p>
+<div class="card"><h3>每天營業額 <small class="muted">藍色零售、橘色批發；滑鼠移到柱子上看金額</small></h3>
+  <div class="dbars stack"><div class="dbar" title="8/1（六）：合計 28,802 元（零售 21,991、批發 6,811）">
+    <i class="w" style="height:12.8%"></i><i class="r" style="height:41.2%"></i>
+    </div><div class="dbar" title="8/2（日）：合計 25,476 元（零售 25,476、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:47.7%"></i>
+    </div><div class="dbar" title="8/3（一）：合計 13,941 元（零售 13,941、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:26.1%"></i>
+    <span>8/3（一）</span></div><div class="dbar" title="8/4（二）：合計 17,307 元（零售 17,307、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:32.4%"></i>
+    </div><div class="dbar" title="8/5（三）：合計 16,748 元（零售 16,010、批發 738）">
+    <i class="w" style="height:1.4%"></i><i class="r" style="height:30.0%"></i>
+    </div><div class="dbar" title="8/6（四）：合計 15,897 元（零售 15,897、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:29.8%"></i>
+    </div><div class="dbar" title="8/7（五）：合計 19,199 元（零售 19,199、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:36.0%"></i>
+    </div><div class="dbar" title="8/8（六）：合計 37,452 元（零售 24,885、批發 12,567）">
+    <i class="w" style="height:23.5%"></i><i class="r" style="height:46.6%"></i>
+    </div><div class="dbar" title="8/9（日）：合計 21,129 元（零售 21,129、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:39.6%"></i>
+    </div><div class="dbar" title="8/10（一）：合計 14,848 元（零售 14,848、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:27.8%"></i>
+    <span>8/10（一）</span></div><div class="dbar" title="8/11（二）：合計 19,258 元（零售 19,258、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:36.1%"></i>
+    </div><div class="dbar" title="8/12（三）：合計 17,925 元（零售 17,027、批發 898）">
+    <i class="w" style="height:1.7%"></i><i class="r" style="height:31.9%"></i>
+    </div><div class="dbar" title="8/13（四）：合計 37,650 元（零售 30,730、批發 6,920）">
+    <i class="w" style="height:13.0%"></i><i class="r" style="height:57.6%"></i>
+    </div><div class="dbar" title="8/14（五）：合計 24,257 元（零售 24,257、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:45.4%"></i>
+    </div><div class="dbar" title="8/15（六）：合計 46,544 元（零售 35,846、批發 10,698）">
+    <i class="w" style="height:20.0%"></i><i class="r" style="height:67.1%"></i>
+    </div><div class="dbar" title="8/16（日）：合計 32,620 元（零售 31,970、批發 650）">
+    <i class="w" style="height:1.2%"></i><i class="r" style="height:59.9%"></i>
+    </div><div class="dbar" title="8/17（一）：合計 21,381 元（零售 21,381、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:40.0%"></i>
+    <span>8/17（一）</span></div><div class="dbar" title="8/18（二）：合計 26,689 元（零售 26,689、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:50.0%"></i>
+    </div><div class="dbar" title="8/19（三）：合計 27,485 元（零售 26,587、批發 898）">
+    <i class="w" style="height:1.7%"></i><i class="r" style="height:49.8%"></i>
+    </div><div class="dbar" title="8/20（四）：合計 53,025 元（零售 26,265、批發 26,760）">
+    <i class="w" style="height:50.1%"></i><i class="r" style="height:49.2%"></i>
+    </div><div class="dbar" title="8/21（五）：合計 24,260 元（零售 24,260、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:45.4%"></i>
+    </div><div class="dbar" title="8/22（六）：合計 35,840 元（零售 34,093、批發 1,747）">
+    <i class="w" style="height:3.3%"></i><i class="r" style="height:63.9%"></i>
+    </div><div class="dbar" title="8/23（日）：合計 31,020 元（零售 31,020、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:58.1%"></i>
+    </div><div class="dbar" title="8/24（一）：合計 23,937 元（零售 21,405、批發 2,532）">
+    <i class="w" style="height:4.7%"></i><i class="r" style="height:40.1%"></i>
+    <span>8/24（一）</span></div><div class="dbar" title="8/25（二）：合計 24,730 元（零售 24,730、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:46.3%"></i>
+    </div><div class="dbar" title="8/26（三）：合計 23,820 元（零售 23,222、批發 598）">
+    <i class="w" style="height:1.1%"></i><i class="r" style="height:43.5%"></i>
+    </div><div class="dbar" title="8/27（四）：合計 53,386 元（零售 25,766、批發 27,620）">
+    <i class="w" style="height:51.7%"></i><i class="r" style="height:48.3%"></i>
+    </div><div class="dbar" title="8/28（五）：合計 27,282 元（零售 27,282、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:51.1%"></i>
+    </div><div class="dbar" title="8/29（六）：合計 46,616 元（零售 34,452、批發 12,164）">
+    <i class="w" style="height:22.8%"></i><i class="r" style="height:64.5%"></i>
+    </div><div class="dbar" title="8/30（日）：合計 30,676 元（零售 30,676、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:57.5%"></i>
+    </div><div class="dbar" title="8/31（一）：合計 20,396 元（零售 20,396、批發 0）">
+    <i class="w" style="height:0.0%"></i><i class="r" style="height:38.2%"></i>
+    <span>8/31（一）</span></div></div>
+  <p class="small muted">日期只標星期一。</p>
+  <p class="qlegend small"><span><i class="lg r"></i>零售</span><span><i class="lg w"></i>批發</span></p></div>
+<p class="small muted">營業額＝POS 零售實收＋批發訂單（訂單沒記單價的用批發價估）。一張收據算一位客人，退貨的收據不算。哪些商品賣得好、賣不動在「<a href="../system/dashboard-p_lastmonth-tab_products.html">商品</a>」。</p>
+
+<h2>LINE 下單 <small class="muted">8/18（二）～9/14（一）（到今天為止的近 28 天，不跟上面 POS 的期間）</small></h2>
+<div class="kpis">
+  <a class="kpi" href="../system/orders.html"><small>LINE 訂單</small><b>1</b> <small>張・<span class="muted">比前期 —</span></small></a>
+  <div class="kpi"><small>LINE 訂單金額</small><b>660</b> <small>元・<span class="muted">比前期 —</span></small></div>
+  <div class="kpi"><small>送出到確認</small><b>—</b> <small>小時（平均）</small></div>
+  <a class="kpi" href="../system/drafts.html"><small>取消申請／改期</small><b>0／0</b> <small>張</small></a>
+</div>
+<p class="small muted">LINE 訂單金額用核准時的單價算；零售客人的 LINE 預訂到店結帳後也會算進 POS 零售，所以不跟上面的營業額相加。</p>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

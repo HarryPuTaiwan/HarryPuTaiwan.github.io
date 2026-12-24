@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 輔助流程自動化與案件追蹤｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/trust-4.html" data-next="../showcase/index.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>AI-Assisted Workflow Automation &amp; Case Tracking</p>
+  <h1><span class="tp-icon">🤝</span><span><span class="nb">AI 輔助流程自動化</span><span class="nb">與案件追蹤</span></span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide   ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>05</b>技術原理</p>
+    <h2 style="--k:1">從人工追單，走向主動式流程管理</h2>
+    
+    
+    <ol class="tp-flow"><li style="--k:2"><b>結構化</b><span>AI 將自然語言轉為固定欄位，附原句供人工核對</span></li><li style="--k:3"><b>規則化</b><span>將業務條件轉為程式規則，控制案件分流與狀態轉換</span></li><li style="--k:4"><b>共用化</b><span>以統一案號與資料庫維護跨角色共用的案件狀態</span></li><li style="--k:5"><b>自動化</b><span>背景排程比對狀態與期限，符合條件即觸發後續作業</span></li></ol>
+    
+    <p class="tp-conclusion" style="--k:7">AI 理解資訊，系統推進流程，人員專注決策。</p>
+    
+    
+    
+    
+  </div>
+  
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/trust-4.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/trust-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/trust-2.html" class="" title="解法一｜客服後送系統"><i></i><span>解法一｜客服後送系統</span></a><a href="../showcase/trust-3.html" class="" title="解法二｜客服後送系統"><i></i><span>解法二｜客服後送系統</span></a><a href="../showcase/trust-4.html" class="" title="解法三｜客服後送系統"><i></i><span>解法三｜客服後送系統</span></a><a href="../showcase/trust-5.html" class="on" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn" href="../showcase/index.html"><span class="tp-long">回到所有主題</span><span class="tp-short">所有主題</span> →</a>
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

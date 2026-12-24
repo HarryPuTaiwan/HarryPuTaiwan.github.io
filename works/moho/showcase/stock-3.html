@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>庫存管理與需求預測｜成果展</title>
+<link rel="stylesheet" href="../assets/showcase.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<script>
+/* 換頁轉場：上一頁（showcase.js 的 pageswap）決定轉場種類放在 sessionStorage，這一頁一顯示就套用 */
+addEventListener("pagereveal", function (e) {
+  var t = null;
+  try { t = sessionStorage.getItem("scVT"); sessionStorage.removeItem("scVT"); } catch (x) {}
+  if (!e.viewTransition || !t) return;
+  var h = document.documentElement; h.dataset.vt = t; h.dataset.arrive = t;   // arrive 留著：翻牌進來的卡片不再淡入
+  e.viewTransition.finished.finally(function () { delete h.dataset.vt; });
+});
+</script>
+</head>
+<body class="sc fit tp" data-idle="60" data-attract="12" data-home="../showcase/index.html"
+  data-prev="../showcase/stock-2.html" data-next="../showcase/stock-4.html">
+<header class="sc-top">
+  <a class="sc-brand" href="../showcase/index.html">AI 商業應用 <span>｜期末成果展</span></a>
+  <nav><a href="../">作品介紹</a>
+    <a href="../showcase/video.html" class="">短片</a>
+    <a href="../showcase/cases.html" class="">案例</a>
+    <a href="../showcase/index.html" class="">主題</a>
+    
+  </nav>
+</header>
+
+<main class="sc-main">
+<section class="tm-hero tp-hero">
+  <p class="tm-eyebrow"><span></span>Inventory &amp; Demand Forecasting</p>
+  <h1><span class="tp-icon">📦</span><span>庫存管理與需求預測</span></h1>
+  
+  <span class="tp-all">
+    <a href="../showcase/index.html">所有主題</a></span>
+</section>
+
+<article class="tp-slide   ">
+  <div class="tp-copy">
+    <p class="tp-kicker" style="--k:0"><b>03</b>解法二｜AI 營運系統</p>
+    <h2 style="--k:1">叫多少說得出理由，星期差異有數據才採用</h2>
+    <ul><li style="--k:2">規則：拜拜、節日不算進平常量，平常不多叫，節日照經驗加量</li><li style="--k:3">星期：看出週末比平日好賣，需要時能提前備足</li><li style="--k:4">每週自動比對哪種準，準的才用，不會越改越差</li></ul>
+    
+    
+    
+    
+    <p class="tp-case" style="--k:7"><b>應用情境</b>拜拜日、農曆七月不算進平常的量；中秋等節日，再照老闆娘給的倍數加量。</p>
+    
+    <p class="tp-demo" style="--k:7"><a class="tp-demobtn" href="../system/replenish-show_replenish.html">
+      <small>AI 營運系統</small><span>看實際畫面：叫貨建議 <b>→</b></span></a>
+      </p>
+    
+  </div>
+  
+  
+  
+  
+  
+</article>
+
+<nav class="tp-nav">
+  <a class="tp-btn" href="../showcase/stock-2.html">← 上一頁</a>
+  <span class="tp-dots"><a href="../showcase/stock-1.html" class="" title="商業問題"><i></i><span>商業問題</span></a><a href="../showcase/stock-2.html" class="" title="解法一｜AI 營運系統"><i></i><span>解法一｜AI 營運系統</span></a><a href="../showcase/stock-3.html" class="on" title="解法二｜AI 營運系統"><i></i><span>解法二｜AI 營運系統</span></a><a href="../showcase/stock-4.html" class="" title="技術原理"><i></i><span>技術原理</span></a></span>
+  <a class="tp-btn pri" href="../showcase/stock-4.html"><span class="tp-long">看技術原理</span><span class="tp-short">下一頁</span> →</a>
+  
+</nav>
+
+</main>
+
+
+<script src="../assets/showcase.js"></script>
+</body>
+</html>

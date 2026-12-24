@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class="on navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>今日待辦 9/14（一）</h1>
+  <span class="muted">急的在最上面，點右邊按鈕就能處理</span></div>
+
+<ol class="todo">
+<li class=" urgent">
+  <span class="what"><b>在途逾期 3 張：過了到貨日還沒到</b><small>貨到了就登記到貨；供應商說會晚就改到貨日</small></span>
+  <a class="btn small primary" href="../system/receiving.html">到貨盤點 →</a></li><li class=" urgent">
+  <span class="what"><b>叫貨也來不及：豆包魚（若葉）</b><small>今天叫也趕不上。可以改叫另一家同款、請供應商先送一部分，或跟客人調整交期</small></span>
+  <a class="btn small primary" href="../system/replenish.html">看叫貨建議 →</a></li><li class=" urgent">
+  <span class="what"><b>冷凍庫 9/15（二） 會到 91 箱（容量 90）</b><small>已經算好請哪家晚幾天送</small></span>
+  <a class="btn small primary" href="../system/freezer.html">看冷凍庫 →</a></li><li class=" urgent">
+  <span class="what"><b>叫貨：今天最晚要叫 8 項、1 項等您判斷</b><small>芋頭丸（楓雅）、素香腸（楓雅）、素烤肉串（楓雅）、素百頁豆腐（楓雅）、素貢丸（太平）…；要判斷的：鮮豆皮</small></span>
+  <a class="btn small primary" href="../system/replenish.html">看叫貨建議 →</a></li><li class=" ">
+  <span class="what"><b>4 張採購單還沒寄出</b><small>核准後按「寄出採購信」才會寄給供應商</small></span>
+  <a class="btn small primary" href="../system/replenish.html#podrafts">核准與寄出 →</a></li><li class=" ">
+  <span class="what"><b>訂單：1 張客人已送出、等您確認、1 張 AI 跟客人確認中</b><small>品項、供應商、日期 AI 都跟客人確認好了，您核准才成立</small></span>
+  <a class="btn small primary" href="../system/drafts.html">看訂單 →</a></li><li class=" ">
+  <span class="what"><b>即期 3 批、過期 0 批</b><small>決定降價、送善緣或報廢，損失會記在報表</small></span>
+  <a class="btn small primary" href="../system/expiry.html">處理即期 →</a></li><li class=" ">
+  <span class="what"><b>晨報</b><small>缺貨、即期、在途逾期、冷凍庫會不會滿，一封信看完</small></span>
+  <a class="btn small primary" href="../system/morning.html">看晨報 →</a></li><li class=" ">
+  <span class="what"><b>打烊作業</b><small>匯入 POS、確認今天的送貨和自取（0 張）、完成</small></span>
+  <a class="btn small primary" data-static="">開始打烊 →</a></li>
+</ol>
+
+<p class="small"><a href="../system/dashboard.html">看儀表板：營業額、賣得好賣不動、庫存、採購、損耗 →</a></p>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

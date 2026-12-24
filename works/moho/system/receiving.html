@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>到貨盤點</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="on">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>到貨盤點</h1>
+  <span class="muted">貨到了：照實際收到的改數字、填到期日，按「盤點完成，產生到貨單」</span></div>
+
+
+<h2 class="dayhead today">9/14（一） 今天・3 張
+  <small class="muted">含過了到貨日還沒到的</small></h2>
+
+<form method="post" action="/po/PO0907A/receive" class="card duecard" id="po-PO0907A">
+  <input type="hidden" name="from" value="receiving">
+  <div class="row" style="justify-content:space-between"><div><b>楓雅食品</b> <a data-static="">PO0907A</a>
+    <span class="muted small">預計 9/11（五）</span> <span class="tag red">逾期</span>
+    </div>
+    <a class="small" data-static="">要改到貨日 →</a></div>
+  <div class="row small" style="margin:6px 0"><span>到期日都一樣：</span><input type="date" title="全部填同一個到期日">
+    <button type="button" class="btn small" onclick="var v=this.previousElementSibling.value; this.form.querySelectorAll('input[name^=e_]').forEach(function(i){ i.value = v; })">全部套用</button></div>
+  <table class="tbl small">
+    <tr><th>品項</th><th class="n">還沒到</th><th>這次到貨</th><th title="包裝上的有效日期，用來提醒即期、先出早到期的">商品到期日</th></tr>
+    <tr class=""><td>素貢丸</td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_1" type="number" class="num" step="1" min="0" max="40" value="40" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_1" type="date"></td></tr><tr class=""><td>起司丸</td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_2" type="number" class="num" step="1" min="0" max="20" value="20" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_2" type="date"></td></tr><tr class=""><td>香菇丸</td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_3" type="number" class="num" step="1" min="0" max="40" value="40" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_3" type="date"></td></tr><tr class=""><td>芋頭丸</td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_4" type="number" class="num" step="1" min="0" max="40" value="40" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_4" type="date"></td></tr><tr class=""><td>素魚餃</td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_5" type="number" class="num" step="1" min="0" max="20" value="20" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_5" type="date"></td></tr><tr class=""><td>素甜不辣</td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_6" type="number" class="num" step="1" min="0" max="40" value="40" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_6" type="date"></td></tr><tr class=""><td>素肉片</td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_7" type="number" class="num" step="1" min="0" max="20" value="20" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_7" type="date"></td></tr><tr class=""><td>高麗菜素水餃</td>
+      <td class="n">2 箱（24 包）</td>
+      <td><input name="q_8" type="number" class="num" step="1" min="0" max="24" value="24" data-case="12"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_8" type="date"></td></tr><tr class=""><td>素香腸</td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_9" type="number" class="num" step="1" min="0" max="24" value="24" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_9" type="date"></td></tr><tr class=""><td>麻油猴頭菇</td>
+      <td class="n">1 箱（12 盒）</td>
+      <td><input name="q_10" type="number" class="num" step="1" min="0" max="12" value="12" data-case="12"> 盒 <small class="muted boxcalc" data-unit="盒"></small></td>
+      <td><input name="e_10" type="date"></td></tr><tr class=""><td>佛跳牆</td>
+      <td class="n">1 箱（12 盒）</td>
+      <td><input name="q_11" type="number" class="num" step="1" min="0" max="12" value="12" data-case="12"> 盒 <small class="muted boxcalc" data-unit="盒"></small></td>
+      <td><input name="e_11" type="date"></td></tr>
+  </table>
+  
+<div class="row restchoice small" style="margin-top:8px"><b>沒收齊的：</b>
+  <label><input type="radio" name="rest" value="keep" checked> 之後還會送</label>
+  <label><input type="radio" name="rest" value="close"
+    onchange="this.form.dataset.confirm = this.checked ? '沒收到的不會再送：這張採購單會結案，不再提醒逾期。確定？' : ''"> 不會送了（這張單結案）</label></div>
+<script>document.currentScript.previousElementSibling.querySelector('[value=keep]').addEventListener('change', e => { e.target.form.dataset.confirm = ''; });</script>
+  <div class="row" style="margin-top:8px"><input name="note" placeholder="備註（選填）"><button class="btn primary">盤點完成，產生到貨單</button></div>
+</form>
+
+<form method="post" action="/po/PO0907F/receive" class="card duecard" id="po-PO0907F">
+  <input type="hidden" name="from" value="receiving">
+  <div class="row" style="justify-content:space-between"><div><b>愛祥貿易</b> <a data-static="">PO0907F</a>
+    <span class="muted small">預計 9/13（日）</span> <span class="tag red">逾期</span>
+     <span class="tag yellow">之前送過一部分</span></div>
+    <a class="small" data-static="">要改到貨日 →</a></div>
+  <div class="row small" style="margin:6px 0"><span>到期日都一樣：</span><input type="date" title="全部填同一個到期日">
+    <button type="button" class="btn small" onclick="var v=this.previousElementSibling.value; this.form.querySelectorAll('input[name^=e_]').forEach(function(i){ i.value = v; })">全部套用</button></div>
+  <table class="tbl small">
+    <tr><th>品項</th><th class="n">還沒到</th><th>這次到貨</th><th title="包裝上的有效日期，用來提醒即期、先出早到期的">商品到期日</th></tr>
+    <tr class=""><td>夏威夷豆</td>
+      <td class="n">0.5 箱（9 包）</td>
+      <td><input name="q_13" type="number" class="num" step="1" min="0" max="9" value="9" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_13" type="date"></td></tr>
+  </table>
+  
+<div class="row restchoice small" style="margin-top:8px"><b>沒收齊的：</b>
+  <label><input type="radio" name="rest" value="keep" checked> 之後還會送</label>
+  <label><input type="radio" name="rest" value="close"
+    onchange="this.form.dataset.confirm = this.checked ? '沒收到的不會再送：這張採購單會結案，不再提醒逾期。確定？' : ''"> 不會送了（這張單結案）</label></div>
+<script>document.currentScript.previousElementSibling.querySelector('[value=keep]').addEventListener('change', e => { e.target.form.dataset.confirm = ''; });</script>
+  <div class="row" style="margin-top:8px"><input name="note" placeholder="備註（選填）"><button class="btn primary">盤點完成，產生到貨單</button></div>
+</form>
+
+<form method="post" action="/po/PO0908B/receive" class="card duecard" id="po-PO0908B">
+  <input type="hidden" name="from" value="receiving">
+  <div class="row" style="justify-content:space-between"><div><b>太平洋食品</b> <a data-static="">PO0908B</a>
+    <span class="muted small">預計 9/13（日）</span> <span class="tag red">逾期</span>
+    </div>
+    <a class="small" data-static="">要改到貨日 →</a></div>
+  <div class="row small" style="margin:6px 0"><span>到期日都一樣：</span><input type="date" title="全部填同一個到期日">
+    <button type="button" class="btn small" onclick="var v=this.previousElementSibling.value; this.form.querySelectorAll('input[name^=e_]').forEach(function(i){ i.value = v; })">全部套用</button></div>
+  <table class="tbl small">
+    <tr><th>品項</th><th class="n">還沒到</th><th>這次到貨</th><th title="包裝上的有效日期，用來提醒即期、先出早到期的">商品到期日</th></tr>
+    <tr class="muted"><td>素貢丸 <small>（預計 12/22（二））</small></td>
+      <td class="n">0.2 箱（4 包）</td>
+      <td><input name="q_19" type="number" class="num" step="1" min="0" max="4" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_19" type="date"></td></tr><tr class=""><td>素雞塊</td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_20" type="number" class="num" step="1" min="0" max="20" value="20" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_20" type="date"></td></tr><tr class=""><td>素雞肉串</td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_21" type="number" class="num" step="1" min="0" max="24" value="24" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_21" type="date"></td></tr><tr class="muted"><td>素貢丸 <small>（預計 12/14（一））</small></td>
+      <td class="n">1.8 箱（36 包）</td>
+      <td><input name="q_46" type="number" class="num" step="1" min="0" max="36" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_46" type="date"></td></tr>
+  </table>
+  
+<div class="row restchoice small" style="margin-top:8px"><b>沒收齊的：</b>
+  <label><input type="radio" name="rest" value="keep" checked> 之後還會送</label>
+  <label><input type="radio" name="rest" value="close"
+    onchange="this.form.dataset.confirm = this.checked ? '沒收到的不會再送：這張採購單會結案，不再提醒逾期。確定？' : ''"> 不會送了（這張單結案）</label></div>
+<script>document.currentScript.previousElementSibling.querySelector('[value=keep]').addEventListener('change', e => { e.target.form.dataset.confirm = ''; });</script>
+  <div class="row" style="margin-top:8px"><input name="note" placeholder="備註（選填）"><button class="btn primary">盤點完成，產生到貨單</button></div>
+</form>
+
+
+<h2 class="dayhead">9/15（二）・2 張
+  <small class="muted">還沒到日子；提早送到也可以在這裡登記</small></h2>
+
+<form method="post" action="/po/PO0911B/receive" class="card duecard later" id="po-PO0911B">
+  <input type="hidden" name="from" value="receiving">
+  <div class="row" style="justify-content:space-between"><div><b>太平洋食品</b> <a data-static="">PO0911B</a>
+    <span class="muted small">預計 9/15（二）</span>
+    </div>
+    <a class="small" data-static="">要改到貨日 →</a></div>
+  <div class="row small" style="margin:6px 0"><span>到期日都一樣：</span><input type="date" title="全部填同一個到期日">
+    <button type="button" class="btn small" onclick="var v=this.previousElementSibling.value; this.form.querySelectorAll('input[name^=e_]').forEach(function(i){ i.value = v; })">全部套用</button></div>
+  <table class="tbl small">
+    <tr><th>品項</th><th class="n">還沒到</th><th>這次到貨</th><th title="包裝上的有效日期，用來提醒即期、先出早到期的">商品到期日</th></tr>
+    <tr class="muted"><td>素貢丸 <small>（預計 9/15（二））</small></td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_22" type="number" class="num" step="1" min="0" max="40" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_22" type="date"></td></tr><tr class="muted"><td>香菇丸 <small>（預計 9/15（二））</small></td>
+      <td class="n">2 箱（40 包）</td>
+      <td><input name="q_23" type="number" class="num" step="1" min="0" max="40" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_23" type="date"></td></tr><tr class="muted"><td>芋頭丸 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_24" type="number" class="num" step="1" min="0" max="20" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_24" type="date"></td></tr><tr class="muted"><td>素雞塊 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_25" type="number" class="num" step="1" min="0" max="20" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_25" type="date"></td></tr><tr class="muted"><td>高麗菜素水餃 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（12 包）</td>
+      <td><input name="q_26" type="number" class="num" step="1" min="0" max="12" value="0" data-case="12"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_26" type="date"></td></tr><tr class="muted"><td>素香腸 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_27" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_27" type="date"></td></tr><tr class="muted"><td>素雞肉串 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_28" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_28" type="date"></td></tr><tr class="muted"><td>素米血 <small>（預計 9/23（三））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_29" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_29" type="date"></td></tr>
+  </table>
+  
+<div class="row restchoice small" style="margin-top:8px"><b>沒收齊的：</b>
+  <label><input type="radio" name="rest" value="keep" checked> 之後還會送</label>
+  <label><input type="radio" name="rest" value="close"
+    onchange="this.form.dataset.confirm = this.checked ? '沒收到的不會再送：這張採購單會結案，不再提醒逾期。確定？' : ''"> 不會送了（這張單結案）</label></div>
+<script>document.currentScript.previousElementSibling.querySelector('[value=keep]').addEventListener('change', e => { e.target.form.dataset.confirm = ''; });</script>
+  <div class="row" style="margin-top:8px"><input name="note" placeholder="備註（選填）"><button class="btn primary">盤點完成，產生到貨單</button></div>
+</form>
+
+<form method="post" action="/po/PO0912A/receive" class="card duecard later" id="po-PO0912A">
+  <input type="hidden" name="from" value="receiving">
+  <div class="row" style="justify-content:space-between"><div><b>楓雅食品</b> <a data-static="">PO0912A</a>
+    <span class="muted small">預計 9/15（二）</span>
+    </div>
+    <a class="small" data-static="">要改到貨日 →</a></div>
+  <div class="row small" style="margin:6px 0"><span>到期日都一樣：</span><input type="date" title="全部填同一個到期日">
+    <button type="button" class="btn small" onclick="var v=this.previousElementSibling.value; this.form.querySelectorAll('input[name^=e_]').forEach(function(i){ i.value = v; })">全部套用</button></div>
+  <table class="tbl small">
+    <tr><th>品項</th><th class="n">還沒到</th><th>這次到貨</th><th title="包裝上的有效日期，用來提醒即期、先出早到期的">商品到期日</th></tr>
+    <tr class="muted"><td>素貢丸 <small>（預計 9/15（二））</small></td>
+      <td class="n">11 箱（220 包）</td>
+      <td><input name="q_30" type="number" class="num" step="1" min="0" max="220" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_30" type="date"></td></tr><tr class="muted"><td>香菇丸 <small>（預計 9/15（二））</small></td>
+      <td class="n">8 箱（160 包）</td>
+      <td><input name="q_31" type="number" class="num" step="1" min="0" max="160" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_31" type="date"></td></tr><tr class="muted"><td>素魚餃 <small>（預計 9/15（二））</small></td>
+      <td class="n">6 箱（120 包）</td>
+      <td><input name="q_32" type="number" class="num" step="1" min="0" max="120" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_32" type="date"></td></tr><tr class="muted"><td>素甜不辣 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（20 包）</td>
+      <td><input name="q_33" type="number" class="num" step="1" min="0" max="20" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_33" type="date"></td></tr><tr class="muted"><td>素肉片 <small>（預計 9/15（二））</small></td>
+      <td class="n">3 箱（60 包）</td>
+      <td><input name="q_34" type="number" class="num" step="1" min="0" max="60" value="0" data-case="20"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_34" type="date"></td></tr><tr class="muted"><td>高麗菜素水餃 <small>（預計 9/15（二））</small></td>
+      <td class="n">5 箱（60 包）</td>
+      <td><input name="q_35" type="number" class="num" step="1" min="0" max="60" value="0" data-case="12"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_35" type="date"></td></tr><tr class="muted"><td>素香腸 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_36" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_36" type="date"></td></tr><tr class="muted"><td>素烤肉串 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_37" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_37" type="date"></td></tr><tr class="muted"><td>素百頁豆腐 <small>（預計 9/15（二））</small></td>
+      <td class="n">1 箱（24 包）</td>
+      <td><input name="q_38" type="number" class="num" step="1" min="0" max="24" value="0" data-case="24"> 包 <small class="muted boxcalc" data-unit="包"></small></td>
+      <td><input name="e_38" type="date"></td></tr><tr class="muted"><td>麻油猴頭菇 <small>（預計 9/15（二））</small></td>
+      <td class="n">4 箱（48 盒）</td>
+      <td><input name="q_39" type="number" class="num" step="1" min="0" max="48" value="0" data-case="12"> 盒 <small class="muted boxcalc" data-unit="盒"></small></td>
+      <td><input name="e_39" type="date"></td></tr>
+  </table>
+  
+<div class="row restchoice small" style="margin-top:8px"><b>沒收齊的：</b>
+  <label><input type="radio" name="rest" value="keep" checked> 之後還會送</label>
+  <label><input type="radio" name="rest" value="close"
+    onchange="this.form.dataset.confirm = this.checked ? '沒收到的不會再送：這張採購單會結案，不再提醒逾期。確定？' : ''"> 不會送了（這張單結案）</label></div>
+<script>document.currentScript.previousElementSibling.querySelector('[value=keep]').addEventListener('change', e => { e.target.form.dataset.confirm = ''; });</script>
+  <div class="row" style="margin-top:8px"><input name="note" placeholder="備註（選填）"><button class="btn primary">盤點完成，產生到貨單</button></div>
+</form>
+
+
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

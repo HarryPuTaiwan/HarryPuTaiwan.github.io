@@ -1,0 +1,14 @@
+.project { max-width: 860px; padding-top: 48px; padding-bottom: 48px; }
+.project h1 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); }
+.project h2 { margin-top: 36px; }
+.project ul { padding-left: 1.2em; margin: 8px 0 0; }
+.project li { margin-bottom: 6px; }
+.project .cards { margin-top: 14px; }
+.shot { display: block; margin: 24px 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.facts { margin: 0; }
+.facts div { display: grid; grid-template-columns: 90px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.project .hint { margin-top: 14px; }
+.next { margin-top: 32px; }

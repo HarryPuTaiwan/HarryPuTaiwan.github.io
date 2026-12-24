@@ -1,0 +1,1551 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>到貨單</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="on">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>到貨單</h1>
+  <form class="row" method="get"><select name="supplier" onchange="staticNotice()"><option value="">全部供應商</option>
+    <option >太平洋食品</option><option >愛祥貿易</option><option >楓雅食品</option><option >若葉實業</option><option >長綺素食</option></select></form></div>
+<p class="hint">貨送到一次就是一張到貨單。新到的排最上面；點單號看這次送了哪些、各幾箱。</p>
+<details class="why"><summary>晚幾天、原因怎麼算</summary><p>晚幾天 ＝ 實際到貨日 － 預計到貨日（早到或準時算 0）。<br>
+  原因：我們自己要求延後或分批的寫「我方」，不算供應商遲到；其他晚到的算「供應商晚到」，會算進延誤統計和前置天數。<br>
+  9/13 以前的到貨單是從舊的到貨紀錄匯入的，當時的採購單已經結案、沒有在系統裡，所以採購單號點不進去。</p></details>
+<table class="tbl small">
+  <tr><th>到貨日</th><th>到貨單號</th><th>供應商</th><th>採購單號</th><th class="n">品項</th><th class="n">收到</th><th>預計到貨</th><th class="n">晚幾天</th><th>原因</th></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV-PO0907F-2026-09-14'">
+    <td class="nowrap">9/14（一）</td>
+    <td><a data-static=""><b>RV-PO0907F-2026-09-14</b></a></td>
+    <td>愛祥</td>
+    <td><a data-static="" onclick="event.stopPropagation()">PO0907F</a></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">—</td>
+    <td class="nowrap">9/13（日）</td>
+    <td class="n"><b class="tp-bad">晚 1 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0132'">
+    <td class="nowrap">9/13（日）</td>
+    <td><a data-static=""><b>RV0132</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0911C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">9/13（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0131'">
+    <td class="nowrap">9/13（日）</td>
+    <td><a data-static=""><b>RV0131</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0909D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/13（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0130'">
+    <td class="nowrap">9/13（日）</td>
+    <td><a data-static=""><b>RV0130</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0905A</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/9（三）</td>
+    <td class="n"><b class="tp-bad">晚 4 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0129'">
+    <td class="nowrap">9/12（六）</td>
+    <td><a data-static=""><b>RV0129</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0909C</span></td>
+    <td class="n">2 項</td>
+    <td class="n nowrap">3 箱</td>
+    <td class="nowrap">9/12（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0128'">
+    <td class="nowrap">9/10（四）</td>
+    <td><a data-static=""><b>RV0128</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0907C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">9/10（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0127'">
+    <td class="nowrap">9/10（四）</td>
+    <td><a data-static=""><b>RV0127</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0904B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/9（三）</td>
+    <td class="n"><b class="tp-bad">晚 1 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0126'">
+    <td class="nowrap">9/9（三）</td>
+    <td><a data-static=""><b>RV0126</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0831F</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">4 箱</td>
+    <td class="nowrap">9/6（日）</td>
+    <td class="n"><b class="tp-bad">晚 3 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0125'">
+    <td class="nowrap">9/8（二）</td>
+    <td><a data-static=""><b>RV0125</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0902C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">9/5（六）</td>
+    <td class="n"><b class="tp-bad">晚 3 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0124'">
+    <td class="nowrap">9/7（一）</td>
+    <td><a data-static=""><b>RV0124</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0904C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/7（一）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0123'">
+    <td class="nowrap">9/7（一）</td>
+    <td><a data-static=""><b>RV0123</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0831A</span></td>
+    <td class="n">13 項</td>
+    <td class="n nowrap">27 箱</td>
+    <td class="nowrap">9/4（五）</td>
+    <td class="n"><b class="tp-bad">晚 3 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0122'">
+    <td class="nowrap">9/6（日）</td>
+    <td><a data-static=""><b>RV0122</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0902D</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">9/6（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0121'">
+    <td class="nowrap">9/6（日）</td>
+    <td><a data-static=""><b>RV0121</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0901B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/6（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0120'">
+    <td class="nowrap">9/3（四）</td>
+    <td><a data-static=""><b>RV0120</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0831C</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">16 箱</td>
+    <td class="nowrap">9/3（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0119'">
+    <td class="nowrap">9/2（三）</td>
+    <td><a data-static=""><b>RV0119</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0829A</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">9/2（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0118'">
+    <td class="nowrap">9/2（三）</td>
+    <td><a data-static=""><b>RV0118</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0828B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">9/2（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0117'">
+    <td class="nowrap">8/31（一）</td>
+    <td><a data-static=""><b>RV0117</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0828C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">8/31（一）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0116'">
+    <td class="nowrap">8/30（日）</td>
+    <td><a data-static=""><b>RV0116</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0826D</span></td>
+    <td class="n">12 項</td>
+    <td class="n nowrap">21 箱</td>
+    <td class="nowrap">8/30（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0115'">
+    <td class="nowrap">8/30（日）</td>
+    <td><a data-static=""><b>RV0115</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0825B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">8/30（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0114'">
+    <td class="nowrap">8/30（日）</td>
+    <td><a data-static=""><b>RV0114</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0824F</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">8/30（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0113'">
+    <td class="nowrap">8/30（日）</td>
+    <td><a data-static=""><b>RV0113</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0824C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">8/27（四）</td>
+    <td class="n"><b class="">晚 3 天</b></td>
+    <td class="small">我方要求延後或分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0112'">
+    <td class="nowrap">8/29（六）</td>
+    <td><a data-static=""><b>RV0112</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0826C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">19 箱</td>
+    <td class="nowrap">8/29（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0111'">
+    <td class="nowrap">8/28（五）</td>
+    <td><a data-static=""><b>RV0111</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0824A</span></td>
+    <td class="n">14 項</td>
+    <td class="n nowrap">31 箱</td>
+    <td class="nowrap">8/28（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0110'">
+    <td class="nowrap">8/28（五）</td>
+    <td><a data-static=""><b>RV0110</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0821B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">8/26（三）</td>
+    <td class="n"><b class="">晚 2 天</b></td>
+    <td class="small">我方要求延後或分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0109'">
+    <td class="nowrap">8/27（四）</td>
+    <td><a data-static=""><b>RV0109</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0824C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">9 箱 <span class="tag yellow">少 6 箱</span></td>
+    <td class="nowrap">8/27（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small">我方要求分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0108'">
+    <td class="nowrap">8/26（三）</td>
+    <td><a data-static=""><b>RV0108</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0822A</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">8/26（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0107'">
+    <td class="nowrap">8/25（二）</td>
+    <td><a data-static=""><b>RV0107</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0819C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">8/22（六）</td>
+    <td class="n"><b class="tp-bad">晚 3 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0106'">
+    <td class="nowrap">8/24（一）</td>
+    <td><a data-static=""><b>RV0106</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0821C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">31 箱</td>
+    <td class="nowrap">8/24（一）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0105'">
+    <td class="nowrap">8/23（日）</td>
+    <td><a data-static=""><b>RV0105</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0819D</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">8/23（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0104'">
+    <td class="nowrap">8/23（日）</td>
+    <td><a data-static=""><b>RV0104</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0818B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">8/23（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0103'">
+    <td class="nowrap">8/23（日）</td>
+    <td><a data-static=""><b>RV0103</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0817F</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">8/23（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0102'">
+    <td class="nowrap">8/23（日）</td>
+    <td><a data-static=""><b>RV0102</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0815A</span></td>
+    <td class="n">12 項</td>
+    <td class="n nowrap">17 箱</td>
+    <td class="nowrap">8/19（三）</td>
+    <td class="n"><b class="tp-bad">晚 4 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0101'">
+    <td class="nowrap">8/22（六）</td>
+    <td><a data-static=""><b>RV0101</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0814B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">8/19（三）</td>
+    <td class="n"><b class="tp-bad">晚 3 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0100'">
+    <td class="nowrap">8/21（五）</td>
+    <td><a data-static=""><b>RV0100</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0817A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">28 箱</td>
+    <td class="nowrap">8/21（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0099'">
+    <td class="nowrap">8/20（四）</td>
+    <td><a data-static=""><b>RV0099</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0817C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">8/20（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0098'">
+    <td class="nowrap">8/19（三）</td>
+    <td><a data-static=""><b>RV0098</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0814C</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">24 箱</td>
+    <td class="nowrap">8/17（一）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0097'">
+    <td class="nowrap">8/19（三）</td>
+    <td><a data-static=""><b>RV0097</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0812D</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">8/15（六）</td>
+    <td class="n"><b class="">晚 4 天</b></td>
+    <td class="small">我方要求延後或分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0096'">
+    <td class="nowrap">8/15（六）</td>
+    <td><a data-static=""><b>RV0096</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0812D</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">16 箱 <span class="tag yellow">少 12 箱</span></td>
+    <td class="nowrap">8/15（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small">我方要求分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0095'">
+    <td class="nowrap">8/15（六）</td>
+    <td><a data-static=""><b>RV0095</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0811B</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">8/15（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0094'">
+    <td class="nowrap">8/15（六）</td>
+    <td><a data-static=""><b>RV0094</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0810F</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">8/15（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0093'">
+    <td class="nowrap">8/15（六）</td>
+    <td><a data-static=""><b>RV0093</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0810A</span></td>
+    <td class="n">12 項</td>
+    <td class="n nowrap">40 箱</td>
+    <td class="nowrap">8/13（四）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0092'">
+    <td class="nowrap">8/14（五）</td>
+    <td><a data-static=""><b>RV0092</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0812C</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">8/14（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0091'">
+    <td class="nowrap">8/12（三）</td>
+    <td><a data-static=""><b>RV0091</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0810C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">8/12（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0090'">
+    <td class="nowrap">8/11（二）</td>
+    <td><a data-static=""><b>RV0090</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0808A</span></td>
+    <td class="n">12 項</td>
+    <td class="n nowrap">17 箱</td>
+    <td class="nowrap">8/11（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0089'">
+    <td class="nowrap">8/11（二）</td>
+    <td><a data-static=""><b>RV0089</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0807B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">8/11（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0088'">
+    <td class="nowrap">8/9（日）</td>
+    <td><a data-static=""><b>RV0088</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0807C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">16 箱</td>
+    <td class="nowrap">8/9（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0087'">
+    <td class="nowrap">8/8（六）</td>
+    <td><a data-static=""><b>RV0087</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0805D</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">22 箱</td>
+    <td class="nowrap">8/8（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0086'">
+    <td class="nowrap">8/8（六）</td>
+    <td><a data-static=""><b>RV0086</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0804B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">8/8（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0085'">
+    <td class="nowrap">8/8（六）</td>
+    <td><a data-static=""><b>RV0085</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0803F</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">8/8（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0084'">
+    <td class="nowrap">8/7（五）</td>
+    <td><a data-static=""><b>RV0084</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0805C</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">8/7（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0083'">
+    <td class="nowrap">8/6（四）</td>
+    <td><a data-static=""><b>RV0083</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0803A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">24 箱</td>
+    <td class="nowrap">8/6（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0082'">
+    <td class="nowrap">8/5（三）</td>
+    <td><a data-static=""><b>RV0082</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0803C</span></td>
+    <td class="n">3 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">8/5（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0081'">
+    <td class="nowrap">8/4（二）</td>
+    <td><a data-static=""><b>RV0081</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0801A</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">8/4（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0080'">
+    <td class="nowrap">8/4（二）</td>
+    <td><a data-static=""><b>RV0080</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0731B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">8/4（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0079'">
+    <td class="nowrap">8/3（一）</td>
+    <td><a data-static=""><b>RV0079</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0728B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">8/1（六）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0078'">
+    <td class="nowrap">8/2（日）</td>
+    <td><a data-static=""><b>RV0078</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0731C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">8/2（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0077'">
+    <td class="nowrap">8/1（六）</td>
+    <td><a data-static=""><b>RV0077</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0729D</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">8/1（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0076'">
+    <td class="nowrap">8/1（六）</td>
+    <td><a data-static=""><b>RV0076</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0727F</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">8/1（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0075'">
+    <td class="nowrap">7/31（五）</td>
+    <td><a data-static=""><b>RV0075</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0729C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">7/31（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0074'">
+    <td class="nowrap">7/30（四）</td>
+    <td><a data-static=""><b>RV0074</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0727A</span></td>
+    <td class="n">10 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">7/30（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0073'">
+    <td class="nowrap">7/29（三）</td>
+    <td><a data-static=""><b>RV0073</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0727C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/29（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0072'">
+    <td class="nowrap">7/28（二）</td>
+    <td><a data-static=""><b>RV0072</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0725A</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">19 箱</td>
+    <td class="nowrap">7/28（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0071'">
+    <td class="nowrap">7/28（二）</td>
+    <td><a data-static=""><b>RV0071</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0724B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/28（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0070'">
+    <td class="nowrap">7/27（一）</td>
+    <td><a data-static=""><b>RV0070</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0724C</span></td>
+    <td class="n">3 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">7/26（日）</td>
+    <td class="n"><b class="">晚 1 天</b></td>
+    <td class="small">我方要求延後或分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0069'">
+    <td class="nowrap">7/27（一）</td>
+    <td><a data-static=""><b>RV0069</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0720F</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">7/25（六）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0068'">
+    <td class="nowrap">7/25（六）</td>
+    <td><a data-static=""><b>RV0068</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0722D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">7/25（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0067'">
+    <td class="nowrap">7/25（六）</td>
+    <td><a data-static=""><b>RV0067</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0721B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/25（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0066'">
+    <td class="nowrap">7/25（六）</td>
+    <td><a data-static=""><b>RV0066</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0720A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">7/23（四）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0065'">
+    <td class="nowrap">7/24（五）</td>
+    <td><a data-static=""><b>RV0065</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0722C</span></td>
+    <td class="n">2 項</td>
+    <td class="n nowrap">3 箱</td>
+    <td class="nowrap">7/24（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0064'">
+    <td class="nowrap">7/22（三）</td>
+    <td><a data-static=""><b>RV0064</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0720C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">7/22（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0063'">
+    <td class="nowrap">7/21（二）</td>
+    <td><a data-static=""><b>RV0063</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0718A</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">7/21（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0062'">
+    <td class="nowrap">7/21（二）</td>
+    <td><a data-static=""><b>RV0062</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0717B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/21（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0061'">
+    <td class="nowrap">7/19（日）</td>
+    <td><a data-static=""><b>RV0061</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0717C</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/19（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0060'">
+    <td class="nowrap">7/18（六）</td>
+    <td><a data-static=""><b>RV0060</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0715D</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">7/18（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0059'">
+    <td class="nowrap">7/18（六）</td>
+    <td><a data-static=""><b>RV0059</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0714B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/18（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0058'">
+    <td class="nowrap">7/18（六）</td>
+    <td><a data-static=""><b>RV0058</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0713F</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">7/18（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0057'">
+    <td class="nowrap">7/17（五）</td>
+    <td><a data-static=""><b>RV0057</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0715C</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">7/17（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0056'">
+    <td class="nowrap">7/16（四）</td>
+    <td><a data-static=""><b>RV0056</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0713A</span></td>
+    <td class="n">13 項</td>
+    <td class="n nowrap">24 箱</td>
+    <td class="nowrap">7/16（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0055'">
+    <td class="nowrap">7/15（三）</td>
+    <td><a data-static=""><b>RV0055</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0713C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">7/15（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0054'">
+    <td class="nowrap">7/14（二）</td>
+    <td><a data-static=""><b>RV0054</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0711A</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/14（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0053'">
+    <td class="nowrap">7/14（二）</td>
+    <td><a data-static=""><b>RV0053</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0710B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/14（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0052'">
+    <td class="nowrap">7/13（一）</td>
+    <td><a data-static=""><b>RV0052</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0707B</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/11（六）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0051'">
+    <td class="nowrap">7/12（日）</td>
+    <td><a data-static=""><b>RV0051</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0710C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/12（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0050'">
+    <td class="nowrap">7/11（六）</td>
+    <td><a data-static=""><b>RV0050</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0708D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">7/11（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0049'">
+    <td class="nowrap">7/11（六）</td>
+    <td><a data-static=""><b>RV0049</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0706F</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/11（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0048'">
+    <td class="nowrap">7/10（五）</td>
+    <td><a data-static=""><b>RV0048</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0708C</span></td>
+    <td class="n">3 項</td>
+    <td class="n nowrap">4 箱</td>
+    <td class="nowrap">7/10（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0047'">
+    <td class="nowrap">7/9（四）</td>
+    <td><a data-static=""><b>RV0047</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0706A</span></td>
+    <td class="n">13 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">7/9（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0046'">
+    <td class="nowrap">7/8（三）</td>
+    <td><a data-static=""><b>RV0046</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0706C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/8（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0045'">
+    <td class="nowrap">7/7（二）</td>
+    <td><a data-static=""><b>RV0045</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0704A</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">7/7（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0044'">
+    <td class="nowrap">7/7（二）</td>
+    <td><a data-static=""><b>RV0044</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0703B</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/7（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0043'">
+    <td class="nowrap">7/5（日）</td>
+    <td><a data-static=""><b>RV0043</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0703C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">7/5（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0042'">
+    <td class="nowrap">7/4（六）</td>
+    <td><a data-static=""><b>RV0042</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0701D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">7/4（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0041'">
+    <td class="nowrap">7/4（六）</td>
+    <td><a data-static=""><b>RV0041</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0630B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/4（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0040'">
+    <td class="nowrap">7/4（六）</td>
+    <td><a data-static=""><b>RV0040</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0629F</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">7/4（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0039'">
+    <td class="nowrap">7/3（五）</td>
+    <td><a data-static=""><b>RV0039</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0701C</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">7/3（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0038'">
+    <td class="nowrap">7/2（四）</td>
+    <td><a data-static=""><b>RV0038</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0629A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">24 箱</td>
+    <td class="nowrap">7/2（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0037'">
+    <td class="nowrap">7/2（四）</td>
+    <td><a data-static=""><b>RV0037</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0627A</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">6/30（二）</td>
+    <td class="n"><b class="">晚 2 天</b></td>
+    <td class="small">我方要求延後或分批</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0036'">
+    <td class="nowrap">7/1（三）</td>
+    <td><a data-static=""><b>RV0036</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0629C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">7/1（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0035'">
+    <td class="nowrap">6/30（二）</td>
+    <td><a data-static=""><b>RV0035</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0626B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">6/30（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0034'">
+    <td class="nowrap">6/29（一）</td>
+    <td><a data-static=""><b>RV0034</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0624D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">6/27（六）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0033'">
+    <td class="nowrap">6/28（日）</td>
+    <td><a data-static=""><b>RV0033</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0626C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">6/28（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0032'">
+    <td class="nowrap">6/27（六）</td>
+    <td><a data-static=""><b>RV0032</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0623B</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">4 箱</td>
+    <td class="nowrap">6/27（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0031'">
+    <td class="nowrap">6/27（六）</td>
+    <td><a data-static=""><b>RV0031</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0622F</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">6/27（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0030'">
+    <td class="nowrap">6/26（五）</td>
+    <td><a data-static=""><b>RV0030</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0624C</span></td>
+    <td class="n">2 項</td>
+    <td class="n nowrap">3 箱</td>
+    <td class="nowrap">6/26（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0029'">
+    <td class="nowrap">6/25（四）</td>
+    <td><a data-static=""><b>RV0029</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0622A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">30 箱</td>
+    <td class="nowrap">6/25（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0028'">
+    <td class="nowrap">6/24（三）</td>
+    <td><a data-static=""><b>RV0028</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0622C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">6/24（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0027'">
+    <td class="nowrap">6/24（三）</td>
+    <td><a data-static=""><b>RV0027</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0619B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">6/24（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0026'">
+    <td class="nowrap">6/23（二）</td>
+    <td><a data-static=""><b>RV0026</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0620A</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">9 箱</td>
+    <td class="nowrap">6/23（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0025'">
+    <td class="nowrap">6/22（一）</td>
+    <td><a data-static=""><b>RV0025</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0619C</span></td>
+    <td class="n">3 項</td>
+    <td class="n nowrap">5 箱</td>
+    <td class="nowrap">6/22（一）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0024'">
+    <td class="nowrap">6/21（日）</td>
+    <td><a data-static=""><b>RV0024</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0617D</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">11 箱</td>
+    <td class="nowrap">6/21（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0023'">
+    <td class="nowrap">6/21（日）</td>
+    <td><a data-static=""><b>RV0023</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0616B</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">6/21（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0022'">
+    <td class="nowrap">6/20（六）</td>
+    <td><a data-static=""><b>RV0022</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0617C</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">6/20（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0021'">
+    <td class="nowrap">6/20（六）</td>
+    <td><a data-static=""><b>RV0021</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0615F</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">6/20（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0020'">
+    <td class="nowrap">6/18（四）</td>
+    <td><a data-static=""><b>RV0020</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0615A</span></td>
+    <td class="n">12 項</td>
+    <td class="n nowrap">25 箱</td>
+    <td class="nowrap">6/18（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0019'">
+    <td class="nowrap">6/17（三）</td>
+    <td><a data-static=""><b>RV0019</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0615C</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">15 箱</td>
+    <td class="nowrap">6/17（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0018'">
+    <td class="nowrap">6/16（二）</td>
+    <td><a data-static=""><b>RV0018</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0613A</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">6/16（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0017'">
+    <td class="nowrap">6/16（二）</td>
+    <td><a data-static=""><b>RV0017</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0612B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">6/16（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0016'">
+    <td class="nowrap">6/15（一）</td>
+    <td><a data-static=""><b>RV0016</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0609B</span></td>
+    <td class="n">5 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">6/13（六）</td>
+    <td class="n"><b class="tp-bad">晚 2 天</b></td>
+    <td class="small">供應商晚到</td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0015'">
+    <td class="nowrap">6/14（日）</td>
+    <td><a data-static=""><b>RV0015</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0612C</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">6/14（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0014'">
+    <td class="nowrap">6/13（六）</td>
+    <td><a data-static=""><b>RV0014</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0610D</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">14 箱</td>
+    <td class="nowrap">6/13（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0013'">
+    <td class="nowrap">6/13（六）</td>
+    <td><a data-static=""><b>RV0013</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0608F</span></td>
+    <td class="n">6 項</td>
+    <td class="n nowrap">6 箱</td>
+    <td class="nowrap">6/13（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0012'">
+    <td class="nowrap">6/12（五）</td>
+    <td><a data-static=""><b>RV0012</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0610C</span></td>
+    <td class="n">3 項</td>
+    <td class="n nowrap">4 箱</td>
+    <td class="nowrap">6/12（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0011'">
+    <td class="nowrap">6/11（四）</td>
+    <td><a data-static=""><b>RV0011</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0608A</span></td>
+    <td class="n">10 項</td>
+    <td class="n nowrap">22 箱</td>
+    <td class="nowrap">6/11（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0010'">
+    <td class="nowrap">6/10（三）</td>
+    <td><a data-static=""><b>RV0010</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0608C</span></td>
+    <td class="n">4 項</td>
+    <td class="n nowrap">7 箱</td>
+    <td class="nowrap">6/10（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0009'">
+    <td class="nowrap">6/9（二）</td>
+    <td><a data-static=""><b>RV0009</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0606A</span></td>
+    <td class="n">9 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">6/9（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0008'">
+    <td class="nowrap">6/9（二）</td>
+    <td><a data-static=""><b>RV0008</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0605B</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">6/9（二）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0007'">
+    <td class="nowrap">6/7（日）</td>
+    <td><a data-static=""><b>RV0007</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0605C</span></td>
+    <td class="n">7 項</td>
+    <td class="n nowrap">13 箱</td>
+    <td class="nowrap">6/7（日）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0006'">
+    <td class="nowrap">6/6（六）</td>
+    <td><a data-static=""><b>RV0006</b></a></td>
+    <td>若葉</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0603D</span></td>
+    <td class="n">11 項</td>
+    <td class="n nowrap">12 箱</td>
+    <td class="nowrap">6/6（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0005'">
+    <td class="nowrap">6/6（六）</td>
+    <td><a data-static=""><b>RV0005</b></a></td>
+    <td>太平洋</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0602B</span></td>
+    <td class="n">2 項</td>
+    <td class="n nowrap">3 箱</td>
+    <td class="nowrap">6/6（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0004'">
+    <td class="nowrap">6/6（六）</td>
+    <td><a data-static=""><b>RV0004</b></a></td>
+    <td>愛祥</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0601F</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">8 箱</td>
+    <td class="nowrap">6/6（六）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0003'">
+    <td class="nowrap">6/5（五）</td>
+    <td><a data-static=""><b>RV0003</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0603C</span></td>
+    <td class="n">2 項</td>
+    <td class="n nowrap">3 箱</td>
+    <td class="nowrap">6/5（五）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0002'">
+    <td class="nowrap">6/4（四）</td>
+    <td><a data-static=""><b>RV0002</b></a></td>
+    <td>楓雅</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0601A</span></td>
+    <td class="n">8 項</td>
+    <td class="n nowrap">10 箱</td>
+    <td class="nowrap">6/4（四）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+  <tr class="rowlink" onclick="location.href='/arrivals/RV0001'">
+    <td class="nowrap">6/3（三）</td>
+    <td><a data-static=""><b>RV0001</b></a></td>
+    <td>長綺</td>
+    <td><span class="muted" title="舊單，系統裡沒有">PO0601C</span></td>
+    <td class="n">1 項</td>
+    <td class="n nowrap">2 箱</td>
+    <td class="nowrap">6/3（三）</td>
+    <td class="n"><span class="muted">準時</span></td>
+    <td class="small"></td></tr>
+  
+</table>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

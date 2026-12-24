@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儀表板</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="on">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+
+<div class="pagehead"><h1>儀表板</h1>
+  <span class="muted">POS 資料期間 6/1（一）～9/13（日）（示範資料）</span></div>
+
+<div class="dtabs">
+  <nav class="tabs"><a href="../system/dashboard-p_28-tab_sales.html" class="">業績</a><a href="../system/dashboard-p_28-tab_profit.html" class="">獲利</a><a href="../system/dashboard-p_28-tab_products.html" class="on">商品</a><a href="../system/dashboard-p_28-tab_customers.html" class="">客戶</a><a href="../system/dashboard-p_28-tab_traffic.html" class="">來客</a><a href="../system/dashboard-p_28-tab_supply.html" class="">供應與損耗</a></nav>
+  <span class="seg small" title="所有 tab 共用同一個期間"><a href="../system/dashboard-p_7-tab_products.html" class="">近 7 天</a><a href="../system/dashboard-p_28-tab_products.html" class="on">近 28 天</a><a href="../system/dashboard-p_month-tab_products.html" class="">本月</a><a href="../system/dashboard-p_lastmonth-tab_products.html" class="">上個月</a><a href="../system/dashboard-p_90-tab_products.html" class="">近 90 天</a></span>
+</div>
+<p class="small muted pline">期間 8/17（一）～9/13（日）（28 天）；比較的是前一段 7/20（一）～8/16（日）。所有 tab 用同一個期間。今天要處理的事在<a href="../system/today.html">今日待辦</a>。</p>
+
+<div class="flash warn small">⚠ 這次比較有碰到節日，數字會被拜拜、節慶影響，不代表平常就這樣賣：
+  本期包含 農曆七月（8/17（一）～9/10（四），25 天）；
+  前期包含 農曆七月（8/13（四）～8/16（日），4 天）。
+  
+  想看平常什麼賣得好、什麼賣不動，請選沒有節日的期間。</div>
+<div class="dash">
+
+
+<div class="grid2">
+  <div class="card"><h3>成長最多 <small class="muted">營業額比前期增加最多的 5 項</small></h3><table class="tbl small"><tr><td>素三牲</td>
+  <td class="n muted">44,675 → 130,310</td>
+  <td class="n"><b class="tp-ok">+85,635</b> 元</td></tr>
+  <tr><td>冷藏豆製品</td>
+  <td class="n muted">94,353 → 110,073</td>
+  <td class="n"><b class="tp-ok">+15,720</b> 元</td></tr>
+  <tr><td>冷凍火鍋料</td>
+  <td class="n muted">219,270 → 234,615</td>
+  <td class="n"><b class="tp-ok">+15,345</b> 元</td></tr>
+  <tr><td>冷凍水餃</td>
+  <td class="n muted">42,084 → 56,640</td>
+  <td class="n"><b class="tp-ok">+14,556</b> 元</td></tr>
+  <tr><td>冷凍素肉</td>
+  <td class="n muted">39,850 → 48,130</td>
+  <td class="n"><b class="tp-ok">+8,280</b> 元</td></tr>
+  </table></div>
+  <div class="card"><h3>衰退最多 <small class="muted">營業額比前期減少最多的 5 項</small></h3><table class="tbl small"><tr><td>冷凍調理包</td>
+  <td class="n muted">30,850 → 29,730</td>
+  <td class="n"><b class="tp-bad">-1,120</b> 元</td></tr>
+  </table>
+    
+    </div>
+</div>
+<h2>銷售排行 <small class="muted">零售＋批發；照營業額排</small>
+  <span class="seg small"><a href="../system/dashboard-by_product-p_28-tab_products.html" class="">依品項</a><a href="../system/dashboard-by_category-p_28-tab_products.html" class="on">依品類</a></span></h2>
+<table class="tbl small">
+  <tr><th class="n">#</th><th>品類</th><th class="n">數量</th><th class="n">數量比前期</th><th style="width:22%">營業額</th><th class="n">批發占比</th><th class="n">毛利</th><th class="n">毛利率</th></tr>
+  <tr><td class="n">1</td>
+    <td>冷凍火鍋料 <small class="muted">9 項</small></td>
+    <td class="n">2950 </td>
+    <td class="n"><span class="tp-ok">+6%</span></td>
+    <td><div class="hbar"><i style="width:100.0%"></i><span>234,615</span></div></td>
+    <td class="n">16%</td>
+    <td class="n">79,905</td><td class="n">34.1%</td></tr>
+  <tr><td class="n">2</td>
+    <td>素三牲 <small class="muted">6 項</small></td>
+    <td class="n">1420 </td>
+    <td class="n"><span class="tp-ok">+195%</span></td>
+    <td><div class="hbar"><i style="width:55.5%"></i><span>130,310</span></div></td>
+    <td class="n">16%</td>
+    <td class="n">45,894</td><td class="n">35.2%</td></tr>
+  <tr><td class="n">3</td>
+    <td>冷藏豆製品 <small class="muted">7 項</small></td>
+    <td class="n">2763 </td>
+    <td class="n"><span class="tp-ok">+16%</span></td>
+    <td><div class="hbar"><i style="width:46.9%"></i><span>110,073</span></div></td>
+    <td class="n">14%</td>
+    <td class="n">40,461</td><td class="n">36.8%</td></tr>
+  <tr><td class="n">4</td>
+    <td>冷凍水餃 <small class="muted">2 項</small></td>
+    <td class="n">399 </td>
+    <td class="n"><span class="tp-ok">+37%</span></td>
+    <td><div class="hbar"><i style="width:24.1%"></i><span>56,640</span></div></td>
+    <td class="n">14%</td>
+    <td class="n">19,575</td><td class="n">34.6%</td></tr>
+  <tr><td class="n">5</td>
+    <td>堅果 <small class="muted">3 項</small></td>
+    <td class="n">260 </td>
+    <td class="n"><span class="tp-ok">+15%</span></td>
+    <td><div class="hbar"><i style="width:21.5%"></i><span>50,555</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">16,635</td><td class="n">32.9%</td></tr>
+  <tr><td class="n">6</td>
+    <td>冷凍素肉 <small class="muted">2 項</small></td>
+    <td class="n">465 </td>
+    <td class="n"><span class="tp-ok">+21%</span></td>
+    <td><div class="hbar"><i style="width:20.5%"></i><span>48,130</span></div></td>
+    <td class="n">4%</td>
+    <td class="n">16,865</td><td class="n">35.0%</td></tr>
+  <tr><td class="n">7</td>
+    <td>中秋烤肉料 <small class="muted">6 項</small></td>
+    <td class="n">531 </td>
+    <td class="n"><span class="tp-ok">+14%</span></td>
+    <td><div class="hbar"><i style="width:20.3%"></i><span>47,567</span></div></td>
+    <td class="n">4%</td>
+    <td class="n">17,152</td><td class="n">36.1%</td></tr>
+  <tr><td class="n">8</td>
+    <td>常溫乾貨醬料 <small class="muted">5 項</small></td>
+    <td class="n">377 </td>
+    <td class="n"><span class="tp-ok">+16%</span></td>
+    <td><div class="hbar"><i style="width:16.5%"></i><span>38,665</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">13,895</td><td class="n">35.9%</td></tr>
+  <tr><td class="n">9</td>
+    <td>常溫雜貨 <small class="muted">5 項</small></td>
+    <td class="n">381 </td>
+    <td class="n"><span class="tp-ok">+14%</span></td>
+    <td><div class="hbar"><i style="width:16.0%"></i><span>37,510</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">13,310</td><td class="n">35.5%</td></tr>
+  <tr><td class="n">10</td>
+    <td>冷凍調理包 <small class="muted">3 項</small></td>
+    <td class="n">127 </td>
+    <td class="n"><span class="tp-bad">-13%</span></td>
+    <td><div class="hbar"><i style="width:12.7%"></i><span>29,730</span></div></td>
+    <td class="n">0%</td>
+    <td class="n">10,430</td><td class="n">35.1%</td></tr>
+  <tr><td class="n">11</td>
+    <td>常溫調理包 <small class="muted">3 項</small></td>
+    <td class="n">531 </td>
+    <td class="n"><span class="tp-ok">+14%</span></td>
+    <td><div class="hbar"><i style="width:12.2%"></i><span>28,525</span></div></td>
+    <td class="n">11%</td>
+    <td class="n">9,940</td><td class="n">34.8%</td></tr>
+  <tr><td class="n">12</td>
+    <td>拜拜糕粿 <small class="muted">3 項</small></td>
+    <td class="n">649 </td>
+    <td class="n"><span class="muted">新</span></td>
+    <td><div class="hbar"><i style="width:4.7%"></i><span>10,995</span></div></td>
+    <td class="n">82%</td>
+    <td class="n">4,285</td><td class="n">39.0%</td></tr>
+  
+</table>
+
+<p class="small muted">零售的數量已經扣掉退貨。毛利＝營業額 − 進貨成本；寄售和沒填進價的顯示「—」。每項商品的定位（明星、主力、潛力、待檢討）在「<a href="../system/dashboard-p_28-tab_profit.html#quad">獲利</a>」。</p>
+</div>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>供應商管理</title>
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+
+<script>if (window.top !== window.self) document.documentElement.classList.add('embedded');</script>
+</head>
+<body class="">
+
+
+<header class="topbar">
+  <a class="brand" href="../system/today.html"><img src="../assets/brand/avatar.png" alt="睦和素食商行" class="zoomable" title="點一下看大圖">睦和素食商行</a>
+  
+  <div class="sys">
+    <span title="系統日期（開發者面板可改）">📅 9/14（一）</span>
+    
+    
+    
+  </div>
+</header>
+<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">
+<aside class="sidenav">
+  
+  <a href="../system/today.html" class=" navtoday">今日待辦</a>
+  <a href="../system/morning.html" class="">晨報</a>
+  <a href="../system/dashboard.html" class="">儀表板</a>
+  
+  
+  <div class="navgroup"><span class="ng-time">客人</span></div>
+  <a href="../system/drafts.html" class="">待確認訂單<b class="count">1</b></a>
+  <a href="../system/orders.html" class="">訂單總覽</a>
+  <a href="../system/picking.html" class="">揀貨單</a>
+  <a href="../system/deliveries.html" class="">送貨</a>
+  <a href="../system/pickups.html" class="">自取</a>
+  
+  <div class="navgroup"><span class="ng-time">供應商</span></div>
+  <a href="../system/replenish.html" class="">叫貨建議</a>
+  <a href="../system/purchasing.html" class="">採購單</a>
+  <a href="../system/receiving.html" class="">到貨盤點</a>
+  <a href="../system/arrivals.html" class="">到貨單</a>
+  <a href="../system/suppliers.html" class="on">供應商管理</a>
+  <div class="navgroup"><span class="ng-time">商店與庫存</span></div>
+  <a href="../system/inventory.html" class="">每日庫存</a>
+  <a href="../system/future.html" class="">未來庫存</a>
+  <a href="../system/freezer.html" class="">冷凍庫</a>
+  <a href="../system/expiry.html" class="">效期與即期</a>
+  <a href="../system/consign.html" class="">寄售</a>
+  <a href="../system/items.html" class="">商品</a>
+  <details class="navsec" ><summary>設定</summary>
+    
+    <a href="../system/forecast.html" class="">需求預估</a>
+    
+    
+    <a href="../system/rules.html" class="">規則說明</a>
+  </details>
+  
+  
+</aside>
+<main class="page">
+  
+  
+  
+  
+<div class="pagehead"><h1>供應商管理</h1><a class="btn primary" data-static="">＋ 新增供應商</a></div>
+<p class="hint">採購單會寄到這裡的 Email；前置天數決定叫貨建議要提前幾天叫。</p>
+<table class="tbl small">
+  <tr><th>代號</th><th>名稱</th><th>聯絡人</th><th>Email</th><th>叫貨日</th><th class="n">商品</th><th class="n">前置天數</th><th></th></tr>
+  <tr>
+    <td>A</td><td><b>楓雅食品</b></td><td>陳先生</td>
+    <td class="small">order@fengya.example.com</td><td class="small">週一、週六</td>
+    <td class="n">14</td>
+    <td class="n"><b>3</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>B</td><td><b>太平洋食品</b></td><td>林小姐</td>
+    <td class="small">sales@taipingyang.example.net</td><td class="small">週二、週五</td>
+    <td class="n">8</td>
+    <td class="n"><b>4</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>C</td><td><b>長綺素食</b></td><td>黃小姐</td>
+    <td class="small">service@changqi.example.org</td><td class="small">週一、週三、週五</td>
+    <td class="n">9</td>
+    <td class="n"><b>2</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>D</td><td><b>若葉實業</b></td><td>張先生</td>
+    <td class="small">order@ruoye.example.com</td><td class="small">週三</td>
+    <td class="n">12</td>
+    <td class="n"><b>3</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>E</td><td><b>巧洋烘焙坊</b></td><td>吳老闆</td>
+    <td class="small">qiaoyang.bakery@example.net</td><td class="small">拜拜日當天送貨、當天收回</td>
+    <td class="n">3</td>
+    <td class="n"><b>0</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>F</td><td><b>愛祥貿易</b></td><td>許小姐</td>
+    <td class="small">trade@aixiang.example.org</td><td class="small">週一</td>
+    <td class="n">8</td>
+    <td class="n"><b>5</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  <tr>
+    <td>Z</td><td><b>諾緯</b></td><td>蒲先生</td>
+    <td class="small">order@example.com</td><td class="small">週四</td>
+    <td class="n">16 <small class="muted">（停用 1）</small></td>
+    <td class="n"><b>3</b> 天</td>
+    <td><a class="btn small" data-static="">修改</a></td></tr>
+  
+</table>
+
+<h2 id="lead">供應商延誤統計與前置天數</h2>
+<p class="hint">「採用」的天數就是叫貨建議用的前置天數＝基本天數＋延誤修正。基本天數按上面的「修改」調整。</p>
+<table class="tbl small"><tr><th>供應商</th><th class="n">基本</th><th>最近 3 批（供應商的問題，準時算 0）</th><th class="n">平均晚</th><th class="n">修正</th><th class="n">採用</th></tr>
+<tr>
+  <td>楓雅食品</td><td class="n">3</td>
+  <td class="small"><a data-static="">RV0119</a> 晚 0 天、<a data-static="">RV0123</a> 晚 3 天、<a data-static="">RV0130</a> 晚 4 天</td>
+  <td class="n">2.33</td><td class="n">0</td>
+  <td class="n"><b>3</b></td></tr><tr>
+  <td>太平洋食品</td><td class="n">4</td>
+  <td class="small"><a data-static="">RV0118</a> 晚 0 天、<a data-static="">RV0121</a> 晚 0 天、<a data-static="">RV0127</a> 晚 1 天</td>
+  <td class="n">0.33</td><td class="n">0</td>
+  <td class="n"><b>4</b></td></tr><tr>
+  <td>長綺素食</td><td class="n">2</td>
+  <td class="small"><a data-static="">RV0128</a> 晚 0 天、<a data-static="">RV0129</a> 晚 0 天、<a data-static="">RV0132</a> 晚 0 天</td>
+  <td class="n">0.00</td><td class="n">0</td>
+  <td class="n"><b>2</b></td></tr><tr>
+  <td>若葉實業</td><td class="n">3</td>
+  <td class="small"><a data-static="">RV0116</a> 晚 0 天、<a data-static="">RV0122</a> 晚 0 天、<a data-static="">RV0131</a> 晚 0 天</td>
+  <td class="n">0.00</td><td class="n">0</td>
+  <td class="n"><b>3</b></td></tr><tr>
+  <td>巧洋烘焙坊</td><td class="n">0</td>
+  <td class="small"><div class="muted">最近不足 3 批，先用基本天數，待覆核</div></td>
+  <td class="n">—</td><td class="n">0</td>
+  <td class="n"><b>0</b></td></tr><tr>
+  <td>愛祥貿易</td><td class="n">5</td>
+  <td class="small"><a data-static="">RV0114</a> 晚 0 天、<a data-static="">RV0126</a> 晚 3 天、<a data-static="">RV-PO0907F-2026-09-14</a> 晚 1 天</td>
+  <td class="n">1.33</td><td class="n">0</td>
+  <td class="n"><b>5</b></td></tr><tr>
+  <td>諾緯</td><td class="n">3</td>
+  <td class="small"><div class="muted">最近不足 3 批，先用基本天數，待覆核</div></td>
+  <td class="n">—</td><td class="n">0</td>
+  <td class="n"><b>3</b></td></tr></table>
+<details class="why"><summary>前置天數怎麼算</summary><p>基本天數在「修改」裡設定。我們自己要求延後或分批的不算供應商遲到。最近 3 批平均晚 3 天以上，才會自動加天數。</p></details>
+
+</main>
+</div>
+<script src="../assets/app.js"></script>
+
+
+
+<script src="../assets/static.js"></script></body>
+</html>
