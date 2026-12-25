@@ -5,6 +5,8 @@
   var then = window.SHOW_NEXT;   // 最後一步接著示範的下一頁（{label, href}），沒有就回到主題
   var steps = all.filter(function (s) { return document.querySelector(s.sel); });
   if (!steps.length) return;
+  var intro = location.search === "?from=intro", home = intro ? "../" : "../showcase/index.html";
+  if (intro) back = "../";
   var i = 0, idle = 60000, t;
   // 待確認訂單每 6 秒自動重新整理（參觀者下單時新訂單會冒出來）：記住看到第幾步，重新整理後接著顯示，不跳回第 1 步
   var KEY = "spot:" + location.pathname + location.search;
@@ -35,10 +37,10 @@
       '<div class="spot-nav">' +
       (i > 0 ? '<button data-a="prev">← 上一步</button>' : "<span></span>") +
       (i < steps.length - 1 ? '<button class="pri" data-a="next">下一步 →</button>'
-        : then ? '<a class="pri" href="' + encodeURI(then.href) + '">接著看：' + then.label + ' →</a>'
-        : '<a class="pri" href="' + encodeURI(back) + '">回到主題</a>') +
+        : then ? '<a class="pri" href="' + encodeURI(then.href) + (intro ? location.search : "") + '">接著看：' + then.label + ' →</a>'
+        : '<a class="pri" href="' + encodeURI(back) + '">' + (intro ? "回作品介紹" : "回到主題") + '</a>') +
       "</div>" +
-      '<a class="spot-x" href="../showcase/index.html" title="回到所有主題">✕ 所有主題</a>';
+      '<a class="spot-x" href="' + home + '">✕ ' + (intro ? "作品介紹" : "所有主題") + '</a>';
     card.querySelector("h3").textContent = s.title;
     card.querySelector(".spot-t").textContent = s.text;
     el.scrollIntoView({ block: "center" });
@@ -53,7 +55,7 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "ArrowRight" && i < steps.length - 1) show(i + 1);
     if (e.key === "ArrowLeft" && i > 0) show(i - 1);
-    if (e.key === "Escape") location.href = "../showcase/index.html";
+    if (e.key === "Escape") location.href = home;
   });
   addEventListener("resize", place); addEventListener("scroll", place, { passive: true });
   function arm() {   // 攤位螢幕（?auto 開的分頁）沒人操作：回展示頁並進入待機輪播（showcase.js）

@@ -86,7 +86,7 @@ def url_of(url: str) -> str:
 queue = ["/showcase", "/showcase/cases", "/showcase/video"]
 queue += [f"/showcase/t/{t['id']}?p={i}" for t in showcase.TOPICS for i in range(1, len(showcase.slides_for(t)) + 1)]
 queue += [f"/{p}" for p in sorted(SYSTEM)]
-queue += [showcase.case_href(c) for c in showcase.CASES.values() if c.get("page")]   # 含聚光燈接著看的頁（連結在 JS 裡）
+queue += [showcase.case_href(c) for c in showcase.CASES.values() if c.get("page") and "voiceqa" not in showcase.case_href(c)]   # 含聚光燈接著看的頁（連結在 JS 裡）
 pages, base_of = {}, {}
 while queue:
     url = queue.pop(0); dest = target(url)
@@ -130,11 +130,13 @@ def rewrite(dest: str, s: str) -> str:
     if dest.startswith("showcase/"):
         s = s.replace("<nav>", '<nav><a href="../">作品介紹</a>', 1)
     else:
-        s = s.replace('<div class="shell">', '<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../showcase/index.html">回 Showcase</a></div><div class="shell">', 1)
+        s = s.replace('<div class="shell">', '<div class="static-bar">展示用靜態畫面，資料為教學示範。<a href="../">回作品介紹</a><a href="../showcase/index.html">回 Showcase</a></div><div class="shell">', 1)
         s = s.replace("</body>", '<script src="../assets/static.js"></script></body>')
         s = re.sub(r"window\.SHOW_TOPIC=(\"[^\"]*\")", lambda m: f'window.SHOW_TOPIC="../{target(m[1][1:-1])}"', s)
         s = re.sub(r'("href": ")(/[^"]*)', lambda m: m[1] + f"../{target(m[2].encode().decode('unicode_escape'))}", s)
         s = s.replace("this.form.submit()", "staticNotice()")
+        if "show_line" in dest:   # 不接儀表板：和「營運儀表板」的導覽重複
+            s = re.sub(r"window\.SHOW_NEXT=\{[^}]*\}", "window.SHOW_NEXT=null", s)
     return s.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{CSP}">', 1)
 
 for sub in ("showcase", "system", "assets"): shutil.rmtree(OUT / sub, ignore_errors=True)
@@ -155,7 +157,13 @@ def patch(name, *pairs):
     for old, new in pairs:
         assert old in s, (name, old); s = s.replace(old, new)
     (A / name).write_text(s)
-patch("spotlight.js", ('"/showcase"', '"../showcase/index.html"'))
+patch("spotlight.js", ('"/showcase"', '"../showcase/index.html"'),
+      # 從作品介紹頁進來（?from=intro）的導覽，結束後回作品介紹，不落在 Showcase 中間
+      ("  if (!steps.length) return;", '  if (!steps.length) return;\n  var intro = location.search === "?from=intro", home = intro ? "../" : "../showcase/index.html";\n  if (intro) back = "../";'),
+      ("encodeURI(then.href) +", 'encodeURI(then.href) + (intro ? location.search : "") +'),
+      ("""'">回到主題</a>')""", """'">' + (intro ? "回作品介紹" : "回到主題") + '</a>')"""),
+      ("""href="../showcase/index.html" title="回到所有主題">✕ 所有主題</a>'""", """href="' + home + '">✕ ' + (intro ? "作品介紹" : "所有主題") + '</a>'"""),
+      ('"Escape") location.href = "../showcase/index.html"', '"Escape") location.href = home'))
 patch("showcase.js", (r'/^\/showcase\/t\/([^/]+)$/', r'/\/showcase\/([a-z]+)-(\d+)\.html$/'),
       ('parseInt(u.searchParams.get("p") || "1", 10)', "parseInt(m[2], 10)"),
       ('{ "/showcase/cases": "cases", "/showcase": "home", "/showcase/team": "team" }[u.pathname]',
@@ -171,6 +179,9 @@ document.addEventListener("click", function (e) {
 ''')
 with (A / "app.css").open("a") as f:
     f.write("\n.static-bar { padding: 8px 16px; background: var(--amber-soft); font-size: 13px; }\n.static-bar a { margin-left: 8px; }\n[data-static] { cursor: default; }\n")
+
+with (A / "showcase.css").open("a") as f:   # 短片外框照影片 16:9 加 64px 控制列，四周不留白
+    f.write("\n.vd-frame { flex:none; align-self:center; aspect-ratio:auto; container-type:inline-size; width:min(100%, max(320px, calc((100dvh - 240px) * 16 / 9))); }\n.vd-frame iframe { height:calc(100cqw * 9 / 16 + 64px); }\n")
 
 # ---------- 檢查：沒有真人、金鑰、連外、斷鏈 ----------
 bad = []

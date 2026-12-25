@@ -2,6 +2,8 @@
   const D = window.RESUME, S = D.shared;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  // 「作品集 Ref1」連到那件作品
+  const linkRef = s => s.replace(/(?:作品集|portfolio) (Ref\d)/g, (t, r) => `<a href="${window.RESUME.shared.portfolioUrls[r]}" target="_blank" rel="noopener">${t}</a>`);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
@@ -88,7 +90,7 @@
         </div>
         <div class="job-body" id="body-${j.id}"><div class="job-inner">
           <p class="job-intro">${esc(j.intro)}</p>
-          <div class="details">${j.details.map(d => `<div class="detail"><h4>${esc(d.h)}</h4><p>${esc(d.p)}</p></div>`).join("")}</div>
+          <div class="details">${j.details.map(d => `<div class="detail"><h4>${esc(d.h)}</h4><p>${linkRef(esc(d.p))}</p></div>`).join("")}</div>
           <div class="tags">${S.jobSkills[j.id].map(k => `<span class="tag">${esc(skillName(k))}</span>`).join("")}</div>
         </div></div>
       </li>`).join("");
@@ -110,8 +112,8 @@
 
   const renderPf = () => {
     $("#pfCards").innerHTML = L.works.map(w => `
-      <a class="card work" href="${esc(w.url)}"><img src="${esc(w.img)}" alt="" width="1280" height="800" loading="lazy">
-        <span class="card-ref">${esc(w.meta)}</span><h3>${esc(w.title)}</h3><p>${esc(w.desc)}</p><span class="card-more">${esc(U.worksOpen)}</span>
+      <a class="card" href="${esc(w.url)}">
+        <span class="card-ref">${esc(w.meta)}</span><h3>${esc(w.title)}</h3><span class="card-more">${esc(U.worksOpen)}</span>
       </a>`).join("");
   };
 

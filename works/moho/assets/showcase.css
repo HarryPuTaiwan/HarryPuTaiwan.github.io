@@ -582,3 +582,6 @@ html[data-arrive^=slide] .tm-eyebrow span { animation:none; width:36px; }
 .tm-hero h1 { text-wrap:balance; }
 @media (max-width:700px) { .hp-card .nb { display:inline; } .hp-card h2 { text-wrap:balance; } }
 @media (min-width:701px) and (max-width:900px) { body.is-team .tm-bio { display:block; -webkit-line-clamp:unset; } }   /* 直放平板可捲動：介紹不截斷（手機照舊不顯示介紹） */
+
+.vd-frame { flex:none; align-self:center; aspect-ratio:auto; container-type:inline-size; width:min(100%, max(320px, calc((100dvh - 240px) * 16 / 9))); }
+.vd-frame iframe { height:calc(100cqw * 9 / 16 + 64px); }
